@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T11:13:51.119625+09:00",
+ "generatedAt": "2026-11-29T14:13:10.444762+09:00",
  "windowDays": 14,
  "queries": [
   "버스 파업",
@@ -17,8 +17,13 @@
    "url": "https://www.ncloud.com/product/applicationService/naverApiHub"
   }
  ],
- "articles": 259,
+ "articles": 258,
  "searchResults": [
+  {
+   "url": "https://www.kbmaeil.com/article/20261129500231",
+   "title": "철도 총파업 예고…TK 광역 출퇴근·연말 교통 차질 우려",
+   "query": "버스 파업"
+  },
   {
    "url": "https://www.newsis.com/view/NISX20261126_0003883588",
    "title": "연례행사된 파업 예고…악순환 끊을 해법은[대중교통 분쟁③]",
@@ -262,11 +267,6 @@
   {
    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3763575",
    "title": "전국 철도 '준법투쟁'으로 KTX·전철 지연 우려...환불·변경 위약금 면...",
-   "query": "버스 파업"
-  },
-  {
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8723007&ref=A",
-   "title": "학교비정규직 내일 총파업…“비상대응체제 가동”",
    "query": "버스 파업"
   },
   {
@@ -732,11 +732,6 @@
   {
    "url": "https://www.m-i.kr/news/articleView.html?idxno=2024079",
    "title": "철도노조 안전운행 투쟁 '첫날'…일반열차 4대 운행 중지",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261126184624xOn",
-   "title": "철도노조 안전운행 투쟁 돌입…열차 지연 잇따라",
    "query": "파업 예고 운행"
   },
   {
@@ -20539,7 +20534,7 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-11-29T11:13:28.630990+09:00",
+   "checked_at": "2026-11-29T14:12:49.329725+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
@@ -20708,7 +20703,7 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-11-29T11:13:30.441146+09:00",
+   "checked_at": "2026-11-29T14:12:52.194081+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
@@ -20878,7 +20873,7 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-11-29T11:13:32.579624+09:00",
+   "checked_at": "2026-11-29T14:12:54.198324+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
@@ -21048,7 +21043,7 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-11-29T11:13:41.844479+09:00",
+   "checked_at": "2026-11-29T14:13:03.491140+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
@@ -21284,7 +21279,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261126_0003883588",
       "published_at": "2026-11-29T08:36:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T11:13:28.630990+09:00",
+      "collected_at": "2026-11-29T14:12:49.329725+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21428,7 +21423,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261126_0003883588",
       "published_at": "2026-11-29T08:36:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T11:13:28.630990+09:00",
+      "collected_at": "2026-11-29T14:12:49.329725+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21545,7 +21540,7 @@
      "source_revision": "9cd106f1fea7ef02a3efa615",
      "published_at": "2026-11-29T08:36:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T11:13:28.630990+09:00"
+     "collected_at": "2026-11-29T14:12:49.329725+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21615,7 +21610,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261127_0003886873",
       "published_at": "2026-11-29T08:34:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T11:13:30.441146+09:00",
+      "collected_at": "2026-11-29T14:12:52.194081+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21735,7 +21730,7 @@
      "source_revision": "3d6cddfe7b61c7cab40a77fc",
      "published_at": "2026-11-29T08:34:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T11:13:30.441146+09:00"
+     "collected_at": "2026-11-29T14:12:52.194081+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21807,7 +21802,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261128_0003887071",
       "published_at": "2026-11-28T18:53:35+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T11:13:32.579624+09:00",
+      "collected_at": "2026-11-29T14:12:54.198324+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21927,7 +21922,7 @@
      "source_revision": "28bc87be3db6accf1019abe0",
      "published_at": "2026-11-28T18:53:35+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T11:13:32.579624+09:00"
+     "collected_at": "2026-11-29T14:12:54.198324+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21973,7 +21968,7 @@
       "source_url": "https://www.hankyung.com/article/202611274537i",
       "published_at": "2026-11-27T12:33:02+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T11:13:35.126856+09:00",
+      "collected_at": "2026-11-29T14:12:56.475634+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22090,7 +22085,7 @@
      "source_revision": "569a6d7d80d998edfcb48f04",
      "published_at": "2026-11-27T12:33:02+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T11:13:35.126856+09:00"
+     "collected_at": "2026-11-29T14:12:56.475634+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22136,7 +22131,7 @@
       "source_url": "https://www.hankyung.com/article/2026112500296",
       "published_at": "2026-11-26T06:30:02+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T11:13:37.138284+09:00",
+      "collected_at": "2026-11-29T14:12:58.476223+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22253,7 +22248,7 @@
      "source_revision": "cea61335cc59b0fc95c3cb16",
      "published_at": "2026-11-26T06:30:02+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T11:13:37.138284+09:00"
+     "collected_at": "2026-11-29T14:12:58.476223+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22297,7 +22292,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261126_0003885344",
       "published_at": "2026-11-27T10:03:47+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T11:13:37.683052+09:00",
+      "collected_at": "2026-11-29T14:12:59.034003+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22414,7 +22409,7 @@
      "source_revision": "a0fc11fac5214b50223eb675",
      "published_at": "2026-11-27T10:03:47+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T11:13:37.683052+09:00"
+     "collected_at": "2026-11-29T14:12:59.034003+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22458,7 +22453,7 @@
       "source_url": "https://www.seoul.co.kr/news/society/2026/11/25/20261125500215?wlog_tag3=naver",
       "published_at": "2026-11-25T15:48:27+09:00",
       "updated_at": "2026-11-25T15:48:27+09:00",
-      "collected_at": "2026-11-29T11:13:41.356001+09:00",
+      "collected_at": "2026-11-29T14:13:02.889427+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22575,7 +22570,7 @@
      "source_revision": "1f1cad3c054fcf3d2d5157ed",
      "published_at": "2026-11-25T15:48:27+09:00",
      "updated_at": "2026-11-25T15:48:27+09:00",
-     "collected_at": "2026-11-29T11:13:41.356001+09:00"
+     "collected_at": "2026-11-29T14:13:02.889427+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22645,7 +22640,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261128_0003887093",
       "published_at": "2026-11-29T08:30:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T11:13:41.844479+09:00",
+      "collected_at": "2026-11-29T14:13:03.491140+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22765,7 +22760,7 @@
      "source_revision": "130e9c6298915d8667b53c9f",
      "published_at": "2026-11-29T08:30:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T11:13:41.844479+09:00"
+     "collected_at": "2026-11-29T14:13:03.491140+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22811,7 +22806,7 @@
       "source_url": "https://www.yna.co.kr/view/AKR20261127162600004?input=1195m",
       "published_at": "2026-11-27T19:29:52+09:00",
       "updated_at": "2026-11-27T19:33:15+09:00",
-      "collected_at": "2026-11-29T11:13:46.481528+09:00",
+      "collected_at": "2026-11-29T14:13:06.816553+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22928,7 +22923,7 @@
      "source_revision": "11c223ba43ac96321d2659ad",
      "published_at": "2026-11-27T19:29:52+09:00",
      "updated_at": "2026-11-27T19:33:15+09:00",
-     "collected_at": "2026-11-29T11:13:46.481528+09:00"
+     "collected_at": "2026-11-29T14:13:06.816553+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22972,7 +22967,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261128_0003887136",
       "published_at": "2026-11-28T17:57:13+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T11:13:47.070982+09:00",
+      "collected_at": "2026-11-29T14:13:07.280517+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23089,7 +23084,7 @@
      "source_revision": "6fedecec9cb300277fa71e17",
      "published_at": "2026-11-28T17:57:13+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T11:13:47.070982+09:00"
+     "collected_at": "2026-11-29T14:13:07.280517+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23133,7 +23128,7 @@
       "source_url": "https://www.seoul.co.kr/news/society/2026/11/26/20261126500342?wlog_tag3=naver",
       "published_at": "2026-11-26T20:57:35+09:00",
       "updated_at": "2026-11-26T20:57:35+09:00",
-      "collected_at": "2026-11-29T11:13:48.678367+09:00",
+      "collected_at": "2026-11-29T14:13:08.778506+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23275,7 +23270,7 @@
       "source_url": "https://www.seoul.co.kr/news/society/2026/11/26/20261126500342?wlog_tag3=naver",
       "published_at": "2026-11-26T20:57:35+09:00",
       "updated_at": "2026-11-26T20:57:35+09:00",
-      "collected_at": "2026-11-29T11:13:48.678367+09:00",
+      "collected_at": "2026-11-29T14:13:08.778506+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23392,7 +23387,7 @@
      "source_revision": "6d95509a948d4a3ab6dae082",
      "published_at": "2026-11-26T20:57:35+09:00",
      "updated_at": "2026-11-26T20:57:35+09:00",
-     "collected_at": "2026-11-29T11:13:48.678367+09:00"
+     "collected_at": "2026-11-29T14:13:08.778506+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23436,7 +23431,7 @@
       "source_url": "https://www.yna.co.kr/view/AKR20261118007000079?input=1195m",
       "published_at": "2026-11-18T03:43:59+09:00",
       "updated_at": "2026-11-18T09:34:21+09:00",
-      "collected_at": "2026-11-29T11:13:51.017501+09:00",
+      "collected_at": "2026-11-29T14:13:10.342730+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23553,7 +23548,7 @@
      "source_revision": "803fca1dcdf7c4adcd01d505",
      "published_at": "2026-11-18T03:43:59+09:00",
      "updated_at": "2026-11-18T09:34:21+09:00",
-     "collected_at": "2026-11-29T11:13:51.017501+09:00"
+     "collected_at": "2026-11-29T14:13:10.342730+09:00"
     },
     "events": [],
     "review_reasons": [
