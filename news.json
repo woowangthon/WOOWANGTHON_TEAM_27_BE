@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T14:13:10.444762+09:00",
+ "generatedAt": "2026-11-30T00:08:46.619129+09:00",
  "windowDays": 14,
  "queries": [
   "버스 파업",
@@ -17,8 +17,18 @@
    "url": "https://www.ncloud.com/product/applicationService/naverApiHub"
   }
  ],
- "articles": 258,
+ "articles": 256,
  "searchResults": [
+  {
+   "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308201",
+   "title": "[구교훈의 팩트 폭격] 국민혈세 퍼붓는 서울시 버스 준공영제, 이대로 ...",
+   "query": "버스 파업"
+  },
+  {
+   "url": "http://www.inews24.com/view/2031604",
+   "title": "서울지하철, 파업 피했지만…'2인 1조' 과제는 여전",
+   "query": "버스 파업"
+  },
   {
    "url": "https://www.kbmaeil.com/article/20261129500231",
    "title": "철도 총파업 예고…TK 광역 출퇴근·연말 교통 차질 우려",
@@ -260,14 +270,9 @@
    "query": "버스 파업"
   },
   {
-   "url": "https://www.smartbizn.com/news/articleView.html?idxno=160668",
-   "title": "철도노조 준법투쟁에 열차 지연 우려…승객은 운행 확인하고 대체 교통...",
-   "query": "버스 파업"
-  },
-  {
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3763575",
-   "title": "전국 철도 '준법투쟁'으로 KTX·전철 지연 우려...환불·변경 위약금 면...",
-   "query": "버스 파업"
+   "url": "https://biz.heraldcorp.com/article/10953034?ref=naver",
+   "title": "주말에도 전철 157대 지연…철도노조 준법투쟁에 출근길 비상",
+   "query": "지하철 파업"
   },
   {
    "url": "https://www.newsis.com/view/NISX20261127_0003886873",
@@ -450,14 +455,64 @@
    "query": "지하철 파업"
   },
   {
-   "url": "https://www.dt.co.kr/article/12097462?ref=naver",
-   "title": "[속보] 전라선 무궁화호 등 열차 3대 운행중지…민노총 철도노조 투쟁에...",
-   "query": "지하철 파업"
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=567371",
+   "title": "주말에도 수도권 전철 지연 확대...30일 출근길 차질 우려",
+   "query": "철도 파업"
   },
   {
-   "url": "https://www.m-economynews.com/news/article.html?no=73641",
-   "title": "철도노조, 안전운행 투쟁 돌입...12월 10일 무기한 총파업 예고",
-   "query": "지하철 파업"
+   "url": "https://www.jemin.com/news/articleView.html?idxno=848903",
+   "title": "철도노조 준법투쟁에 주말 교통 차질…전철·일반열차 164편 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.kukinews.com/article/view/kuk202611290045",
+   "title": "철도노조 준법투쟁 12월4일까지…월요일 출근길도 차질 우려",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02046726645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "title": "철도노조 준법투쟁 나흘째…수도권 전철 10대 중 1대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.g-enews.com/view.php?ud=202611291915308455153ddfb15a_1",
+   "title": "수도권 '전철 지연' 52대 증가…노조, 4일까지 준법투쟁",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338119",
+   "title": "[포토] 내달 4일까지 준법투쟁…늦어지는 시민의 발",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261129_0003887807",
+   "title": "철도노조 준법투쟁 나흘째…수도권 전철 157대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2317208",
+   "title": "철도노조 준법투쟁 계속…열차 이용객 불편 이어져",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.ajunews.com/view/20261129151446797",
+   "title": "[르포] \"단추 없는 맨투맨에 안경 스티커까지\" 철도 지연 뚫고 몰린 중앙...",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261129_0003887681",
+   "title": "철도노조 준법투쟁 후 첫 주말, 서울역 상황은? [뉴시스Pic]",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.news1.kr/local/busan-gyeongnam/6369531",
+   "title": "준법투쟁 나흘째, 부산역 '10분 지연'…이용객들 \"미리 대비할 수밖에\"",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.imaeil.com/page/view/2026112609475408606",
+   "title": "[고속철도 통합 3개월, 서비스 질 하락] 열차도 승객도 늘었지만…경부...",
+   "query": "철도 파업"
   },
   {
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725200&ref=A",
@@ -570,41 +625,6 @@
    "query": "철도 파업"
   },
   {
-   "url": "https://www.khan.co.kr/article/202611271914001",
-   "title": "철도노조 ‘준법투쟁’ 이틀째···광역전철 445대 지연·일반열차 2대...",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.edaily.co.kr/News/Read?newsId=03391526645649984&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "title": "수도권 전철 400여대 지연…철도노조 투쟁에 주말 수험생도 비상",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.seoul.co.kr/news/society/2026/11/27/20261127500320?wlog_tag3=naver",
-   "title": "철도 쟁의 이틀째, 혼란 피했지만 수도권전철 ‘445대’ 20분 이상 지연",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.newsis.com/view/NISX20261127_0003886209",
-   "title": "철도노조 투쟁 이틀차, 열차 2대 운행 중지·454대 지연…주말이 '고비'",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724652&ref=A",
-   "title": "철도노조 준법 투쟁으로 열차 4백여 대 지연·2대 운행 중지",
-   "query": "철도 파업"
-  },
-  {
-   "url": "http://news.lghellovision.net/news/articleView.html?idxno=564093",
-   "title": "[다시보기] 헬로tv뉴스 전남광주 2026년 11월 27일",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724623&ref=A",
-   "title": "철도노조 준법 투쟁…일부 노선 지연 운행",
-   "query": "철도 파업"
-  },
-  {
    "url": "https://www.pressian.com/pages/articles/2026112611241511995?utm_source=naver&utm_medium=search",
    "title": "철도노조 준법투쟁 첫날 부산·울산 철도 차질, KTX·일반열차 지연",
    "query": "파업 예고 운행"
@@ -670,13 +690,13 @@
    "query": "파업 예고 운행"
   },
   {
-   "url": "https://www.seoul.co.kr/news/society/2026/11/26/20261126500342?wlog_tag3=naver",
-   "title": "철도노조 ‘태업’ 첫날 열차 지연 속출…일반열차 4편 ‘운행 중지’",
+   "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1556045",
+   "title": "[사설] 철도노사, 총파업 전에 합의 길 찾아라",
    "query": "파업 예고 운행"
   },
   {
-   "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1556045",
-   "title": "[사설] 철도노사, 총파업 전에 합의 길 찾아라",
+   "url": "https://www.seoul.co.kr/news/society/2026/11/26/20261126500342?wlog_tag3=naver",
+   "title": "철도노조 ‘태업’ 첫날 열차 지연 속출…일반열차 4편 ‘운행 중지’",
    "query": "파업 예고 운행"
   },
   {
@@ -690,13 +710,13 @@
    "query": "파업 예고 운행"
   },
   {
-   "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545122",
-   "title": "철도노조 준법투쟁 돌입…열차 지연에 시민 불편",
+   "url": "http://www.kwangju.co.kr/article.php?aid=1795691400805768006",
+   "title": "철도노조 ‘안전운행 투쟁’ 돌입…학교비정규직노조 총파업 예고",
    "query": "파업 예고 운행"
   },
   {
-   "url": "http://www.kwangju.co.kr/article.php?aid=1795691400805768006",
-   "title": "철도노조 ‘안전운행 투쟁’ 돌입…학교비정규직노조 총파업 예고",
+   "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545122",
+   "title": "철도노조 준법투쟁 돌입…열차 지연에 시민 불편",
    "query": "파업 예고 운행"
   },
   {
@@ -707,31 +727,6 @@
   {
    "url": "https://www.segye.com/newsView/20261126517018?OutUrl=naver",
    "title": "“도시락 싸야 하나”… 학교비정규직 27일 총파업 예고",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1556040",
-   "title": "철도노조 ‘안전운행 투쟁’… 도내 일부 열차 지연",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8723665&ref=A",
-   "title": "안전운행 투쟁에 열차 지연 속출…다음 달 총파업 예고",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.kmib.co.kr/article/20261126501690",
-   "title": "철도노조 준법투쟁 돌입…수도권 광역전철 수백대 지연",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.dailian.co.kr/news/view/1720306/?sc=Naver",
-   "title": "전철 늦고 열차 멈추고…철도노조 준법투쟁에 시민 발 묶였다",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2024079",
-   "title": "철도노조 안전운행 투쟁 '첫날'…일반열차 4대 운행 중지",
    "query": "파업 예고 운행"
   },
   {
@@ -848,6 +843,11 @@
    "url": "https://newscham.net/130177/",
    "title": "불타는 제네시스, 입 다문 현대차",
    "query": "집회 교통 통제"
+  },
+  {
+   "url": "https://www.chosun.com/opinion/specialist_column/2026/11/30/3DPHSID4SBA67EQU3W5FRBZ7CY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "title": "[심찬구의 스포츠 르네상스] 서울 ‘러닝 붐’과 시민 불편… 발상의 전...",
+   "query": "마라톤 도로 통제"
   },
   {
    "url": "https://www.sedaily.com/article/20120093?ref=naver",
@@ -1090,11 +1090,6 @@
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.incheontoday.com/news/articleView.html?idxno=326777",
-   "title": "인천시 \"마라톤 성황\" 자평···영종엔 출근길 불편·쓰레기만 남아",
-   "query": "마라톤 도로 통제"
-  },
-  {
    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3763580",
    "title": "장림포구서 '부네치아 낙낙데이' 개최…28일 '낙화놀이' 선보여",
    "query": "축제 버스 우회"
@@ -1180,13 +1175,13 @@
    "query": "축제 버스 우회"
   },
   {
-   "url": "https://www.segye.com/newsView/20261123513308?OutUrl=naver",
-   "title": "“달구벌이 들썩인다”…삼성 라이온즈, 29일 20년 만의 도심 카퍼레이...",
+   "url": "https://www.idaegu.com/news/articleView.html?idxno=667215",
+   "title": "20년 만에 대구 도심에 삼성라이온즈 우승 카퍼레이드…'V9' 감동 다시 한...",
    "query": "축제 버스 우회"
   },
   {
-   "url": "https://www.idaegu.com/news/articleView.html?idxno=667215",
-   "title": "20년 만에 대구 도심에 삼성라이온즈 우승 카퍼레이드…'V9' 감동 다시 한...",
+   "url": "https://www.segye.com/newsView/20261123513308?OutUrl=naver",
+   "title": "“달구벌이 들썩인다”…삼성 라이온즈, 29일 20년 만의 도심 카퍼레이...",
    "query": "축제 버스 우회"
   },
   {
@@ -1303,14 +1298,56 @@
    "url": "https://news.tf.co.kr/read/national/2389130.htm",
    "title": "[울산 소식] 수능일 오전 버스 정시 운행 지원 강화…지각 우려 수험생...",
    "query": "축제 버스 우회"
-  },
-  {
-   "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=450475",
-   "title": "330년 전 조선으로의 시간여행… 전주 도심 수놓은 '태조어진 봉안행렬...",
-   "query": "축제 버스 우회"
   }
  ],
  "strikes": [
+  {
+   "id": "3c39741ea6862460",
+   "mode": "bus",
+   "operator": "서울시 버스",
+   "regions": [
+    "서울"
+   ],
+   "status": "ended",
+   "quote": "지난 9월 16일 예고됐던 서울시 버스 파업이 노사 합의로 일단락됐지만",
+   "articleTitle": "[구교훈의 팩트 폭격] 국민혈세 퍼붓는 서울시 버스 준공영제, 이대로 ...",
+   "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308201",
+   "publishedAt": "2026-11-29T17:28:00.000",
+   "sourceCount": 1,
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "dde74bf060fae472",
+   "mode": "subway",
+   "operator": "서울지하철",
+   "regions": [
+    "서울"
+   ],
+   "status": "withdrawn",
+   "quote": "3개 노조는 이번 합의에 따라 예고했던 총파업을 철회했다.",
+   "articleTitle": "서울지하철, 파업 피했지만…'2인 1조' 과제는 여전",
+   "url": "http://www.inews24.com/view/2031604",
+   "publishedAt": "2026-11-29T16:38:00.000",
+   "sourceCount": 1,
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "df1a601b6ddbcc55",
+   "mode": "rail",
+   "operator": "전국철도노동조합",
+   "regions": [
+    "전국"
+   ],
+   "status": "conditional",
+   "quote": "사측이 진전된 교섭안을 제시하지 않을 경우 같은 달 10일 오전 9시부터 무기한 총파업에 돌입한다.",
+   "start": "2026-12-10",
+   "dateQuote": "같은 달 10일",
+   "articleTitle": "철도노조 준법투쟁 후 첫 주말, 서울역 상황은? [뉴시스Pic]",
+   "url": "https://www.newsis.com/view/NISX20261129_0003887681",
+   "publishedAt": "2026-11-29T15:12:00.000",
+   "sourceCount": 3,
+   "model": "gemini-3.5-flash-lite"
+  },
   {
    "id": "3e2667d2533052b4",
    "mode": "subway",
@@ -1323,7 +1360,7 @@
    "articleTitle": "연례행사된 파업 예고…악순환 끊을 해법은[대중교통 분쟁③]",
    "url": "https://www.newsis.com/view/NISX20261126_0003883588",
    "publishedAt": "2026-11-29T08:03:00.000",
-   "sourceCount": 3,
+   "sourceCount": 4,
    "model": "gemini-3.5-flash-lite"
   },
   {
@@ -1355,7 +1392,7 @@
    "articleTitle": "철도노조 준법투쟁 첫 주말…전라선 최대 20분 지연·큰 불편은 없어",
    "url": "https://www.news1.kr/local/gwangju-jeonnam/6369112",
    "publishedAt": "2026-11-28T13:37:00.000",
-   "sourceCount": 4,
+   "sourceCount": 3,
    "model": "gemini-3.1-flash-lite"
   },
   {
@@ -1374,24 +1411,6 @@
    "publishedAt": "2026-11-27T21:37:00.000",
    "sourceCount": 15,
    "model": "gemini-3.1-flash-lite"
-  },
-  {
-   "id": "822b2815b77e8083",
-   "mode": "rail",
-   "operator": "전국철도노동조합",
-   "regions": [
-    "부산",
-    "울산"
-   ],
-   "status": "scheduled",
-   "quote": "12월 10일 총파업 예고",
-   "start": "2026-12-10",
-   "dateQuote": "12월 10일",
-   "articleTitle": "철도노조 준법투쟁 첫날 부산·울산 철도 차질, KTX·일반열차 지연",
-   "url": "https://www.pressian.com/pages/articles/2026112611241511995?utm_source=naver&utm_medium=search",
-   "publishedAt": "2026-11-27T14:34:00.000",
-   "sourceCount": 1,
-   "model": "gemini-3.5-flash-lite"
   },
   {
    "id": "075a6ed26241d260",
@@ -1421,11 +1440,11 @@
    "status": "conditional",
    "quote": "노사가 접점을 찾지 못하면 내달 10일로 예고된 총파업으로",
    "start": "2026-12-10",
-   "dateQuote": "12월 10일",
+   "dateQuote": "다음 달 10일",
    "articleTitle": "철도 준법투쟁 첫날부터 운행 차질…총파업 우려 커져",
    "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2316661",
    "publishedAt": "2026-11-26T16:55:00.000",
-   "sourceCount": 2,
+   "sourceCount": 4,
    "model": "gemini-3.5-flash-lite"
   }
  ],
@@ -20534,345 +20553,6 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-11-29T14:12:49.329725+09:00",
-   "conflict": false,
-   "demo": false,
-   "disruption_confirmed": false,
-   "event_id": "9e74898f59442bcb0a342fe6",
-   "event_name": "파업 사건",
-   "evidence": [
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/article_relevance",
-     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
-     "reference_source": null,
-     "source_id": "063889ba06631932ed80cbb6",
-     "source_part": "body",
-     "source_revision": "9cd106f1fea7ef02a3efa615"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/transport_mode",
-     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
-     "reference_source": null,
-     "source_id": "063889ba06631932ed80cbb6",
-     "source_part": "body",
-     "source_revision": "9cd106f1fea7ef02a3efa615"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/affected_regions",
-     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
-     "reference_source": null,
-     "source_id": "063889ba06631932ed80cbb6",
-     "source_part": "body",
-     "source_revision": "9cd106f1fea7ef02a3efa615"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/affected_routes",
-     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
-     "reference_source": null,
-     "source_id": "063889ba06631932ed80cbb6",
-     "source_part": "body",
-     "source_revision": "9cd106f1fea7ef02a3efa615"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/strike_status",
-     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
-     "reference_source": null,
-     "source_id": "063889ba06631932ed80cbb6",
-     "source_part": "body",
-     "source_revision": "9cd106f1fea7ef02a3efa615"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/service_status",
-     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
-     "reference_source": null,
-     "source_id": "063889ba06631932ed80cbb6",
-     "source_part": "body",
-     "source_revision": "9cd106f1fea7ef02a3efa615"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/normal_service_exceptions",
-     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
-     "reference_source": null,
-     "source_id": "063889ba06631932ed80cbb6",
-     "source_part": "body",
-     "source_revision": "9cd106f1fea7ef02a3efa615"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/alternative_services",
-     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
-     "reference_source": null,
-     "source_id": "063889ba06631932ed80cbb6",
-     "source_part": "body",
-     "source_revision": "9cd106f1fea7ef02a3efa615"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/start",
-     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
-     "reference_source": null,
-     "source_id": "063889ba06631932ed80cbb6",
-     "source_part": "body",
-     "source_revision": "9cd106f1fea7ef02a3efa615"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/end",
-     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
-     "reference_source": null,
-     "source_id": "063889ba06631932ed80cbb6",
-     "source_part": "body",
-     "source_revision": "9cd106f1fea7ef02a3efa615"
-    }
-   ],
-   "exceptions": [],
-   "id": "0a7d66289851fe91a01d264a",
-   "modes": [
-    "subway"
-   ],
-   "period": {
-    "condition": null,
-    "end": {
-     "assertion": "unknown",
-     "basis": "unknown",
-     "date": null,
-     "open_ended": null,
-     "raw": null,
-     "time": null,
-     "timezone": "Asia/Seoul"
-    },
-    "precision": "PARTIAL",
-    "start": {
-     "assertion": "unknown",
-     "basis": "unknown",
-     "date": null,
-     "open_ended": null,
-     "raw": null,
-     "time": null,
-     "timezone": "Asia/Seoul"
-    }
-   },
-   "published_at": "2026-11-29T08:36:24+09:00",
-   "review_reasons": [
-    "DATE_UNCONFIRMED"
-   ],
-   "scope": [
-    {
-     "derivation": "article_explicit",
-     "normalized_name": "1호선",
-     "raw": "1호선",
-     "reference_id": null,
-     "reference_source": null,
-     "region": "서울"
-    },
-    {
-     "derivation": "article_explicit",
-     "normalized_name": "서울역",
-     "raw": "서울역",
-     "reference_id": null,
-     "reference_source": null,
-     "region": "서울"
-    }
-   ],
-   "service_status": [],
-   "source_url": "https://www.newsis.com/view/NISX20261126_0003883588",
-   "status": "ANNOUNCED",
-   "status_effective_at": null,
-   "strike_status": "scheduled",
-   "type": "STRIKE",
-   "updated_at": null,
-   "version": 1,
-   "body_verified": true
-  },
-  {
-   "assertion": "planned",
-   "checked_at": "2026-11-29T14:12:52.194081+09:00",
-   "conflict": false,
-   "demo": false,
-   "disruption_confirmed": false,
-   "event_id": "58633fafcdb61c9aeaa830fd",
-   "event_name": "서울교통공사",
-   "evidence": [
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/article_relevance",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/transport_mode",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/affected_regions",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/affected_routes",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/strike_status",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/service_status",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/normal_service_exceptions",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/alternative_services",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/start",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/end",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    }
-   ],
-   "exceptions": [],
-   "id": "ef9410b1f8e95ea2ca163360",
-   "modes": [
-    "subway"
-   ],
-   "period": {
-    "condition": null,
-    "end": {
-     "assertion": "unknown",
-     "basis": "unknown",
-     "date": null,
-     "open_ended": null,
-     "raw": null,
-     "time": null,
-     "timezone": "Asia/Seoul"
-    },
-    "precision": "PARTIAL",
-    "start": {
-     "assertion": "unknown",
-     "basis": "unknown",
-     "date": null,
-     "open_ended": null,
-     "raw": null,
-     "time": null,
-     "timezone": "Asia/Seoul"
-    }
-   },
-   "published_at": "2026-11-25T10:20:03+09:00",
-   "review_reasons": [
-    "UNSUPPORTED_OR_AMBIGUOUS_STATUS",
-    "DATE_UNCONFIRMED"
-   ],
-   "scope": [
-    {
-     "derivation": "article_explicit",
-     "normalized_name": "8호선",
-     "raw": "8호선",
-     "reference_id": null,
-     "reference_source": null,
-     "region": "서울"
-    },
-    {
-     "derivation": "article_explicit",
-     "normalized_name": "서울역",
-     "raw": "서울역",
-     "reference_id": null,
-     "reference_source": null,
-     "region": "서울"
-    }
-   ],
-   "service_status": [],
-   "source_url": "https://www.newsis.com/view/NISX20261125_0003882314",
-   "status": "UNKNOWN",
-   "status_effective_at": null,
-   "strike_status": "unknown",
-   "type": "STRIKE",
-   "updated_at": null,
-   "version": 1,
-   "body_verified": true
-  },
-  {
-   "assertion": "planned",
    "checked_at": "2026-11-29T14:12:54.198324+09:00",
    "conflict": false,
    "demo": false,
@@ -21043,7 +20723,346 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-11-29T14:13:03.491140+09:00",
+   "checked_at": "2026-11-30T00:08:24.550129+09:00",
+   "conflict": false,
+   "demo": false,
+   "disruption_confirmed": false,
+   "event_id": "9e74898f59442bcb0a342fe6",
+   "event_name": "파업 사건",
+   "evidence": [
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/article_relevance",
+     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
+     "reference_source": null,
+     "source_id": "063889ba06631932ed80cbb6",
+     "source_part": "body",
+     "source_revision": "9cd106f1fea7ef02a3efa615"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/transport_mode",
+     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
+     "reference_source": null,
+     "source_id": "063889ba06631932ed80cbb6",
+     "source_part": "body",
+     "source_revision": "9cd106f1fea7ef02a3efa615"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/affected_regions",
+     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
+     "reference_source": null,
+     "source_id": "063889ba06631932ed80cbb6",
+     "source_part": "body",
+     "source_revision": "9cd106f1fea7ef02a3efa615"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/affected_routes",
+     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
+     "reference_source": null,
+     "source_id": "063889ba06631932ed80cbb6",
+     "source_part": "body",
+     "source_revision": "9cd106f1fea7ef02a3efa615"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/strike_status",
+     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
+     "reference_source": null,
+     "source_id": "063889ba06631932ed80cbb6",
+     "source_part": "body",
+     "source_revision": "9cd106f1fea7ef02a3efa615"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/service_status",
+     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
+     "reference_source": null,
+     "source_id": "063889ba06631932ed80cbb6",
+     "source_part": "body",
+     "source_revision": "9cd106f1fea7ef02a3efa615"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/normal_service_exceptions",
+     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
+     "reference_source": null,
+     "source_id": "063889ba06631932ed80cbb6",
+     "source_part": "body",
+     "source_revision": "9cd106f1fea7ef02a3efa615"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/alternative_services",
+     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
+     "reference_source": null,
+     "source_id": "063889ba06631932ed80cbb6",
+     "source_part": "body",
+     "source_revision": "9cd106f1fea7ef02a3efa615"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/start",
+     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
+     "reference_source": null,
+     "source_id": "063889ba06631932ed80cbb6",
+     "source_part": "body",
+     "source_revision": "9cd106f1fea7ef02a3efa615"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/end",
+     "quote": "[서울=뉴시스] 조성우 기자 = 서울 지하철 노사가 올해 임금·단체협약을 위한 최종 교섭에 나서는 24일 오전 서울 중구 지하철 1호선 서울역 승강장이 시민들로 붐비고 있다.노사가 합의를 이루지 못할 경우 노조는 25일부터 파업에 돌입할 예정이다.",
+     "reference_source": null,
+     "source_id": "063889ba06631932ed80cbb6",
+     "source_part": "body",
+     "source_revision": "9cd106f1fea7ef02a3efa615"
+    }
+   ],
+   "exceptions": [],
+   "id": "0a7d66289851fe91a01d264a",
+   "modes": [
+    "subway"
+   ],
+   "period": {
+    "condition": null,
+    "end": {
+     "assertion": "unknown",
+     "basis": "unknown",
+     "date": null,
+     "open_ended": null,
+     "raw": null,
+     "time": null,
+     "timezone": "Asia/Seoul"
+    },
+    "precision": "PARTIAL",
+    "start": {
+     "assertion": "unknown",
+     "basis": "unknown",
+     "date": null,
+     "open_ended": null,
+     "raw": null,
+     "time": null,
+     "timezone": "Asia/Seoul"
+    }
+   },
+   "published_at": "2026-11-29T08:36:24+09:00",
+   "review_reasons": [
+    "DATE_UNCONFIRMED"
+   ],
+   "scope": [
+    {
+     "derivation": "article_explicit",
+     "normalized_name": "1호선",
+     "raw": "1호선",
+     "reference_id": null,
+     "reference_source": null,
+     "region": "서울"
+    },
+    {
+     "derivation": "article_explicit",
+     "normalized_name": "서울역",
+     "raw": "서울역",
+     "reference_id": null,
+     "reference_source": null,
+     "region": "서울"
+    }
+   ],
+   "service_status": [],
+   "source_url": "https://www.newsis.com/view/NISX20261126_0003883588",
+   "status": "ANNOUNCED",
+   "status_effective_at": null,
+   "strike_status": "scheduled",
+   "type": "STRIKE",
+   "updated_at": null,
+   "version": 1,
+   "body_verified": true
+  },
+  {
+   "assertion": "planned",
+   "checked_at": "2026-11-30T00:08:26.409820+09:00",
+   "conflict": false,
+   "demo": false,
+   "disruption_confirmed": false,
+   "event_id": "58633fafcdb61c9aeaa830fd",
+   "event_name": "서울교통공사",
+   "evidence": [
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/article_relevance",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/transport_mode",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/affected_regions",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/affected_routes",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/strike_status",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/service_status",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/normal_service_exceptions",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/alternative_services",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/start",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/end",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    }
+   ],
+   "exceptions": [],
+   "id": "ef9410b1f8e95ea2ca163360",
+   "modes": [
+    "subway"
+   ],
+   "period": {
+    "condition": null,
+    "end": {
+     "assertion": "unknown",
+     "basis": "unknown",
+     "date": null,
+     "open_ended": null,
+     "raw": null,
+     "time": null,
+     "timezone": "Asia/Seoul"
+    },
+    "precision": "PARTIAL",
+    "start": {
+     "assertion": "unknown",
+     "basis": "unknown",
+     "date": null,
+     "open_ended": null,
+     "raw": null,
+     "time": null,
+     "timezone": "Asia/Seoul"
+    }
+   },
+   "published_at": "2026-11-25T10:20:03+09:00",
+   "review_reasons": [
+    "UNSUPPORTED_OR_AMBIGUOUS_STATUS",
+    "DATE_UNCONFIRMED"
+   ],
+   "scope": [
+    {
+     "derivation": "article_explicit",
+     "normalized_name": "8호선",
+     "raw": "8호선",
+     "reference_id": null,
+     "reference_source": null,
+     "region": "서울"
+    },
+    {
+     "derivation": "article_explicit",
+     "normalized_name": "서울역",
+     "raw": "서울역",
+     "reference_id": null,
+     "reference_source": null,
+     "region": "서울"
+    }
+   ],
+   "service_status": [],
+   "source_url": "https://www.newsis.com/view/NISX20261125_0003882314",
+   "status": "UNKNOWN",
+   "status_effective_at": null,
+   "strike_status": "unknown",
+   "type": "STRIKE",
+   "updated_at": null,
+   "version": 1,
+   "body_verified": true
+  },
+  {
+   "assertion": "planned",
+   "checked_at": "2026-11-30T00:08:38.540612+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
@@ -21279,7 +21298,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261126_0003883588",
       "published_at": "2026-11-29T08:36:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T14:12:49.329725+09:00",
+      "collected_at": "2026-11-30T00:08:24.550129+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21423,7 +21442,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261126_0003883588",
       "published_at": "2026-11-29T08:36:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T14:12:49.329725+09:00",
+      "collected_at": "2026-11-30T00:08:24.550129+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21540,7 +21559,7 @@
      "source_revision": "9cd106f1fea7ef02a3efa615",
      "published_at": "2026-11-29T08:36:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T14:12:49.329725+09:00"
+     "collected_at": "2026-11-30T00:08:24.550129+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21610,7 +21629,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261127_0003886873",
       "published_at": "2026-11-29T08:34:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T14:12:52.194081+09:00",
+      "collected_at": "2026-11-30T00:08:26.409820+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21730,7 +21749,7 @@
      "source_revision": "3d6cddfe7b61c7cab40a77fc",
      "published_at": "2026-11-29T08:34:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T14:12:52.194081+09:00"
+     "collected_at": "2026-11-30T00:08:26.409820+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21739,176 +21758,145 @@
   {
    "strikes": [
     {
-     "article_relevance": "related",
-     "transport_mode": "rail",
-     "affected_regions": [
-      {
-       "raw": "서울",
-       "normalized_name": "서울",
-       "region": "서울",
-       "reference_id": null,
-       "derivation": "article_explicit",
-       "reference_source": null
-      }
-     ],
-     "affected_routes": [
-      {
-       "raw": "서울역",
-       "normalized_name": "서울역",
-       "region": "서울",
-       "reference_id": null,
-       "derivation": "article_explicit",
-       "reference_source": null
-      },
-      {
-       "raw": "개선",
-       "normalized_name": "개선",
-       "region": "서울",
-       "reference_id": null,
-       "derivation": "article_explicit",
-       "reference_source": null
-      }
-     ],
+     "article_relevance": "unrelated",
+     "transport_mode": "unknown",
+     "affected_regions": [],
+     "affected_routes": [],
      "start": {
-      "raw": "오전 9시",
-      "date": null,
-      "time": "09:00",
-      "timezone": "Asia/Seoul",
-      "basis": "explicit",
-      "assertion": "planned",
-      "open_ended": null
-     },
-     "end": {
-      "raw": "무기한",
+      "raw": null,
       "date": null,
       "time": null,
       "timezone": "Asia/Seoul",
       "basis": "unknown",
       "assertion": "unknown",
-      "open_ended": true
+      "open_ended": null
+     },
+     "end": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
      },
      "strike_status": {
       "value": "unknown",
-      "conditions": [
-       "[서울=뉴시스] 전신 기자 = 27일 서울역에 철도노조의 준법투쟁으로 인해 일부 열차 운행이 지연될 수 있다는 안내 문구가 표시돼 있다.철도노조는 인력 충원, 승진제도 개선 등을 요구하며 다음달 4일까지 준법투쟁을 이어간 뒤 요구사항을 받아들이지 않으면 10일 오전 9시부터 무기한 총파업에 나설 계획이다."
-      ],
-      "scope_raw": "[서울=뉴시스] 전신 기자 = 27일 서울역에 철도노조의 준법투쟁으로 인해 일부 열차 운행이 지연될 수 있다는 안내 문구가 표시돼 있다.철도노조는 인력 충원, 승진제도 개선 등을 요구하며 다음달 4일까지 준법투쟁을 이어간 뒤 요구사항을 받아들이지 않으면 10일 오전 9시부터 무기한 총파업에 나설 계획이다.",
+      "conditions": [],
+      "scope_raw": null,
       "effective_at": null
      },
      "service_status": [],
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.newsis.com/view/NISX20261128_0003887071",
-      "published_at": "2026-11-28T18:53:35+09:00",
+      "source_url": "https://www.newsis.com/view/NISX20261129_0003887807",
+      "published_at": "2026-11-29T18:21:10+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T14:12:54.198324+09:00",
+      "collected_at": "2026-11-30T00:08:28.440429+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "[서울=뉴시스] 전신 기자 = 27일 서울역에 철도노조의 준법투쟁으로 인해 일부 열차 운행이 지연될 수 있다는 안내 문구가 표시돼 있다.철도노조는 인력 충원, 승진제도 개선 등을 요구하며 다음달 4일까지 준법투쟁을 이어간 뒤 요구사항을 받아들이지 않으면 10일 오전 9시부터 무기한 총파업에 나설 계획이다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "503cc805cf78f437ee9f1340",
-        "source_revision": "28bc87be3db6accf1019abe0",
+        "source_id": "4d169029020030547781a2bc",
+        "source_revision": "1eeb8f31b25df6be7929e607",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "[서울=뉴시스] 전신 기자 = 27일 서울역에 철도노조의 준법투쟁으로 인해 일부 열차 운행이 지연될 수 있다는 안내 문구가 표시돼 있다.철도노조는 인력 충원, 승진제도 개선 등을 요구하며 다음달 4일까지 준법투쟁을 이어간 뒤 요구사항을 받아들이지 않으면 10일 오전 9시부터 무기한 총파업에 나설 계획이다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "503cc805cf78f437ee9f1340",
-        "source_revision": "28bc87be3db6accf1019abe0",
+        "source_id": "4d169029020030547781a2bc",
+        "source_revision": "1eeb8f31b25df6be7929e607",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "[서울=뉴시스] 전신 기자 = 27일 서울역에 철도노조의 준법투쟁으로 인해 일부 열차 운행이 지연될 수 있다는 안내 문구가 표시돼 있다.철도노조는 인력 충원, 승진제도 개선 등을 요구하며 다음달 4일까지 준법투쟁을 이어간 뒤 요구사항을 받아들이지 않으면 10일 오전 9시부터 무기한 총파업에 나설 계획이다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "503cc805cf78f437ee9f1340",
-        "source_revision": "28bc87be3db6accf1019abe0",
+        "source_id": "4d169029020030547781a2bc",
+        "source_revision": "1eeb8f31b25df6be7929e607",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "[서울=뉴시스] 전신 기자 = 27일 서울역에 철도노조의 준법투쟁으로 인해 일부 열차 운행이 지연될 수 있다는 안내 문구가 표시돼 있다.철도노조는 인력 충원, 승진제도 개선 등을 요구하며 다음달 4일까지 준법투쟁을 이어간 뒤 요구사항을 받아들이지 않으면 10일 오전 9시부터 무기한 총파업에 나설 계획이다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "503cc805cf78f437ee9f1340",
-        "source_revision": "28bc87be3db6accf1019abe0",
+        "source_id": "4d169029020030547781a2bc",
+        "source_revision": "1eeb8f31b25df6be7929e607",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "[서울=뉴시스] 전신 기자 = 27일 서울역에 철도노조의 준법투쟁으로 인해 일부 열차 운행이 지연될 수 있다는 안내 문구가 표시돼 있다.철도노조는 인력 충원, 승진제도 개선 등을 요구하며 다음달 4일까지 준법투쟁을 이어간 뒤 요구사항을 받아들이지 않으면 10일 오전 9시부터 무기한 총파업에 나설 계획이다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "503cc805cf78f437ee9f1340",
-        "source_revision": "28bc87be3db6accf1019abe0",
+        "source_id": "4d169029020030547781a2bc",
+        "source_revision": "1eeb8f31b25df6be7929e607",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "[서울=뉴시스] 전신 기자 = 27일 서울역에 철도노조의 준법투쟁으로 인해 일부 열차 운행이 지연될 수 있다는 안내 문구가 표시돼 있다.철도노조는 인력 충원, 승진제도 개선 등을 요구하며 다음달 4일까지 준법투쟁을 이어간 뒤 요구사항을 받아들이지 않으면 10일 오전 9시부터 무기한 총파업에 나설 계획이다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "503cc805cf78f437ee9f1340",
-        "source_revision": "28bc87be3db6accf1019abe0",
+        "source_id": "4d169029020030547781a2bc",
+        "source_revision": "1eeb8f31b25df6be7929e607",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "[서울=뉴시스] 전신 기자 = 27일 서울역에 철도노조의 준법투쟁으로 인해 일부 열차 운행이 지연될 수 있다는 안내 문구가 표시돼 있다.철도노조는 인력 충원, 승진제도 개선 등을 요구하며 다음달 4일까지 준법투쟁을 이어간 뒤 요구사항을 받아들이지 않으면 10일 오전 9시부터 무기한 총파업에 나설 계획이다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "503cc805cf78f437ee9f1340",
-        "source_revision": "28bc87be3db6accf1019abe0",
+        "source_id": "4d169029020030547781a2bc",
+        "source_revision": "1eeb8f31b25df6be7929e607",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "[서울=뉴시스] 전신 기자 = 27일 서울역에 철도노조의 준법투쟁으로 인해 일부 열차 운행이 지연될 수 있다는 안내 문구가 표시돼 있다.철도노조는 인력 충원, 승진제도 개선 등을 요구하며 다음달 4일까지 준법투쟁을 이어간 뒤 요구사항을 받아들이지 않으면 10일 오전 9시부터 무기한 총파업에 나설 계획이다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "503cc805cf78f437ee9f1340",
-        "source_revision": "28bc87be3db6accf1019abe0",
+        "source_id": "4d169029020030547781a2bc",
+        "source_revision": "1eeb8f31b25df6be7929e607",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "[서울=뉴시스] 전신 기자 = 27일 서울역에 철도노조의 준법투쟁으로 인해 일부 열차 운행이 지연될 수 있다는 안내 문구가 표시돼 있다.철도노조는 인력 충원, 승진제도 개선 등을 요구하며 다음달 4일까지 준법투쟁을 이어간 뒤 요구사항을 받아들이지 않으면 10일 오전 9시부터 무기한 총파업에 나설 계획이다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "503cc805cf78f437ee9f1340",
-        "source_revision": "28bc87be3db6accf1019abe0",
+        "source_id": "4d169029020030547781a2bc",
+        "source_revision": "1eeb8f31b25df6be7929e607",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "[서울=뉴시스] 전신 기자 = 27일 서울역에 철도노조의 준법투쟁으로 인해 일부 열차 운행이 지연될 수 있다는 안내 문구가 표시돼 있다.철도노조는 인력 충원, 승진제도 개선 등을 요구하며 다음달 4일까지 준법투쟁을 이어간 뒤 요구사항을 받아들이지 않으면 10일 오전 9시부터 무기한 총파업에 나설 계획이다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "503cc805cf78f437ee9f1340",
-        "source_revision": "28bc87be3db6accf1019abe0",
+        "source_id": "4d169029020030547781a2bc",
+        "source_revision": "1eeb8f31b25df6be7929e607",
         "reference_source": null
        }
       ],
-      "review_reasons": [
-       "UNSUPPORTED_OR_AMBIGUOUS_STATUS",
-       "DATE_UNCONFIRMED"
-      ]
+      "review_reasons": []
      }
     }
    ],
@@ -21917,12 +21905,12 @@
     "article_relevance": "unrelated",
     "processing_status": "success",
     "source": {
-     "source_id": "503cc805cf78f437ee9f1340",
-     "source_url": "https://www.newsis.com/view/NISX20261128_0003887071",
-     "source_revision": "28bc87be3db6accf1019abe0",
-     "published_at": "2026-11-28T18:53:35+09:00",
+     "source_id": "4d169029020030547781a2bc",
+     "source_url": "https://www.newsis.com/view/NISX20261129_0003887807",
+     "source_revision": "1eeb8f31b25df6be7929e607",
+     "published_at": "2026-11-29T18:21:10+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T14:12:54.198324+09:00"
+     "collected_at": "2026-11-30T00:08:28.440429+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21968,7 +21956,7 @@
       "source_url": "https://www.hankyung.com/article/202611274537i",
       "published_at": "2026-11-27T12:33:02+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T14:12:56.475634+09:00",
+      "collected_at": "2026-11-30T00:08:30.695613+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22085,7 +22073,7 @@
      "source_revision": "569a6d7d80d998edfcb48f04",
      "published_at": "2026-11-27T12:33:02+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T14:12:56.475634+09:00"
+     "collected_at": "2026-11-30T00:08:30.695613+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22131,7 +22119,7 @@
       "source_url": "https://www.hankyung.com/article/2026112500296",
       "published_at": "2026-11-26T06:30:02+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T14:12:58.476223+09:00",
+      "collected_at": "2026-11-30T00:08:32.703508+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22248,7 +22236,7 @@
      "source_revision": "cea61335cc59b0fc95c3cb16",
      "published_at": "2026-11-26T06:30:02+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T14:12:58.476223+09:00"
+     "collected_at": "2026-11-30T00:08:32.703508+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22292,7 +22280,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261126_0003885344",
       "published_at": "2026-11-27T10:03:47+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T14:12:59.034003+09:00",
+      "collected_at": "2026-11-30T00:08:33.453479+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22409,7 +22397,7 @@
      "source_revision": "a0fc11fac5214b50223eb675",
      "published_at": "2026-11-27T10:03:47+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T14:12:59.034003+09:00"
+     "collected_at": "2026-11-30T00:08:33.453479+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22453,7 +22441,7 @@
       "source_url": "https://www.seoul.co.kr/news/society/2026/11/25/20261125500215?wlog_tag3=naver",
       "published_at": "2026-11-25T15:48:27+09:00",
       "updated_at": "2026-11-25T15:48:27+09:00",
-      "collected_at": "2026-11-29T14:13:02.889427+09:00",
+      "collected_at": "2026-11-30T00:08:38.031784+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22570,7 +22558,7 @@
      "source_revision": "1f1cad3c054fcf3d2d5157ed",
      "published_at": "2026-11-25T15:48:27+09:00",
      "updated_at": "2026-11-25T15:48:27+09:00",
-     "collected_at": "2026-11-29T14:13:02.889427+09:00"
+     "collected_at": "2026-11-30T00:08:38.031784+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22640,7 +22628,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261128_0003887093",
       "published_at": "2026-11-29T08:30:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T14:13:03.491140+09:00",
+      "collected_at": "2026-11-30T00:08:38.540612+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22760,7 +22748,7 @@
      "source_revision": "130e9c6298915d8667b53c9f",
      "published_at": "2026-11-29T08:30:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T14:13:03.491140+09:00"
+     "collected_at": "2026-11-30T00:08:38.540612+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22806,7 +22794,7 @@
       "source_url": "https://www.yna.co.kr/view/AKR20261127162600004?input=1195m",
       "published_at": "2026-11-27T19:29:52+09:00",
       "updated_at": "2026-11-27T19:33:15+09:00",
-      "collected_at": "2026-11-29T14:13:06.816553+09:00",
+      "collected_at": "2026-11-30T00:08:42.854416+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22923,7 +22911,7 @@
      "source_revision": "11c223ba43ac96321d2659ad",
      "published_at": "2026-11-27T19:29:52+09:00",
      "updated_at": "2026-11-27T19:33:15+09:00",
-     "collected_at": "2026-11-29T14:13:06.816553+09:00"
+     "collected_at": "2026-11-30T00:08:42.854416+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22964,109 +22952,109 @@
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.newsis.com/view/NISX20261128_0003887136",
-      "published_at": "2026-11-28T17:57:13+09:00",
+      "source_url": "https://www.newsis.com/view/NISX20261129_0003887681",
+      "published_at": "2026-11-29T15:12:47+09:00",
       "updated_at": null,
-      "collected_at": "2026-11-29T14:13:07.280517+09:00",
+      "collected_at": "2026-11-30T00:08:43.383115+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "[서울=뉴시스] 고선영 기자 = 28일 오전 서울 성동구 한양대학교에서 2027학년도 수시모집 논술고사를 마치고 수험생들이 나오는 모습.2026.11.28. *재판매 및 DB 금지",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "7f303c4897390c3f88d20b7a",
-        "source_revision": "6fedecec9cb300277fa71e17",
+        "source_id": "d540f1f3b6b943a332e45ec2",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "[서울=뉴시스] 고선영 기자 = 28일 오전 서울 성동구 한양대학교에서 2027학년도 수시모집 논술고사를 마치고 수험생들이 나오는 모습.2026.11.28. *재판매 및 DB 금지",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "7f303c4897390c3f88d20b7a",
-        "source_revision": "6fedecec9cb300277fa71e17",
+        "source_id": "d540f1f3b6b943a332e45ec2",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "[서울=뉴시스] 고선영 기자 = 28일 오전 서울 성동구 한양대학교에서 2027학년도 수시모집 논술고사를 마치고 수험생들이 나오는 모습.2026.11.28. *재판매 및 DB 금지",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "7f303c4897390c3f88d20b7a",
-        "source_revision": "6fedecec9cb300277fa71e17",
+        "source_id": "d540f1f3b6b943a332e45ec2",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "[서울=뉴시스] 고선영 기자 = 28일 오전 서울 성동구 한양대학교에서 2027학년도 수시모집 논술고사를 마치고 수험생들이 나오는 모습.2026.11.28. *재판매 및 DB 금지",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "7f303c4897390c3f88d20b7a",
-        "source_revision": "6fedecec9cb300277fa71e17",
+        "source_id": "d540f1f3b6b943a332e45ec2",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "[서울=뉴시스] 고선영 기자 = 28일 오전 서울 성동구 한양대학교에서 2027학년도 수시모집 논술고사를 마치고 수험생들이 나오는 모습.2026.11.28. *재판매 및 DB 금지",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "7f303c4897390c3f88d20b7a",
-        "source_revision": "6fedecec9cb300277fa71e17",
+        "source_id": "d540f1f3b6b943a332e45ec2",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "[서울=뉴시스] 고선영 기자 = 28일 오전 서울 성동구 한양대학교에서 2027학년도 수시모집 논술고사를 마치고 수험생들이 나오는 모습.2026.11.28. *재판매 및 DB 금지",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "7f303c4897390c3f88d20b7a",
-        "source_revision": "6fedecec9cb300277fa71e17",
+        "source_id": "d540f1f3b6b943a332e45ec2",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "[서울=뉴시스] 고선영 기자 = 28일 오전 서울 성동구 한양대학교에서 2027학년도 수시모집 논술고사를 마치고 수험생들이 나오는 모습.2026.11.28. *재판매 및 DB 금지",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "7f303c4897390c3f88d20b7a",
-        "source_revision": "6fedecec9cb300277fa71e17",
+        "source_id": "d540f1f3b6b943a332e45ec2",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "[서울=뉴시스] 고선영 기자 = 28일 오전 서울 성동구 한양대학교에서 2027학년도 수시모집 논술고사를 마치고 수험생들이 나오는 모습.2026.11.28. *재판매 및 DB 금지",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "7f303c4897390c3f88d20b7a",
-        "source_revision": "6fedecec9cb300277fa71e17",
+        "source_id": "d540f1f3b6b943a332e45ec2",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "[서울=뉴시스] 고선영 기자 = 28일 오전 서울 성동구 한양대학교에서 2027학년도 수시모집 논술고사를 마치고 수험생들이 나오는 모습.2026.11.28. *재판매 및 DB 금지",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "7f303c4897390c3f88d20b7a",
-        "source_revision": "6fedecec9cb300277fa71e17",
+        "source_id": "d540f1f3b6b943a332e45ec2",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "[서울=뉴시스] 고선영 기자 = 28일 오전 서울 성동구 한양대학교에서 2027학년도 수시모집 논술고사를 마치고 수험생들이 나오는 모습.2026.11.28. *재판매 및 DB 금지",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "7f303c4897390c3f88d20b7a",
-        "source_revision": "6fedecec9cb300277fa71e17",
+        "source_id": "d540f1f3b6b943a332e45ec2",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        }
       ],
@@ -23079,12 +23067,12 @@
     "article_relevance": "unrelated",
     "processing_status": "success",
     "source": {
-     "source_id": "7f303c4897390c3f88d20b7a",
-     "source_url": "https://www.newsis.com/view/NISX20261128_0003887136",
-     "source_revision": "6fedecec9cb300277fa71e17",
-     "published_at": "2026-11-28T17:57:13+09:00",
+     "source_id": "d540f1f3b6b943a332e45ec2",
+     "source_url": "https://www.newsis.com/view/NISX20261129_0003887681",
+     "source_revision": "952708f8775d4e54172760c4",
+     "published_at": "2026-11-29T15:12:47+09:00",
      "updated_at": null,
-     "collected_at": "2026-11-29T14:13:07.280517+09:00"
+     "collected_at": "2026-11-30T00:08:43.383115+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23128,7 +23116,7 @@
       "source_url": "https://www.seoul.co.kr/news/society/2026/11/26/20261126500342?wlog_tag3=naver",
       "published_at": "2026-11-26T20:57:35+09:00",
       "updated_at": "2026-11-26T20:57:35+09:00",
-      "collected_at": "2026-11-29T14:13:08.778506+09:00",
+      "collected_at": "2026-11-30T00:08:44.872424+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23270,7 +23258,7 @@
       "source_url": "https://www.seoul.co.kr/news/society/2026/11/26/20261126500342?wlog_tag3=naver",
       "published_at": "2026-11-26T20:57:35+09:00",
       "updated_at": "2026-11-26T20:57:35+09:00",
-      "collected_at": "2026-11-29T14:13:08.778506+09:00",
+      "collected_at": "2026-11-30T00:08:44.872424+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23387,7 +23375,7 @@
      "source_revision": "6d95509a948d4a3ab6dae082",
      "published_at": "2026-11-26T20:57:35+09:00",
      "updated_at": "2026-11-26T20:57:35+09:00",
-     "collected_at": "2026-11-29T14:13:08.778506+09:00"
+     "collected_at": "2026-11-30T00:08:44.872424+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23431,7 +23419,7 @@
       "source_url": "https://www.yna.co.kr/view/AKR20261118007000079?input=1195m",
       "published_at": "2026-11-18T03:43:59+09:00",
       "updated_at": "2026-11-18T09:34:21+09:00",
-      "collected_at": "2026-11-29T14:13:10.342730+09:00",
+      "collected_at": "2026-11-30T00:08:46.481282+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23548,7 +23536,7 @@
      "source_revision": "803fca1dcdf7c4adcd01d505",
      "published_at": "2026-11-18T03:43:59+09:00",
      "updated_at": "2026-11-18T09:34:21+09:00",
-     "collected_at": "2026-11-29T14:13:10.342730+09:00"
+     "collected_at": "2026-11-30T00:08:46.481282+09:00"
     },
     "events": [],
     "review_reasons": [
