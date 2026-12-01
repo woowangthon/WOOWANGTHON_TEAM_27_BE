@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T17:44:47.595705+09:00",
+ "generatedAt": "2026-12-01T19:07:06.256995+09:00",
  "windowDays": 14,
  "queries": [
   "버스 파업",
@@ -17,7 +17,7 @@
    "url": "https://www.ncloud.com/product/applicationService/naverApiHub"
   }
  ],
- "articles": 247,
+ "articles": 249,
  "searchResults": [
   {
    "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102407",
@@ -100,13 +100,13 @@
    "query": "버스 파업"
   },
   {
-   "url": "https://www.dailian.co.kr/news/view/1720511/?sc=Naver",
-   "title": "파업은 봉합했지만 적자는 그대로…서울지하철의 반복되는 위기 [기자수...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453181",
+   "title": "[Who Is ?] 유정훈 한국도로공사 사장",
    "query": "버스 파업"
   },
   {
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453181",
-   "title": "[Who Is ?] 유정훈 한국도로공사 사장",
+   "url": "https://www.dailian.co.kr/news/view/1720511/?sc=Naver",
+   "title": "파업은 봉합했지만 적자는 그대로…서울지하철의 반복되는 위기 [기자수...",
    "query": "버스 파업"
   },
   {
@@ -445,6 +445,46 @@
    "query": "지하철 파업"
   },
   {
+   "url": "https://www.dailian.co.kr/news/view/1722145/?sc=Naver",
+   "title": "철도노조 준법투쟁 엿새째…광역전철 272대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.news1.kr/realestate/general/6372520",
+   "title": "철도노조 준법투쟁 엿새째…광역전철 272회 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "http://www.jndn.com/article.php?aid=1796116979444172005",
+   "title": "지역 철도 공무직 노동자 7일 총파업 예고",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261201176000063?input=1195m",
+   "title": "철도노조 준법투쟁 지속…광역전철 272대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000403",
+   "title": "KTX·SRT 통합 3개월…커진 고속철, 커진 파업 리스크",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261201_0003891117",
+   "title": "철도노조 투쟁 엿새째, 수도권 전철 272대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.chosun.com/national/labor/2026/12/01/QZRG7IMGJZDLNCV3XU4VPJHLBQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "title": "코레일 청소 노동자들도 5일부터 파업, 이용객 불편 더 커질 듯",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.seoul.co.kr/news/society/2026/12/01/20261201500288?wlog_tag3=naver",
+   "title": "철도노조 쟁의 엿새째, 광역전철 272대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
    "url": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=122&in_cate2=0&gopage=1&bi_pidx=39797",
    "title": "헌재, 노동쟁의 제3자 개입 금지 ‘위헌’ 결정…‘업무방해방조’는 불...",
    "query": "철도 파업"
@@ -547,32 +587,17 @@
   {
    "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2317208",
    "title": "철도노조 준법투쟁 계속…열차 이용객 불편 이어져",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.ajunews.com/view/20261129151446797",
-   "title": "[르포] \"단추 없는 맨투맨에 안경 스티커까지\" 철도 지연 뚫고 몰린 중앙...",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.newsis.com/view/NISX20261129_0003887681",
-   "title": "철도노조 준법투쟁 후 첫 주말, 서울역 상황은? [뉴시스Pic]",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.news1.kr/local/busan-gyeongnam/6369531",
-   "title": "준법투쟁 나흘째, 부산역 '10분 지연'…이용객들 \"미리 대비할 수밖에\"",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "https://www.imaeil.com/page/view/2026112609475408606",
    "title": "[고속철도 통합 3개월, 서비스 질 하락] 열차도 승객도 늘었지만…경부...",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725200&ref=A",
    "title": "“열차 백여대 지연”…대입 논술·면접 큰 차질 없어",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "https://www.g-enews.com/view.php?ud=202611281829563915740eacf404_1",
@@ -637,21 +662,6 @@
   {
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724192&ref=A",
    "title": "안전운행 투쟁에 열차 지연 속출…다음 달 총파업 예고",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/27/2026112790022.html",
-   "title": "철도노조 준법투쟁 이틀째…출근길·주말 이동객 몰려 서울역 혼잡",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.ytn.co.kr/_ln/0102_202611270525377285",
-   "title": "■11월 27일 (금) 경제 캘린더",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.kmib.co.kr/article/20261126501927",
-   "title": "철도노조 준법투쟁 돌입… 수도권 광역전철 지연",
    "query": "파업 예고 운행"
   },
   {
@@ -785,8 +795,23 @@
    "query": "집회 교통 통제"
   },
   {
+   "url": "https://www.wikitree.co.kr/articles/1179393",
+   "title": "“새벽 2시 시작, 오전 6시 전 끝내자”… ‘마라톤 교통통제’ 비판 쏟...",
+   "query": "마라톤 도로 통제"
+  },
+  {
+   "url": "https://www.joongang.co.kr/article/25483656",
+   "title": "“교통 통제는 아니라고 본다”…황영조, 도심 마라톤에 쓴소리",
+   "query": "마라톤 도로 통제"
+  },
+  {
+   "url": "http://www.queen.co.kr/news/articleView.html?idxno=467239",
+   "title": "경주마 달리던 트랙 위를 시민이 질주…한국마사회·SPOTV 나이트런 성황",
+   "query": "마라톤 도로 통제"
+  },
+  {
    "url": "https://www.mt.co.kr/policy/2026/12/01/2026120115521358662",
-   "title": "주말마다 꽉 막히는 서울 도심…'민폐 마라톤' 칼 빼든 이유",
+   "title": "\"새벽 2시에 뛰자\" 황영조도 탄식…서울 '민폐 마라톤' 칼 빼든 이유",
    "query": "마라톤 도로 통제"
   },
   {
@@ -801,7 +826,7 @@
   },
   {
    "url": "https://www.mt.co.kr/policy/2026/12/01/2026120114023480729",
-   "title": "[단독]서울시, '민폐 마라톤'에 칼 뽑았다…도심 코스·횟수 제한 추진",
+   "title": "[단독]서울시, '민폐 마라톤'에 칼 뽑았다…도심 코스·횟수 제한 검토",
    "query": "마라톤 도로 통제"
   },
   {
@@ -1015,21 +1040,6 @@
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58835",
-   "title": "축제 혹은 민폐? 우후죽순 러닝 대회 어쩌나",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "https://www.kado.net/news/articleView.html?idxno=2087635",
-   "title": "\"29일 치악 마라톤 구간 우회도로 이용하세요\"",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008865648&plink=ORI&cooper=NAVER",
-   "title": "병원 앞 꼼짝 못한 구급차…마라톤에 길 막히자 '꽈당'",
-   "query": "마라톤 도로 통제"
-  },
-  {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363744113",
    "title": "오산시, 2027~2028년 경기도종합체육대회 준비 본격화",
    "query": "축제 버스 우회"
@@ -1037,6 +1047,11 @@
   {
    "url": "https://www.seoul.co.kr/news/publicnews/seoul_local/place_seoul/2026/12/01/20261201021004?wlog_tag3=naver",
    "title": "강서구청 떠난 먹자골목… 추억의 포차거리로 변신[현장 행정]",
+   "query": "축제 버스 우회"
+  },
+  {
+   "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58835",
+   "title": "축제 혹은 민폐? 우후죽순 러닝 대회 어쩌나",
    "query": "축제 버스 우회"
   },
   {
@@ -1248,14 +1263,27 @@
    "url": "https://www.greened.kr/news/articleView.html?idxno=354923",
    "title": "33개국 2만 건각, 인천 바다와 도심을 가른다… '2026 인천마라톤' 22일 ...",
    "query": "축제 버스 우회"
-  },
-  {
-   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=719960",
-   "title": "22일 인천아시아드 주경기장·영종구·서해구 일원서 개최",
-   "query": "축제 버스 우회"
   }
  ],
  "strikes": [
+  {
+   "id": "73ec298dfcbb046b",
+   "mode": "rail",
+   "operator": "코레일 청소 노동자",
+   "regions": [
+    "서울",
+    "전국"
+   ],
+   "status": "scheduled",
+   "quote": "코레일 청소 노동자들도 5일부터 파업",
+   "start": "2026-12-05",
+   "dateQuote": "5일부터",
+   "articleTitle": "코레일 청소 노동자들도 5일부터 파업, 이용객 불편 더 커질 듯",
+   "url": "https://www.chosun.com/national/labor/2026/12/01/QZRG7IMGJZDLNCV3XU4VPJHLBQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "publishedAt": "2026-12-01T17:56:00.000",
+   "sourceCount": 1,
+   "model": "gemini-3.5-flash-lite"
+  },
   {
    "id": "c4260016815b4948",
    "mode": "subway",
@@ -1336,23 +1364,6 @@
    "model": "gemini-3.5-flash-lite"
   },
   {
-   "id": "df1a601b6ddbcc55",
-   "mode": "rail",
-   "operator": "전국철도노동조합",
-   "regions": [
-    "전국"
-   ],
-   "status": "conditional",
-   "quote": "사측이 진전된 교섭안을 제시하지 않을 경우 같은 달 10일 오전 9시부터 무기한 총파업에 돌입한다.",
-   "start": "2026-12-10",
-   "dateQuote": "같은 달 10일",
-   "articleTitle": "철도노조 준법투쟁 후 첫 주말, 서울역 상황은? [뉴시스Pic]",
-   "url": "https://www.newsis.com/view/NISX20261129_0003887681",
-   "publishedAt": "2026-11-29T15:12:00.000",
-   "sourceCount": 3,
-   "model": "gemini-3.5-flash-lite"
-  },
-  {
    "id": "8f4852cf22271bb9",
    "mode": "bus",
    "operator": "서울 시내버스",
@@ -1364,6 +1375,24 @@
    "articleTitle": "잦은 파업 예고에 출근길 '혼란'…서울 시내버스 뇌관은[대중교통 분쟁...",
    "url": "https://www.newsis.com/view/NISX20261128_0003887093",
    "publishedAt": "2026-11-29T08:01:00.000",
+   "sourceCount": 1,
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "822b2815b77e8083",
+   "mode": "rail",
+   "operator": "전국철도노동조합",
+   "regions": [
+    "부산",
+    "울산"
+   ],
+   "status": "scheduled",
+   "quote": "12월 10일 총파업 예고",
+   "start": "2026-12-10",
+   "dateQuote": "12월 10일",
+   "articleTitle": "철도노조 준법투쟁 첫날 부산·울산 철도 차질, KTX·일반열차 지연",
+   "url": "https://www.pressian.com/pages/articles/2026112611241511995?utm_source=naver&utm_medium=search",
+   "publishedAt": "2026-11-27T14:34:00.000",
    "sourceCount": 1,
    "model": "gemini-3.5-flash-lite"
   },
@@ -1381,7 +1410,7 @@
    "articleTitle": "철도노조 안전운행 투쟁 첫날, 대전역 퇴근길 열차 지연… 무궁화호 1시...",
    "url": "https://www.jbnews.com/news/articleView.html?idxno=1517044",
    "publishedAt": "2026-11-27T09:42:00.000",
-   "sourceCount": 2,
+   "sourceCount": 1,
    "model": "gemini-3.5-flash-lite"
   }
  ],
@@ -20999,7 +21028,7 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-12-01T17:44:31.549579+09:00",
+   "checked_at": "2026-12-01T19:06:40.192334+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
@@ -21233,7 +21262,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261127_0003886873",
       "published_at": "2026-11-29T08:34:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-01T17:44:31.549579+09:00",
+      "collected_at": "2026-12-01T19:06:40.192334+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21353,7 +21382,7 @@
      "source_revision": "3d6cddfe7b61c7cab40a77fc",
      "published_at": "2026-11-29T08:34:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-01T17:44:31.549579+09:00"
+     "collected_at": "2026-12-01T19:06:40.192334+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21394,109 +21423,109 @@
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.newsis.com/view/NISX20261130_0003889254",
-      "published_at": "2026-11-30T20:26:24+09:00",
+      "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
+      "published_at": null,
       "updated_at": null,
-      "collected_at": "2026-12-01T17:44:33.583054+09:00",
+      "collected_at": "2026-12-01T19:06:46.710284+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c7316ab6bd43f6efc22a850a",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c7316ab6bd43f6efc22a850a",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c7316ab6bd43f6efc22a850a",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c7316ab6bd43f6efc22a850a",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c7316ab6bd43f6efc22a850a",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c7316ab6bd43f6efc22a850a",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c7316ab6bd43f6efc22a850a",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c7316ab6bd43f6efc22a850a",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c7316ab6bd43f6efc22a850a",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c7316ab6bd43f6efc22a850a",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
         "reference_source": null
        }
       ],
@@ -21509,12 +21538,12 @@
     "article_relevance": "unrelated",
     "processing_status": "success",
     "source": {
-     "source_id": "c7316ab6bd43f6efc22a850a",
-     "source_url": "https://www.newsis.com/view/NISX20261130_0003889254",
-     "source_revision": "96b2eacd9bcf918b7329dc0b",
-     "published_at": "2026-11-30T20:26:24+09:00",
+     "source_id": "1ed2d72d8320b796742279fa",
+     "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
+     "source_revision": "57bde12436337e305cf6b1eb",
+     "published_at": null,
      "updated_at": null,
-     "collected_at": "2026-12-01T17:44:33.583054+09:00"
+     "collected_at": "2026-12-01T19:06:46.710284+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21558,7 +21587,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261127_0003885393",
       "published_at": "2026-11-30T18:56:23+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-01T17:44:42.646545+09:00",
+      "collected_at": "2026-12-01T19:06:59.130113+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21675,7 +21704,7 @@
      "source_revision": "a8e35435f11fd10b35bac525",
      "published_at": "2026-11-30T18:56:23+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-01T17:44:42.646545+09:00"
+     "collected_at": "2026-12-01T19:06:59.130113+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21721,7 +21750,7 @@
       "source_url": "https://www.yna.co.kr/view/AKR20261127162600004?input=1195m",
       "published_at": "2026-11-27T19:29:52+09:00",
       "updated_at": "2026-11-27T19:33:15+09:00",
-      "collected_at": "2026-12-01T17:44:44.191237+09:00",
+      "collected_at": "2026-12-01T19:07:00.891858+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21838,7 +21867,7 @@
      "source_revision": "11c223ba43ac96321d2659ad",
      "published_at": "2026-11-27T19:29:52+09:00",
      "updated_at": "2026-11-27T19:33:15+09:00",
-     "collected_at": "2026-12-01T17:44:44.191237+09:00"
+     "collected_at": "2026-12-01T19:07:00.891858+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21879,109 +21908,109 @@
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.newsis.com/view/NISX20261129_0003887807",
-      "published_at": "2026-11-29T18:21:10+09:00",
+      "source_url": "https://www.newsis.com/view/NISX20261201_0003891117",
+      "published_at": "2026-12-01T18:52:23+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-01T17:44:44.734504+09:00",
+      "collected_at": "2026-12-01T19:07:01.792915+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "4d169029020030547781a2bc",
-        "source_revision": "1eeb8f31b25df6be7929e607",
+        "source_id": "e9c2a783e7040b6925240083",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "4d169029020030547781a2bc",
-        "source_revision": "1eeb8f31b25df6be7929e607",
+        "source_id": "e9c2a783e7040b6925240083",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "4d169029020030547781a2bc",
-        "source_revision": "1eeb8f31b25df6be7929e607",
+        "source_id": "e9c2a783e7040b6925240083",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "4d169029020030547781a2bc",
-        "source_revision": "1eeb8f31b25df6be7929e607",
+        "source_id": "e9c2a783e7040b6925240083",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "4d169029020030547781a2bc",
-        "source_revision": "1eeb8f31b25df6be7929e607",
+        "source_id": "e9c2a783e7040b6925240083",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "4d169029020030547781a2bc",
-        "source_revision": "1eeb8f31b25df6be7929e607",
+        "source_id": "e9c2a783e7040b6925240083",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "4d169029020030547781a2bc",
-        "source_revision": "1eeb8f31b25df6be7929e607",
+        "source_id": "e9c2a783e7040b6925240083",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "4d169029020030547781a2bc",
-        "source_revision": "1eeb8f31b25df6be7929e607",
+        "source_id": "e9c2a783e7040b6925240083",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "4d169029020030547781a2bc",
-        "source_revision": "1eeb8f31b25df6be7929e607",
+        "source_id": "e9c2a783e7040b6925240083",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역 KTX 승강장 인근 모니터에 열차지연 안내가 나오고 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "4d169029020030547781a2bc",
-        "source_revision": "1eeb8f31b25df6be7929e607",
+        "source_id": "e9c2a783e7040b6925240083",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        }
       ],
@@ -21994,12 +22023,12 @@
     "article_relevance": "unrelated",
     "processing_status": "success",
     "source": {
-     "source_id": "4d169029020030547781a2bc",
-     "source_url": "https://www.newsis.com/view/NISX20261129_0003887807",
-     "source_revision": "1eeb8f31b25df6be7929e607",
-     "published_at": "2026-11-29T18:21:10+09:00",
+     "source_id": "e9c2a783e7040b6925240083",
+     "source_url": "https://www.newsis.com/view/NISX20261201_0003891117",
+     "source_revision": "96b2eacd9bcf918b7329dc0b",
+     "published_at": "2026-12-01T18:52:23+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-01T17:44:44.734504+09:00"
+     "collected_at": "2026-12-01T19:07:01.792915+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22032,7 +22061,9 @@
      },
      "strike_status": {
       "value": "unknown",
-      "conditions": [],
+      "conditions": [
+       "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다."
+      ],
       "scope_raw": null,
       "effective_at": null
      },
@@ -22040,109 +22071,109 @@
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.fnnews.com/news/202612011514575219",
-      "published_at": "2026-12-01T15:23:05+09:00",
-      "updated_at": "2026-12-01T15:23:05+09:00",
-      "collected_at": "2026-12-01T17:44:47.508343+09:00",
+      "source_url": "https://www.hankyung.com/article/202611274537i",
+      "published_at": "2026-11-27T12:33:02+09:00",
+      "updated_at": null,
+      "collected_at": "2026-12-01T19:07:04.332183+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "문화 문화일반 \"너무 자주 막는다\"…마라톤 즐기는 션도 도심 교통 통제에 쓴소리 한승곤 기자 파이낸셜뉴스 입력 2026.12.01 15:23 수정 2026.12.01 15:23 기사 듣기 구글 검색 선호 매체 추가 [파이낸셜뉴스] 가수 션과 올림픽 마라톤 금메달리스트 황영조가 잦은 도심 마라톤 대회로 시민들이 불편을 겪는 상황에 대해 비판적인 입장을 밝혔다. 마라톤이 일부 러너들만의 행사가 아닌 시민들이 함께 즐기는 축제가 되려면 교통 통제 문제부터 개선해야 한다는 지적이다. 1일 유튜브 채널 '션과 함께'에는 '우리 같은 사람들이 말해야 해요! 도심 마라톤 대회 소신발언하는 황영조&션'이라는 제목의 영상이 올라왔다. 영상에서 션과 황영조는 최근 서울 도심에서 열리는 마라톤 대회를 둘러싼 논란을 언급했다. 주말마다 주요 도로에서 마라톤 대회가 개최되면서 차량 통행 제한에 따른 시민들의 불편과 안전 문제 등이 제기되고 있어서다. 황영조는 미국 보스턴 마라톤을 사례로 들며 국내 마라톤 대회가 시민들의 자발적인 참여와 응원을 이끌어내지 못하고 있는 현실을 지적했다. 그는 \"도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까지는 아니다. 차나 버스를 타고 이동해야 하는데 마라톤 때문에 갑자기 막히는 거다. (션이) 서울 국제마라톤이 세계 10대 마라톤에 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대도 못 들어간다\"고 말했다. 션 역시 마라톤 대회가 발전하기 위해서는 시민들의 공감과 참여가 필요하다고 강조했다. 그는 \"결국 시민들이 같이 공감해 주고 참여해 줘야 만들어지는데 그게 안 되면 축제 분위기가 만들어질 수 없다\"고 말했다. 도심 마라톤 대회의 개최 횟수와 교통 통제 방식에 대한 비판도 이어졌다. 제작진이 \"(서울에) 마라톤이 잦아서 이런 일들이 많아지는 거다\"라고 말하자 션은 \"그렇다. (교통을) 너무 자주 막는다\"고 동의했다. 황영조는 시민들의 불편을 줄이기 위해 마라톤 대회 개최 시간을 조정할 필요가 있다고 주장했다. 그는 \"저도 교통 통제는 아니라고 본다. 동남아 대회처럼 사람들이 움직이기 전 새벽 2시에 뛰어서 새벽 6시 전에 대회와 통제를 끝내야 한다. 주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못됐다고 본다.  불편을 준만큼 시민들에게 보상을 하던지\"라고 말했다. 션은 마라톤 참가자뿐 아니라 일반 시민들의 입장도 고려한 대회 운영이 필요하다고 강조했다. 그는 \"마라톤, 러닝도 (시민과) 공생해야 하는데 그러기 위해서는 이런 일들이 선행돼야 축제가 될 것 같다\"고 덧붙였다. [email protected] 한승곤 기자 #션 #황영조 #도심 마라톤 #교통 통제 #러닝 문화 ※  저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지",
+        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
+        "source_id": "630f1b37d6effab474ca1299",
+        "source_revision": "569a6d7d80d998edfcb48f04",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "문화 문화일반 \"너무 자주 막는다\"…마라톤 즐기는 션도 도심 교통 통제에 쓴소리 한승곤 기자 파이낸셜뉴스 입력 2026.12.01 15:23 수정 2026.12.01 15:23 기사 듣기 구글 검색 선호 매체 추가 [파이낸셜뉴스] 가수 션과 올림픽 마라톤 금메달리스트 황영조가 잦은 도심 마라톤 대회로 시민들이 불편을 겪는 상황에 대해 비판적인 입장을 밝혔다. 마라톤이 일부 러너들만의 행사가 아닌 시민들이 함께 즐기는 축제가 되려면 교통 통제 문제부터 개선해야 한다는 지적이다. 1일 유튜브 채널 '션과 함께'에는 '우리 같은 사람들이 말해야 해요! 도심 마라톤 대회 소신발언하는 황영조&션'이라는 제목의 영상이 올라왔다. 영상에서 션과 황영조는 최근 서울 도심에서 열리는 마라톤 대회를 둘러싼 논란을 언급했다. 주말마다 주요 도로에서 마라톤 대회가 개최되면서 차량 통행 제한에 따른 시민들의 불편과 안전 문제 등이 제기되고 있어서다. 황영조는 미국 보스턴 마라톤을 사례로 들며 국내 마라톤 대회가 시민들의 자발적인 참여와 응원을 이끌어내지 못하고 있는 현실을 지적했다. 그는 \"도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까지는 아니다. 차나 버스를 타고 이동해야 하는데 마라톤 때문에 갑자기 막히는 거다. (션이) 서울 국제마라톤이 세계 10대 마라톤에 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대도 못 들어간다\"고 말했다. 션 역시 마라톤 대회가 발전하기 위해서는 시민들의 공감과 참여가 필요하다고 강조했다. 그는 \"결국 시민들이 같이 공감해 주고 참여해 줘야 만들어지는데 그게 안 되면 축제 분위기가 만들어질 수 없다\"고 말했다. 도심 마라톤 대회의 개최 횟수와 교통 통제 방식에 대한 비판도 이어졌다. 제작진이 \"(서울에) 마라톤이 잦아서 이런 일들이 많아지는 거다\"라고 말하자 션은 \"그렇다. (교통을) 너무 자주 막는다\"고 동의했다. 황영조는 시민들의 불편을 줄이기 위해 마라톤 대회 개최 시간을 조정할 필요가 있다고 주장했다. 그는 \"저도 교통 통제는 아니라고 본다. 동남아 대회처럼 사람들이 움직이기 전 새벽 2시에 뛰어서 새벽 6시 전에 대회와 통제를 끝내야 한다. 주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못됐다고 본다.  불편을 준만큼 시민들에게 보상을 하던지\"라고 말했다. 션은 마라톤 참가자뿐 아니라 일반 시민들의 입장도 고려한 대회 운영이 필요하다고 강조했다. 그는 \"마라톤, 러닝도 (시민과) 공생해야 하는데 그러기 위해서는 이런 일들이 선행돼야 축제가 될 것 같다\"고 덧붙였다. [email protected] 한승곤 기자 #션 #황영조 #도심 마라톤 #교통 통제 #러닝 문화 ※  저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지",
+        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
+        "source_id": "630f1b37d6effab474ca1299",
+        "source_revision": "569a6d7d80d998edfcb48f04",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "문화 문화일반 \"너무 자주 막는다\"…마라톤 즐기는 션도 도심 교통 통제에 쓴소리 한승곤 기자 파이낸셜뉴스 입력 2026.12.01 15:23 수정 2026.12.01 15:23 기사 듣기 구글 검색 선호 매체 추가 [파이낸셜뉴스] 가수 션과 올림픽 마라톤 금메달리스트 황영조가 잦은 도심 마라톤 대회로 시민들이 불편을 겪는 상황에 대해 비판적인 입장을 밝혔다. 마라톤이 일부 러너들만의 행사가 아닌 시민들이 함께 즐기는 축제가 되려면 교통 통제 문제부터 개선해야 한다는 지적이다. 1일 유튜브 채널 '션과 함께'에는 '우리 같은 사람들이 말해야 해요! 도심 마라톤 대회 소신발언하는 황영조&션'이라는 제목의 영상이 올라왔다. 영상에서 션과 황영조는 최근 서울 도심에서 열리는 마라톤 대회를 둘러싼 논란을 언급했다. 주말마다 주요 도로에서 마라톤 대회가 개최되면서 차량 통행 제한에 따른 시민들의 불편과 안전 문제 등이 제기되고 있어서다. 황영조는 미국 보스턴 마라톤을 사례로 들며 국내 마라톤 대회가 시민들의 자발적인 참여와 응원을 이끌어내지 못하고 있는 현실을 지적했다. 그는 \"도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까지는 아니다. 차나 버스를 타고 이동해야 하는데 마라톤 때문에 갑자기 막히는 거다. (션이) 서울 국제마라톤이 세계 10대 마라톤에 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대도 못 들어간다\"고 말했다. 션 역시 마라톤 대회가 발전하기 위해서는 시민들의 공감과 참여가 필요하다고 강조했다. 그는 \"결국 시민들이 같이 공감해 주고 참여해 줘야 만들어지는데 그게 안 되면 축제 분위기가 만들어질 수 없다\"고 말했다. 도심 마라톤 대회의 개최 횟수와 교통 통제 방식에 대한 비판도 이어졌다. 제작진이 \"(서울에) 마라톤이 잦아서 이런 일들이 많아지는 거다\"라고 말하자 션은 \"그렇다. (교통을) 너무 자주 막는다\"고 동의했다. 황영조는 시민들의 불편을 줄이기 위해 마라톤 대회 개최 시간을 조정할 필요가 있다고 주장했다. 그는 \"저도 교통 통제는 아니라고 본다. 동남아 대회처럼 사람들이 움직이기 전 새벽 2시에 뛰어서 새벽 6시 전에 대회와 통제를 끝내야 한다. 주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못됐다고 본다.  불편을 준만큼 시민들에게 보상을 하던지\"라고 말했다. 션은 마라톤 참가자뿐 아니라 일반 시민들의 입장도 고려한 대회 운영이 필요하다고 강조했다. 그는 \"마라톤, 러닝도 (시민과) 공생해야 하는데 그러기 위해서는 이런 일들이 선행돼야 축제가 될 것 같다\"고 덧붙였다. [email protected] 한승곤 기자 #션 #황영조 #도심 마라톤 #교통 통제 #러닝 문화 ※  저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지",
+        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
+        "source_id": "630f1b37d6effab474ca1299",
+        "source_revision": "569a6d7d80d998edfcb48f04",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "문화 문화일반 \"너무 자주 막는다\"…마라톤 즐기는 션도 도심 교통 통제에 쓴소리 한승곤 기자 파이낸셜뉴스 입력 2026.12.01 15:23 수정 2026.12.01 15:23 기사 듣기 구글 검색 선호 매체 추가 [파이낸셜뉴스] 가수 션과 올림픽 마라톤 금메달리스트 황영조가 잦은 도심 마라톤 대회로 시민들이 불편을 겪는 상황에 대해 비판적인 입장을 밝혔다. 마라톤이 일부 러너들만의 행사가 아닌 시민들이 함께 즐기는 축제가 되려면 교통 통제 문제부터 개선해야 한다는 지적이다. 1일 유튜브 채널 '션과 함께'에는 '우리 같은 사람들이 말해야 해요! 도심 마라톤 대회 소신발언하는 황영조&션'이라는 제목의 영상이 올라왔다. 영상에서 션과 황영조는 최근 서울 도심에서 열리는 마라톤 대회를 둘러싼 논란을 언급했다. 주말마다 주요 도로에서 마라톤 대회가 개최되면서 차량 통행 제한에 따른 시민들의 불편과 안전 문제 등이 제기되고 있어서다. 황영조는 미국 보스턴 마라톤을 사례로 들며 국내 마라톤 대회가 시민들의 자발적인 참여와 응원을 이끌어내지 못하고 있는 현실을 지적했다. 그는 \"도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까지는 아니다. 차나 버스를 타고 이동해야 하는데 마라톤 때문에 갑자기 막히는 거다. (션이) 서울 국제마라톤이 세계 10대 마라톤에 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대도 못 들어간다\"고 말했다. 션 역시 마라톤 대회가 발전하기 위해서는 시민들의 공감과 참여가 필요하다고 강조했다. 그는 \"결국 시민들이 같이 공감해 주고 참여해 줘야 만들어지는데 그게 안 되면 축제 분위기가 만들어질 수 없다\"고 말했다. 도심 마라톤 대회의 개최 횟수와 교통 통제 방식에 대한 비판도 이어졌다. 제작진이 \"(서울에) 마라톤이 잦아서 이런 일들이 많아지는 거다\"라고 말하자 션은 \"그렇다. (교통을) 너무 자주 막는다\"고 동의했다. 황영조는 시민들의 불편을 줄이기 위해 마라톤 대회 개최 시간을 조정할 필요가 있다고 주장했다. 그는 \"저도 교통 통제는 아니라고 본다. 동남아 대회처럼 사람들이 움직이기 전 새벽 2시에 뛰어서 새벽 6시 전에 대회와 통제를 끝내야 한다. 주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못됐다고 본다.  불편을 준만큼 시민들에게 보상을 하던지\"라고 말했다. 션은 마라톤 참가자뿐 아니라 일반 시민들의 입장도 고려한 대회 운영이 필요하다고 강조했다. 그는 \"마라톤, 러닝도 (시민과) 공생해야 하는데 그러기 위해서는 이런 일들이 선행돼야 축제가 될 것 같다\"고 덧붙였다. [email protected] 한승곤 기자 #션 #황영조 #도심 마라톤 #교통 통제 #러닝 문화 ※  저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지",
+        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
+        "source_id": "630f1b37d6effab474ca1299",
+        "source_revision": "569a6d7d80d998edfcb48f04",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "문화 문화일반 \"너무 자주 막는다\"…마라톤 즐기는 션도 도심 교통 통제에 쓴소리 한승곤 기자 파이낸셜뉴스 입력 2026.12.01 15:23 수정 2026.12.01 15:23 기사 듣기 구글 검색 선호 매체 추가 [파이낸셜뉴스] 가수 션과 올림픽 마라톤 금메달리스트 황영조가 잦은 도심 마라톤 대회로 시민들이 불편을 겪는 상황에 대해 비판적인 입장을 밝혔다. 마라톤이 일부 러너들만의 행사가 아닌 시민들이 함께 즐기는 축제가 되려면 교통 통제 문제부터 개선해야 한다는 지적이다. 1일 유튜브 채널 '션과 함께'에는 '우리 같은 사람들이 말해야 해요! 도심 마라톤 대회 소신발언하는 황영조&션'이라는 제목의 영상이 올라왔다. 영상에서 션과 황영조는 최근 서울 도심에서 열리는 마라톤 대회를 둘러싼 논란을 언급했다. 주말마다 주요 도로에서 마라톤 대회가 개최되면서 차량 통행 제한에 따른 시민들의 불편과 안전 문제 등이 제기되고 있어서다. 황영조는 미국 보스턴 마라톤을 사례로 들며 국내 마라톤 대회가 시민들의 자발적인 참여와 응원을 이끌어내지 못하고 있는 현실을 지적했다. 그는 \"도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까지는 아니다. 차나 버스를 타고 이동해야 하는데 마라톤 때문에 갑자기 막히는 거다. (션이) 서울 국제마라톤이 세계 10대 마라톤에 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대도 못 들어간다\"고 말했다. 션 역시 마라톤 대회가 발전하기 위해서는 시민들의 공감과 참여가 필요하다고 강조했다. 그는 \"결국 시민들이 같이 공감해 주고 참여해 줘야 만들어지는데 그게 안 되면 축제 분위기가 만들어질 수 없다\"고 말했다. 도심 마라톤 대회의 개최 횟수와 교통 통제 방식에 대한 비판도 이어졌다. 제작진이 \"(서울에) 마라톤이 잦아서 이런 일들이 많아지는 거다\"라고 말하자 션은 \"그렇다. (교통을) 너무 자주 막는다\"고 동의했다. 황영조는 시민들의 불편을 줄이기 위해 마라톤 대회 개최 시간을 조정할 필요가 있다고 주장했다. 그는 \"저도 교통 통제는 아니라고 본다. 동남아 대회처럼 사람들이 움직이기 전 새벽 2시에 뛰어서 새벽 6시 전에 대회와 통제를 끝내야 한다. 주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못됐다고 본다.  불편을 준만큼 시민들에게 보상을 하던지\"라고 말했다. 션은 마라톤 참가자뿐 아니라 일반 시민들의 입장도 고려한 대회 운영이 필요하다고 강조했다. 그는 \"마라톤, 러닝도 (시민과) 공생해야 하는데 그러기 위해서는 이런 일들이 선행돼야 축제가 될 것 같다\"고 덧붙였다. [email protected] 한승곤 기자 #션 #황영조 #도심 마라톤 #교통 통제 #러닝 문화 ※  저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지",
+        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
+        "source_id": "630f1b37d6effab474ca1299",
+        "source_revision": "569a6d7d80d998edfcb48f04",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "문화 문화일반 \"너무 자주 막는다\"…마라톤 즐기는 션도 도심 교통 통제에 쓴소리 한승곤 기자 파이낸셜뉴스 입력 2026.12.01 15:23 수정 2026.12.01 15:23 기사 듣기 구글 검색 선호 매체 추가 [파이낸셜뉴스] 가수 션과 올림픽 마라톤 금메달리스트 황영조가 잦은 도심 마라톤 대회로 시민들이 불편을 겪는 상황에 대해 비판적인 입장을 밝혔다. 마라톤이 일부 러너들만의 행사가 아닌 시민들이 함께 즐기는 축제가 되려면 교통 통제 문제부터 개선해야 한다는 지적이다. 1일 유튜브 채널 '션과 함께'에는 '우리 같은 사람들이 말해야 해요! 도심 마라톤 대회 소신발언하는 황영조&션'이라는 제목의 영상이 올라왔다. 영상에서 션과 황영조는 최근 서울 도심에서 열리는 마라톤 대회를 둘러싼 논란을 언급했다. 주말마다 주요 도로에서 마라톤 대회가 개최되면서 차량 통행 제한에 따른 시민들의 불편과 안전 문제 등이 제기되고 있어서다. 황영조는 미국 보스턴 마라톤을 사례로 들며 국내 마라톤 대회가 시민들의 자발적인 참여와 응원을 이끌어내지 못하고 있는 현실을 지적했다. 그는 \"도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까지는 아니다. 차나 버스를 타고 이동해야 하는데 마라톤 때문에 갑자기 막히는 거다. (션이) 서울 국제마라톤이 세계 10대 마라톤에 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대도 못 들어간다\"고 말했다. 션 역시 마라톤 대회가 발전하기 위해서는 시민들의 공감과 참여가 필요하다고 강조했다. 그는 \"결국 시민들이 같이 공감해 주고 참여해 줘야 만들어지는데 그게 안 되면 축제 분위기가 만들어질 수 없다\"고 말했다. 도심 마라톤 대회의 개최 횟수와 교통 통제 방식에 대한 비판도 이어졌다. 제작진이 \"(서울에) 마라톤이 잦아서 이런 일들이 많아지는 거다\"라고 말하자 션은 \"그렇다. (교통을) 너무 자주 막는다\"고 동의했다. 황영조는 시민들의 불편을 줄이기 위해 마라톤 대회 개최 시간을 조정할 필요가 있다고 주장했다. 그는 \"저도 교통 통제는 아니라고 본다. 동남아 대회처럼 사람들이 움직이기 전 새벽 2시에 뛰어서 새벽 6시 전에 대회와 통제를 끝내야 한다. 주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못됐다고 본다.  불편을 준만큼 시민들에게 보상을 하던지\"라고 말했다. 션은 마라톤 참가자뿐 아니라 일반 시민들의 입장도 고려한 대회 운영이 필요하다고 강조했다. 그는 \"마라톤, 러닝도 (시민과) 공생해야 하는데 그러기 위해서는 이런 일들이 선행돼야 축제가 될 것 같다\"고 덧붙였다. [email protected] 한승곤 기자 #션 #황영조 #도심 마라톤 #교통 통제 #러닝 문화 ※  저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지",
+        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
+        "source_id": "630f1b37d6effab474ca1299",
+        "source_revision": "569a6d7d80d998edfcb48f04",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "문화 문화일반 \"너무 자주 막는다\"…마라톤 즐기는 션도 도심 교통 통제에 쓴소리 한승곤 기자 파이낸셜뉴스 입력 2026.12.01 15:23 수정 2026.12.01 15:23 기사 듣기 구글 검색 선호 매체 추가 [파이낸셜뉴스] 가수 션과 올림픽 마라톤 금메달리스트 황영조가 잦은 도심 마라톤 대회로 시민들이 불편을 겪는 상황에 대해 비판적인 입장을 밝혔다. 마라톤이 일부 러너들만의 행사가 아닌 시민들이 함께 즐기는 축제가 되려면 교통 통제 문제부터 개선해야 한다는 지적이다. 1일 유튜브 채널 '션과 함께'에는 '우리 같은 사람들이 말해야 해요! 도심 마라톤 대회 소신발언하는 황영조&션'이라는 제목의 영상이 올라왔다. 영상에서 션과 황영조는 최근 서울 도심에서 열리는 마라톤 대회를 둘러싼 논란을 언급했다. 주말마다 주요 도로에서 마라톤 대회가 개최되면서 차량 통행 제한에 따른 시민들의 불편과 안전 문제 등이 제기되고 있어서다. 황영조는 미국 보스턴 마라톤을 사례로 들며 국내 마라톤 대회가 시민들의 자발적인 참여와 응원을 이끌어내지 못하고 있는 현실을 지적했다. 그는 \"도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까지는 아니다. 차나 버스를 타고 이동해야 하는데 마라톤 때문에 갑자기 막히는 거다. (션이) 서울 국제마라톤이 세계 10대 마라톤에 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대도 못 들어간다\"고 말했다. 션 역시 마라톤 대회가 발전하기 위해서는 시민들의 공감과 참여가 필요하다고 강조했다. 그는 \"결국 시민들이 같이 공감해 주고 참여해 줘야 만들어지는데 그게 안 되면 축제 분위기가 만들어질 수 없다\"고 말했다. 도심 마라톤 대회의 개최 횟수와 교통 통제 방식에 대한 비판도 이어졌다. 제작진이 \"(서울에) 마라톤이 잦아서 이런 일들이 많아지는 거다\"라고 말하자 션은 \"그렇다. (교통을) 너무 자주 막는다\"고 동의했다. 황영조는 시민들의 불편을 줄이기 위해 마라톤 대회 개최 시간을 조정할 필요가 있다고 주장했다. 그는 \"저도 교통 통제는 아니라고 본다. 동남아 대회처럼 사람들이 움직이기 전 새벽 2시에 뛰어서 새벽 6시 전에 대회와 통제를 끝내야 한다. 주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못됐다고 본다.  불편을 준만큼 시민들에게 보상을 하던지\"라고 말했다. 션은 마라톤 참가자뿐 아니라 일반 시민들의 입장도 고려한 대회 운영이 필요하다고 강조했다. 그는 \"마라톤, 러닝도 (시민과) 공생해야 하는데 그러기 위해서는 이런 일들이 선행돼야 축제가 될 것 같다\"고 덧붙였다. [email protected] 한승곤 기자 #션 #황영조 #도심 마라톤 #교통 통제 #러닝 문화 ※  저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지",
+        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
+        "source_id": "630f1b37d6effab474ca1299",
+        "source_revision": "569a6d7d80d998edfcb48f04",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "문화 문화일반 \"너무 자주 막는다\"…마라톤 즐기는 션도 도심 교통 통제에 쓴소리 한승곤 기자 파이낸셜뉴스 입력 2026.12.01 15:23 수정 2026.12.01 15:23 기사 듣기 구글 검색 선호 매체 추가 [파이낸셜뉴스] 가수 션과 올림픽 마라톤 금메달리스트 황영조가 잦은 도심 마라톤 대회로 시민들이 불편을 겪는 상황에 대해 비판적인 입장을 밝혔다. 마라톤이 일부 러너들만의 행사가 아닌 시민들이 함께 즐기는 축제가 되려면 교통 통제 문제부터 개선해야 한다는 지적이다. 1일 유튜브 채널 '션과 함께'에는 '우리 같은 사람들이 말해야 해요! 도심 마라톤 대회 소신발언하는 황영조&션'이라는 제목의 영상이 올라왔다. 영상에서 션과 황영조는 최근 서울 도심에서 열리는 마라톤 대회를 둘러싼 논란을 언급했다. 주말마다 주요 도로에서 마라톤 대회가 개최되면서 차량 통행 제한에 따른 시민들의 불편과 안전 문제 등이 제기되고 있어서다. 황영조는 미국 보스턴 마라톤을 사례로 들며 국내 마라톤 대회가 시민들의 자발적인 참여와 응원을 이끌어내지 못하고 있는 현실을 지적했다. 그는 \"도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까지는 아니다. 차나 버스를 타고 이동해야 하는데 마라톤 때문에 갑자기 막히는 거다. (션이) 서울 국제마라톤이 세계 10대 마라톤에 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대도 못 들어간다\"고 말했다. 션 역시 마라톤 대회가 발전하기 위해서는 시민들의 공감과 참여가 필요하다고 강조했다. 그는 \"결국 시민들이 같이 공감해 주고 참여해 줘야 만들어지는데 그게 안 되면 축제 분위기가 만들어질 수 없다\"고 말했다. 도심 마라톤 대회의 개최 횟수와 교통 통제 방식에 대한 비판도 이어졌다. 제작진이 \"(서울에) 마라톤이 잦아서 이런 일들이 많아지는 거다\"라고 말하자 션은 \"그렇다. (교통을) 너무 자주 막는다\"고 동의했다. 황영조는 시민들의 불편을 줄이기 위해 마라톤 대회 개최 시간을 조정할 필요가 있다고 주장했다. 그는 \"저도 교통 통제는 아니라고 본다. 동남아 대회처럼 사람들이 움직이기 전 새벽 2시에 뛰어서 새벽 6시 전에 대회와 통제를 끝내야 한다. 주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못됐다고 본다.  불편을 준만큼 시민들에게 보상을 하던지\"라고 말했다. 션은 마라톤 참가자뿐 아니라 일반 시민들의 입장도 고려한 대회 운영이 필요하다고 강조했다. 그는 \"마라톤, 러닝도 (시민과) 공생해야 하는데 그러기 위해서는 이런 일들이 선행돼야 축제가 될 것 같다\"고 덧붙였다. [email protected] 한승곤 기자 #션 #황영조 #도심 마라톤 #교통 통제 #러닝 문화 ※  저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지",
+        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
+        "source_id": "630f1b37d6effab474ca1299",
+        "source_revision": "569a6d7d80d998edfcb48f04",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "문화 문화일반 \"너무 자주 막는다\"…마라톤 즐기는 션도 도심 교통 통제에 쓴소리 한승곤 기자 파이낸셜뉴스 입력 2026.12.01 15:23 수정 2026.12.01 15:23 기사 듣기 구글 검색 선호 매체 추가 [파이낸셜뉴스] 가수 션과 올림픽 마라톤 금메달리스트 황영조가 잦은 도심 마라톤 대회로 시민들이 불편을 겪는 상황에 대해 비판적인 입장을 밝혔다. 마라톤이 일부 러너들만의 행사가 아닌 시민들이 함께 즐기는 축제가 되려면 교통 통제 문제부터 개선해야 한다는 지적이다. 1일 유튜브 채널 '션과 함께'에는 '우리 같은 사람들이 말해야 해요! 도심 마라톤 대회 소신발언하는 황영조&션'이라는 제목의 영상이 올라왔다. 영상에서 션과 황영조는 최근 서울 도심에서 열리는 마라톤 대회를 둘러싼 논란을 언급했다. 주말마다 주요 도로에서 마라톤 대회가 개최되면서 차량 통행 제한에 따른 시민들의 불편과 안전 문제 등이 제기되고 있어서다. 황영조는 미국 보스턴 마라톤을 사례로 들며 국내 마라톤 대회가 시민들의 자발적인 참여와 응원을 이끌어내지 못하고 있는 현실을 지적했다. 그는 \"도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까지는 아니다. 차나 버스를 타고 이동해야 하는데 마라톤 때문에 갑자기 막히는 거다. (션이) 서울 국제마라톤이 세계 10대 마라톤에 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대도 못 들어간다\"고 말했다. 션 역시 마라톤 대회가 발전하기 위해서는 시민들의 공감과 참여가 필요하다고 강조했다. 그는 \"결국 시민들이 같이 공감해 주고 참여해 줘야 만들어지는데 그게 안 되면 축제 분위기가 만들어질 수 없다\"고 말했다. 도심 마라톤 대회의 개최 횟수와 교통 통제 방식에 대한 비판도 이어졌다. 제작진이 \"(서울에) 마라톤이 잦아서 이런 일들이 많아지는 거다\"라고 말하자 션은 \"그렇다. (교통을) 너무 자주 막는다\"고 동의했다. 황영조는 시민들의 불편을 줄이기 위해 마라톤 대회 개최 시간을 조정할 필요가 있다고 주장했다. 그는 \"저도 교통 통제는 아니라고 본다. 동남아 대회처럼 사람들이 움직이기 전 새벽 2시에 뛰어서 새벽 6시 전에 대회와 통제를 끝내야 한다. 주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못됐다고 본다.  불편을 준만큼 시민들에게 보상을 하던지\"라고 말했다. 션은 마라톤 참가자뿐 아니라 일반 시민들의 입장도 고려한 대회 운영이 필요하다고 강조했다. 그는 \"마라톤, 러닝도 (시민과) 공생해야 하는데 그러기 위해서는 이런 일들이 선행돼야 축제가 될 것 같다\"고 덧붙였다. [email protected] 한승곤 기자 #션 #황영조 #도심 마라톤 #교통 통제 #러닝 문화 ※  저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지",
+        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
+        "source_id": "630f1b37d6effab474ca1299",
+        "source_revision": "569a6d7d80d998edfcb48f04",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "문화 문화일반 \"너무 자주 막는다\"…마라톤 즐기는 션도 도심 교통 통제에 쓴소리 한승곤 기자 파이낸셜뉴스 입력 2026.12.01 15:23 수정 2026.12.01 15:23 기사 듣기 구글 검색 선호 매체 추가 [파이낸셜뉴스] 가수 션과 올림픽 마라톤 금메달리스트 황영조가 잦은 도심 마라톤 대회로 시민들이 불편을 겪는 상황에 대해 비판적인 입장을 밝혔다. 마라톤이 일부 러너들만의 행사가 아닌 시민들이 함께 즐기는 축제가 되려면 교통 통제 문제부터 개선해야 한다는 지적이다. 1일 유튜브 채널 '션과 함께'에는 '우리 같은 사람들이 말해야 해요! 도심 마라톤 대회 소신발언하는 황영조&션'이라는 제목의 영상이 올라왔다. 영상에서 션과 황영조는 최근 서울 도심에서 열리는 마라톤 대회를 둘러싼 논란을 언급했다. 주말마다 주요 도로에서 마라톤 대회가 개최되면서 차량 통행 제한에 따른 시민들의 불편과 안전 문제 등이 제기되고 있어서다. 황영조는 미국 보스턴 마라톤을 사례로 들며 국내 마라톤 대회가 시민들의 자발적인 참여와 응원을 이끌어내지 못하고 있는 현실을 지적했다. 그는 \"도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까지는 아니다. 차나 버스를 타고 이동해야 하는데 마라톤 때문에 갑자기 막히는 거다. (션이) 서울 국제마라톤이 세계 10대 마라톤에 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대도 못 들어간다\"고 말했다. 션 역시 마라톤 대회가 발전하기 위해서는 시민들의 공감과 참여가 필요하다고 강조했다. 그는 \"결국 시민들이 같이 공감해 주고 참여해 줘야 만들어지는데 그게 안 되면 축제 분위기가 만들어질 수 없다\"고 말했다. 도심 마라톤 대회의 개최 횟수와 교통 통제 방식에 대한 비판도 이어졌다. 제작진이 \"(서울에) 마라톤이 잦아서 이런 일들이 많아지는 거다\"라고 말하자 션은 \"그렇다. (교통을) 너무 자주 막는다\"고 동의했다. 황영조는 시민들의 불편을 줄이기 위해 마라톤 대회 개최 시간을 조정할 필요가 있다고 주장했다. 그는 \"저도 교통 통제는 아니라고 본다. 동남아 대회처럼 사람들이 움직이기 전 새벽 2시에 뛰어서 새벽 6시 전에 대회와 통제를 끝내야 한다. 주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못됐다고 본다.  불편을 준만큼 시민들에게 보상을 하던지\"라고 말했다. 션은 마라톤 참가자뿐 아니라 일반 시민들의 입장도 고려한 대회 운영이 필요하다고 강조했다. 그는 \"마라톤, 러닝도 (시민과) 공생해야 하는데 그러기 위해서는 이런 일들이 선행돼야 축제가 될 것 같다\"고 덧붙였다. [email protected] 한승곤 기자 #션 #황영조 #도심 마라톤 #교통 통제 #러닝 문화 ※  저작권자 © 파이낸셜뉴스, 무단전재-재배포 금지",
+        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
+        "source_id": "630f1b37d6effab474ca1299",
+        "source_revision": "569a6d7d80d998edfcb48f04",
         "reference_source": null
        }
       ],
@@ -22152,167 +22183,180 @@
    ],
    "events": {
     "schema_version": "1.0",
-    "article_relevance": "related",
-    "processing_status": "partial",
+    "article_relevance": "unrelated",
+    "processing_status": "success",
     "source": {
-     "source_id": "3ed9b6a29eb37002ebed25c0",
-     "source_url": "https://www.fnnews.com/news/202612011514575219",
-     "source_revision": "0f4ec91aa4a8b418a3ec2f37",
-     "published_at": "2026-12-01T15:23:05+09:00",
-     "updated_at": "2026-12-01T15:23:05+09:00",
-     "collected_at": "2026-12-01T17:44:47.508343+09:00"
+     "source_id": "630f1b37d6effab474ca1299",
+     "source_url": "https://www.hankyung.com/article/202611274537i",
+     "source_revision": "569a6d7d80d998edfcb48f04",
+     "published_at": "2026-11-27T12:33:02+09:00",
+     "updated_at": null,
+     "collected_at": "2026-12-01T19:07:04.332183+09:00"
     },
-    "events": [
-     {
-      "event_ref": "4",
-      "event_name": "열리는 마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [
-       {
-        "raw": "서울",
-        "normalized_name": "서울",
-        "region": "서울",
-        "reference_id": null,
-        "derivation": "article_explicit",
-        "reference_source": null
-       }
+    "events": [],
+    "review_reasons": []
+   }
+  },
+  {
+   "strikes": [
+    {
+     "article_relevance": "unrelated",
+     "transport_mode": "unknown",
+     "affected_regions": [],
+     "affected_routes": [],
+     "start": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "end": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "strike_status": {
+      "value": "unknown",
+      "conditions": [
+       "\"배달비 1000원 더 받자고 이러는 게 아닙니다. 그 돈 더 받는다고 부자 되나요? 오토바이로 배달 일을 하는 사람이 이 거리를 걸어서 다니라는 게 말이 된다고 보십니까?\" 25일 서울 강남구 청담동 '청담르엘' 앞에서 만난 한 배달 기사는 답답함을 토로했습니다. 이날 찾은 단지 정문 앞에는 진입을 막아선 볼라드(차량 진입 억제용 말뚝)를 경계로 배달 오토바이 몇 대가 세워져 있었습니다 단지 길 건너편 상가 건물 앞 안전 펜스에는 \"걸어서 왕복 15분 배달원은 노예가 아닙니다\", \"주문은 집안에서 배달은 정문에서 받으십시오\", \"입주민의 편의가 배달노동자의 인권보다 앞설 순 없습니다\" 등 날 선 문구가 담긴 현수막 4장이 내걸렸습니다. 한쪽에서는 배달 기사들이 설치해 둔 스피커를 통해 항의성 멘트가 흘러나오고 있었습니다. '천룡인 아파트'라 불리는 강남권 단지…주목받은 이유 대단지 아파트에서 배달 오토바이의 출입을 막는 건 어제오늘 일이 아닙니다. 이미 배달 기사들 사이에서는 출입 절차가 지나치게 까다롭거나 단지 내 오토바이 진입 자체가 막힌 곳을 이른바 '천룡인 아파트'라고 부릅니다. 대부분 서울 강남과 서초에 몰려 있습니다. 실제로 이번에 갈등이 빚어진 청담르엘 바로 옆에 위치한 '청담자이'와 '아크로삼성' 역시 단지 내로 오토바이가 들어갈 수 없는 곳입니다. 이 외에도 역삼자이, 삼성힐스테이트1단지, 래미안펜타빌, 개나리SK뷰, 역삼e편한세상, 래미안서초에스티지, 대치동부센트레빌, 대치래미안하이스틴, 대치아이파크 등 배달 기사들의 진입을 거부하는 단지는 적지 않습니다. 그렇다면 왜 유독 청담르엘이 도마 위에 올랐을까요. 우선 배달 기사들이 직접 단체 행동에 나섰기 때문입니다. 온라인에서 화제가 된 현수막을 직접 걸었다고 밝힌 배달 기사 A씨는 \"이미 지난 4월부터 오토바이 진입이 금지됐다\"며 \"그동안 항의할 방법을 모른 채 시간이 지나다가, 경찰청에 집회 신고를 하고 현수막을 걸 수 있다는 걸 알게 돼 행동에 나서게 됐다\"고 설명했습니다. A씨에 따르면, 오토바이 진입을 금지한 단지 중에서도 '청담 르엘'은 직접 걸어야 하는 거리가 가장 멀다고 합니다. 여기에 청담르엘이 '대한민국에서 가장 비싼 아파트' 중 하나라는 상징성도 여론의 관심을 키웠습니다. 이 단지 전용면적 84㎡는 지난 10월 67억8000만원에 거래되며 신고가를 새로 썼습니다. 같은 면적대를 기준으로 서초구 반포동 '래미안 원베일리'(72억원)에 이어 역대 두 번째로 높은 금액입니다. 최고가 아파트라는 타이틀과 '갑질 논란'이 맞물리며 파장이 커진 셈입니다. A씨 역시 수많은 출입 금지 단지 중 이곳을 첫 항의 대상으로 삼은 배경에 대해 \"가장 상징적인 이곳에서부터 배달 기사들이 안전하게 운행하고 있다는 점을 입주민들에게 알리고, 이를 계기로 다른 아파트들의 높은 장벽도 허물고 싶었다\"고 말했습니다. \"난폭운전 때문\" vs \"미끄럽고 고급 차 많아 더 조심한다\" 입주민들과 배달 기사들의 주장은 평행선을 달리고 있습니다. 입주민들은 배달 오토바이의 출입을 전면 금지한 배경으로 '안전 문제'와 '난폭 운전'을 꼽습니다. 한 입주민은 \"입주 후 수개월 동안은 라이더들이 지하 주차장을 이용할 수 있도록 열어뒀었다\"며 \"하지만 그 기간에 과속이나 난폭 운전 등 안전 문제가 지속해서 발생해 부득이하게 출입을 금지하게 된 것\"이라고 전했습니다. 반면 배달 기사들은 즉각 반박에 나섰습니다. 단지 앞에서 만난 배달 기사 B씨는 \"지하 주차장 바닥은 미끄러운 데다, 이런 고급 단지에는 고가의 수입차들이 빼곡히 주차돼 있어 밖에서 달릴 때보다 훨씬 더 조심하고 천천히 다닐 수밖에 없다\"며 \"나를 포함해 주변 동료 기사들 모두가 똑같이 이야기한다\"고 항변했습니다. 입주민들이 내세우는 '난폭 운전'은 결국 단지 내에 배달 오토바이가 드나드는 것 자체를 꺼리는 입주민들의 핑계에 가깝다는 주장입니다. 일각에서는 \"그렇게 힘들면 해당 아파트 배달 주문을 안 받으면 그만 아니냐\"는 반응도 나옵니다. 하지만 배달 기사들의 속사정은 다릅니다. 시스템상 배달 건이 자동으로 배정되는데, 이를 거절할 경우 기사의 평점이나 수락률이 떨어져 이후 배차에 불이익을 받게 됩니다. 생계와 직결되다 보니 울며 겨자 먹기로 배달을 갈 수밖에 없는 구조입니다. 실제 이날도 단지 안으로 음식을 배달하는 기사들의 발길이 끊이지 않았습니다. 또 다른 배달 기사 C씨는 \"입주민들과 전혀 타협이 안 된다면 차라리 정문에 별도의 픽업 존을 설치해 입주민들이 정문에서 음식을 받아 가면 된다\"며 \"앞으로 날씨가 더 추워지고 눈까지 쌓일 텐데, 이 넓은 단지를 걸어 다니라는 것은 너무 이기적인 처사\"라고 목소리를 높였습니다. 실제로 단지 입구에서 가장 안쪽 동까지는 약 250m 거리로, 음식을 전달하고 돌아 나오려면 왕복 500m 이상을 걸어야 합니다. 도보로는 10분이 넘게 걸리는 거리입니다. 법적 제재는 불가능…갈등 해결 실마리는 어디에 안타깝게도 이 갈등을 법으로 강제해 풀 수 있는 마땅한 방법은 없습니다. 아파트 단지와 지하 주차장은 입주민들의 공유지(사유지)이기 때문입니다. 입주자대표회의 의결을 거쳐 안전상의 이유 등으로 외부 이륜차의 출입을 통제하는 것 자체는 민법상 적법한 소유권 행사로 인정받습니다. 반대로 입주민들이 호소하는 '지하 주차장 내 과속' 역시 경찰이 단속하기 어렵습니다. 지하 주차장은 원칙적으로 도로교통법상 '도로'가 아니라 사유지로 분류돼, 오토바이의 난폭운전을 법적으로 처벌할 근거가 마땅치 않기 때문입니다. 결국 해결의 실마리는 배달 플랫폼의 대응에 달려 있다는 분석이 나옵니다. 과거 일부 강남권 주요 고급 단지에서 비슷한 갈등이 불거졌을 때도, 배달 플랫폼 측이 해당 단지를 '배달 기피(불가) 지역'으로 지정하거나 도보 이동에 따른 별도의 할증 수수료를 부과하며 상황이 정리된 바 있습니다. 배달기사 A씨는 이와 관련 \"플랫폼 측에도 이 단지 배달 문제와 관련해 이미 여러 차례 개선 의견을 넣었지만, 지금까지 아무런 반응이 없는 상태\"라며 답답함을 호소했습니다. 이슬기 한경닷컴 기자 seulkee@hankyung.com"
       ],
-      "impacts": [],
-      "evidence": [
+      "scope_raw": null,
+      "effective_at": null
+     },
+     "service_status": [],
+     "normal_service_exceptions": [],
+     "alternative_services": [],
+     "evidence_and_timestamps": {
+      "source_url": "https://www.hankyung.com/article/2026112500296",
+      "published_at": "2026-11-26T06:30:02+09:00",
+      "updated_at": null,
+      "collected_at": "2026-12-01T19:07:06.135919+09:00",
+      "field_evidence": [
        {
-        "field_path": "/event",
-        "quote": "영상에서 션과 황영조는 최근 서울 도심에서 열리는 마라톤 대회를 둘러싼 논란을 언급했다.",
+        "field_path": "/article_relevance",
+        "quote": "\"배달비 1000원 더 받자고 이러는 게 아닙니다. 그 돈 더 받는다고 부자 되나요? 오토바이로 배달 일을 하는 사람이 이 거리를 걸어서 다니라는 게 말이 된다고 보십니까?\" 25일 서울 강남구 청담동 '청담르엘' 앞에서 만난 한 배달 기사는 답답함을 토로했습니다. 이날 찾은 단지 정문 앞에는 진입을 막아선 볼라드(차량 진입 억제용 말뚝)를 경계로 배달 오토바이 몇 대가 세워져 있었습니다 단지 길 건너편 상가 건물 앞 안전 펜스에는 \"걸어서 왕복 15분 배달원은 노예가 아닙니다\", \"주문은 집안에서 배달은 정문에서 받으십시오\", \"입주민의 편의가 배달노동자의 인권보다 앞설 순 없습니다\" 등 날 선 문구가 담긴 현수막 4장이 내걸렸습니다. 한쪽에서는 배달 기사들이 설치해 둔 스피커를 통해 항의성 멘트가 흘러나오고 있었습니다. '천룡인 아파트'라 불리는 강남권 단지…주목받은 이유 대단지 아파트에서 배달 오토바이의 출입을 막는 건 어제오늘 일이 아닙니다. 이미 배달 기사들 사이에서는 출입 절차가 지나치게 까다롭거나 단지 내 오토바이 진입 자체가 막힌 곳을 이른바 '천룡인 아파트'라고 부릅니다. 대부분 서울 강남과 서초에 몰려 있습니다. 실제로 이번에 갈등이 빚어진 청담르엘 바로 옆에 위치한 '청담자이'와 '아크로삼성' 역시 단지 내로 오토바이가 들어갈 수 없는 곳입니다. 이 외에도 역삼자이, 삼성힐스테이트1단지, 래미안펜타빌, 개나리SK뷰, 역삼e편한세상, 래미안서초에스티지, 대치동부센트레빌, 대치래미안하이스틴, 대치아이파크 등 배달 기사들의 진입을 거부하는 단지는 적지 않습니다. 그렇다면 왜 유독 청담르엘이 도마 위에 올랐을까요. 우선 배달 기사들이 직접 단체 행동에 나섰기 때문입니다. 온라인에서 화제가 된 현수막을 직접 걸었다고 밝힌 배달 기사 A씨는 \"이미 지난 4월부터 오토바이 진입이 금지됐다\"며 \"그동안 항의할 방법을 모른 채 시간이 지나다가, 경찰청에 집회 신고를 하고 현수막을 걸 수 있다는 걸 알게 돼 행동에 나서게 됐다\"고 설명했습니다. A씨에 따르면, 오토바이 진입을 금지한 단지 중에서도 '청담 르엘'은 직접 걸어야 하는 거리가 가장 멀다고 합니다. 여기에 청담르엘이 '대한민국에서 가장 비싼 아파트' 중 하나라는 상징성도 여론의 관심을 키웠습니다. 이 단지 전용면적 84㎡는 지난 10월 67억8000만원에 거래되며 신고가를 새로 썼습니다. 같은 면적대를 기준으로 서초구 반포동 '래미안 원베일리'(72억원)에 이어 역대 두 번째로 높은 금액입니다. 최고가 아파트라는 타이틀과 '갑질 논란'이 맞물리며 파장이 커진 셈입니다. A씨 역시 수많은 출입 금지 단지 중 이곳을 첫 항의 대상으로 삼은 배경에 대해 \"가장 상징적인 이곳에서부터 배달 기사들이 안전하게 운행하고 있다는 점을 입주민들에게 알리고, 이를 계기로 다른 아파트들의 높은 장벽도 허물고 싶었다\"고 말했습니다. \"난폭운전 때문\" vs \"미끄럽고 고급 차 많아 더 조심한다\" 입주민들과 배달 기사들의 주장은 평행선을 달리고 있습니다. 입주민들은 배달 오토바이의 출입을 전면 금지한 배경으로 '안전 문제'와 '난폭 운전'을 꼽습니다. 한 입주민은 \"입주 후 수개월 동안은 라이더들이 지하 주차장을 이용할 수 있도록 열어뒀었다\"며 \"하지만 그 기간에 과속이나 난폭 운전 등 안전 문제가 지속해서 발생해 부득이하게 출입을 금지하게 된 것\"이라고 전했습니다. 반면 배달 기사들은 즉각 반박에 나섰습니다. 단지 앞에서 만난 배달 기사 B씨는 \"지하 주차장 바닥은 미끄러운 데다, 이런 고급 단지에는 고가의 수입차들이 빼곡히 주차돼 있어 밖에서 달릴 때보다 훨씬 더 조심하고 천천히 다닐 수밖에 없다\"며 \"나를 포함해 주변 동료 기사들 모두가 똑같이 이야기한다\"고 항변했습니다. 입주민들이 내세우는 '난폭 운전'은 결국 단지 내에 배달 오토바이가 드나드는 것 자체를 꺼리는 입주민들의 핑계에 가깝다는 주장입니다. 일각에서는 \"그렇게 힘들면 해당 아파트 배달 주문을 안 받으면 그만 아니냐\"는 반응도 나옵니다. 하지만 배달 기사들의 속사정은 다릅니다. 시스템상 배달 건이 자동으로 배정되는데, 이를 거절할 경우 기사의 평점이나 수락률이 떨어져 이후 배차에 불이익을 받게 됩니다. 생계와 직결되다 보니 울며 겨자 먹기로 배달을 갈 수밖에 없는 구조입니다. 실제 이날도 단지 안으로 음식을 배달하는 기사들의 발길이 끊이지 않았습니다. 또 다른 배달 기사 C씨는 \"입주민들과 전혀 타협이 안 된다면 차라리 정문에 별도의 픽업 존을 설치해 입주민들이 정문에서 음식을 받아 가면 된다\"며 \"앞으로 날씨가 더 추워지고 눈까지 쌓일 텐데, 이 넓은 단지를 걸어 다니라는 것은 너무 이기적인 처사\"라고 목소리를 높였습니다. 실제로 단지 입구에서 가장 안쪽 동까지는 약 250m 거리로, 음식을 전달하고 돌아 나오려면 왕복 500m 이상을 걸어야 합니다. 도보로는 10분이 넘게 걸리는 거리입니다. 법적 제재는 불가능…갈등 해결 실마리는 어디에 안타깝게도 이 갈등을 법으로 강제해 풀 수 있는 마땅한 방법은 없습니다. 아파트 단지와 지하 주차장은 입주민들의 공유지(사유지)이기 때문입니다. 입주자대표회의 의결을 거쳐 안전상의 이유 등으로 외부 이륜차의 출입을 통제하는 것 자체는 민법상 적법한 소유권 행사로 인정받습니다. 반대로 입주민들이 호소하는 '지하 주차장 내 과속' 역시 경찰이 단속하기 어렵습니다. 지하 주차장은 원칙적으로 도로교통법상 '도로'가 아니라 사유지로 분류돼, 오토바이의 난폭운전을 법적으로 처벌할 근거가 마땅치 않기 때문입니다. 결국 해결의 실마리는 배달 플랫폼의 대응에 달려 있다는 분석이 나옵니다. 과거 일부 강남권 주요 고급 단지에서 비슷한 갈등이 불거졌을 때도, 배달 플랫폼 측이 해당 단지를 '배달 기피(불가) 지역'으로 지정하거나 도보 이동에 따른 별도의 할증 수수료를 부과하며 상황이 정리된 바 있습니다. 배달기사 A씨는 이와 관련 \"플랫폼 측에도 이 단지 배달 문제와 관련해 이미 여러 차례 개선 의견을 넣었지만, 지금까지 아무런 반응이 없는 상태\"라며 답답함을 호소했습니다. 이슬기 한경닷컴 기자 seulkee@hankyung.com",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
+        "source_id": "5395e05cba0313b3a58ff629",
+        "source_revision": "cea61335cc59b0fc95c3cb16",
+        "reference_source": null
+       },
+       {
+        "field_path": "/transport_mode",
+        "quote": "\"배달비 1000원 더 받자고 이러는 게 아닙니다. 그 돈 더 받는다고 부자 되나요? 오토바이로 배달 일을 하는 사람이 이 거리를 걸어서 다니라는 게 말이 된다고 보십니까?\" 25일 서울 강남구 청담동 '청담르엘' 앞에서 만난 한 배달 기사는 답답함을 토로했습니다. 이날 찾은 단지 정문 앞에는 진입을 막아선 볼라드(차량 진입 억제용 말뚝)를 경계로 배달 오토바이 몇 대가 세워져 있었습니다 단지 길 건너편 상가 건물 앞 안전 펜스에는 \"걸어서 왕복 15분 배달원은 노예가 아닙니다\", \"주문은 집안에서 배달은 정문에서 받으십시오\", \"입주민의 편의가 배달노동자의 인권보다 앞설 순 없습니다\" 등 날 선 문구가 담긴 현수막 4장이 내걸렸습니다. 한쪽에서는 배달 기사들이 설치해 둔 스피커를 통해 항의성 멘트가 흘러나오고 있었습니다. '천룡인 아파트'라 불리는 강남권 단지…주목받은 이유 대단지 아파트에서 배달 오토바이의 출입을 막는 건 어제오늘 일이 아닙니다. 이미 배달 기사들 사이에서는 출입 절차가 지나치게 까다롭거나 단지 내 오토바이 진입 자체가 막힌 곳을 이른바 '천룡인 아파트'라고 부릅니다. 대부분 서울 강남과 서초에 몰려 있습니다. 실제로 이번에 갈등이 빚어진 청담르엘 바로 옆에 위치한 '청담자이'와 '아크로삼성' 역시 단지 내로 오토바이가 들어갈 수 없는 곳입니다. 이 외에도 역삼자이, 삼성힐스테이트1단지, 래미안펜타빌, 개나리SK뷰, 역삼e편한세상, 래미안서초에스티지, 대치동부센트레빌, 대치래미안하이스틴, 대치아이파크 등 배달 기사들의 진입을 거부하는 단지는 적지 않습니다. 그렇다면 왜 유독 청담르엘이 도마 위에 올랐을까요. 우선 배달 기사들이 직접 단체 행동에 나섰기 때문입니다. 온라인에서 화제가 된 현수막을 직접 걸었다고 밝힌 배달 기사 A씨는 \"이미 지난 4월부터 오토바이 진입이 금지됐다\"며 \"그동안 항의할 방법을 모른 채 시간이 지나다가, 경찰청에 집회 신고를 하고 현수막을 걸 수 있다는 걸 알게 돼 행동에 나서게 됐다\"고 설명했습니다. A씨에 따르면, 오토바이 진입을 금지한 단지 중에서도 '청담 르엘'은 직접 걸어야 하는 거리가 가장 멀다고 합니다. 여기에 청담르엘이 '대한민국에서 가장 비싼 아파트' 중 하나라는 상징성도 여론의 관심을 키웠습니다. 이 단지 전용면적 84㎡는 지난 10월 67억8000만원에 거래되며 신고가를 새로 썼습니다. 같은 면적대를 기준으로 서초구 반포동 '래미안 원베일리'(72억원)에 이어 역대 두 번째로 높은 금액입니다. 최고가 아파트라는 타이틀과 '갑질 논란'이 맞물리며 파장이 커진 셈입니다. A씨 역시 수많은 출입 금지 단지 중 이곳을 첫 항의 대상으로 삼은 배경에 대해 \"가장 상징적인 이곳에서부터 배달 기사들이 안전하게 운행하고 있다는 점을 입주민들에게 알리고, 이를 계기로 다른 아파트들의 높은 장벽도 허물고 싶었다\"고 말했습니다. \"난폭운전 때문\" vs \"미끄럽고 고급 차 많아 더 조심한다\" 입주민들과 배달 기사들의 주장은 평행선을 달리고 있습니다. 입주민들은 배달 오토바이의 출입을 전면 금지한 배경으로 '안전 문제'와 '난폭 운전'을 꼽습니다. 한 입주민은 \"입주 후 수개월 동안은 라이더들이 지하 주차장을 이용할 수 있도록 열어뒀었다\"며 \"하지만 그 기간에 과속이나 난폭 운전 등 안전 문제가 지속해서 발생해 부득이하게 출입을 금지하게 된 것\"이라고 전했습니다. 반면 배달 기사들은 즉각 반박에 나섰습니다. 단지 앞에서 만난 배달 기사 B씨는 \"지하 주차장 바닥은 미끄러운 데다, 이런 고급 단지에는 고가의 수입차들이 빼곡히 주차돼 있어 밖에서 달릴 때보다 훨씬 더 조심하고 천천히 다닐 수밖에 없다\"며 \"나를 포함해 주변 동료 기사들 모두가 똑같이 이야기한다\"고 항변했습니다. 입주민들이 내세우는 '난폭 운전'은 결국 단지 내에 배달 오토바이가 드나드는 것 자체를 꺼리는 입주민들의 핑계에 가깝다는 주장입니다. 일각에서는 \"그렇게 힘들면 해당 아파트 배달 주문을 안 받으면 그만 아니냐\"는 반응도 나옵니다. 하지만 배달 기사들의 속사정은 다릅니다. 시스템상 배달 건이 자동으로 배정되는데, 이를 거절할 경우 기사의 평점이나 수락률이 떨어져 이후 배차에 불이익을 받게 됩니다. 생계와 직결되다 보니 울며 겨자 먹기로 배달을 갈 수밖에 없는 구조입니다. 실제 이날도 단지 안으로 음식을 배달하는 기사들의 발길이 끊이지 않았습니다. 또 다른 배달 기사 C씨는 \"입주민들과 전혀 타협이 안 된다면 차라리 정문에 별도의 픽업 존을 설치해 입주민들이 정문에서 음식을 받아 가면 된다\"며 \"앞으로 날씨가 더 추워지고 눈까지 쌓일 텐데, 이 넓은 단지를 걸어 다니라는 것은 너무 이기적인 처사\"라고 목소리를 높였습니다. 실제로 단지 입구에서 가장 안쪽 동까지는 약 250m 거리로, 음식을 전달하고 돌아 나오려면 왕복 500m 이상을 걸어야 합니다. 도보로는 10분이 넘게 걸리는 거리입니다. 법적 제재는 불가능…갈등 해결 실마리는 어디에 안타깝게도 이 갈등을 법으로 강제해 풀 수 있는 마땅한 방법은 없습니다. 아파트 단지와 지하 주차장은 입주민들의 공유지(사유지)이기 때문입니다. 입주자대표회의 의결을 거쳐 안전상의 이유 등으로 외부 이륜차의 출입을 통제하는 것 자체는 민법상 적법한 소유권 행사로 인정받습니다. 반대로 입주민들이 호소하는 '지하 주차장 내 과속' 역시 경찰이 단속하기 어렵습니다. 지하 주차장은 원칙적으로 도로교통법상 '도로'가 아니라 사유지로 분류돼, 오토바이의 난폭운전을 법적으로 처벌할 근거가 마땅치 않기 때문입니다. 결국 해결의 실마리는 배달 플랫폼의 대응에 달려 있다는 분석이 나옵니다. 과거 일부 강남권 주요 고급 단지에서 비슷한 갈등이 불거졌을 때도, 배달 플랫폼 측이 해당 단지를 '배달 기피(불가) 지역'으로 지정하거나 도보 이동에 따른 별도의 할증 수수료를 부과하며 상황이 정리된 바 있습니다. 배달기사 A씨는 이와 관련 \"플랫폼 측에도 이 단지 배달 문제와 관련해 이미 여러 차례 개선 의견을 넣었지만, 지금까지 아무런 반응이 없는 상태\"라며 답답함을 호소했습니다. 이슬기 한경닷컴 기자 seulkee@hankyung.com",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "5395e05cba0313b3a58ff629",
+        "source_revision": "cea61335cc59b0fc95c3cb16",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_regions",
+        "quote": "\"배달비 1000원 더 받자고 이러는 게 아닙니다. 그 돈 더 받는다고 부자 되나요? 오토바이로 배달 일을 하는 사람이 이 거리를 걸어서 다니라는 게 말이 된다고 보십니까?\" 25일 서울 강남구 청담동 '청담르엘' 앞에서 만난 한 배달 기사는 답답함을 토로했습니다. 이날 찾은 단지 정문 앞에는 진입을 막아선 볼라드(차량 진입 억제용 말뚝)를 경계로 배달 오토바이 몇 대가 세워져 있었습니다 단지 길 건너편 상가 건물 앞 안전 펜스에는 \"걸어서 왕복 15분 배달원은 노예가 아닙니다\", \"주문은 집안에서 배달은 정문에서 받으십시오\", \"입주민의 편의가 배달노동자의 인권보다 앞설 순 없습니다\" 등 날 선 문구가 담긴 현수막 4장이 내걸렸습니다. 한쪽에서는 배달 기사들이 설치해 둔 스피커를 통해 항의성 멘트가 흘러나오고 있었습니다. '천룡인 아파트'라 불리는 강남권 단지…주목받은 이유 대단지 아파트에서 배달 오토바이의 출입을 막는 건 어제오늘 일이 아닙니다. 이미 배달 기사들 사이에서는 출입 절차가 지나치게 까다롭거나 단지 내 오토바이 진입 자체가 막힌 곳을 이른바 '천룡인 아파트'라고 부릅니다. 대부분 서울 강남과 서초에 몰려 있습니다. 실제로 이번에 갈등이 빚어진 청담르엘 바로 옆에 위치한 '청담자이'와 '아크로삼성' 역시 단지 내로 오토바이가 들어갈 수 없는 곳입니다. 이 외에도 역삼자이, 삼성힐스테이트1단지, 래미안펜타빌, 개나리SK뷰, 역삼e편한세상, 래미안서초에스티지, 대치동부센트레빌, 대치래미안하이스틴, 대치아이파크 등 배달 기사들의 진입을 거부하는 단지는 적지 않습니다. 그렇다면 왜 유독 청담르엘이 도마 위에 올랐을까요. 우선 배달 기사들이 직접 단체 행동에 나섰기 때문입니다. 온라인에서 화제가 된 현수막을 직접 걸었다고 밝힌 배달 기사 A씨는 \"이미 지난 4월부터 오토바이 진입이 금지됐다\"며 \"그동안 항의할 방법을 모른 채 시간이 지나다가, 경찰청에 집회 신고를 하고 현수막을 걸 수 있다는 걸 알게 돼 행동에 나서게 됐다\"고 설명했습니다. A씨에 따르면, 오토바이 진입을 금지한 단지 중에서도 '청담 르엘'은 직접 걸어야 하는 거리가 가장 멀다고 합니다. 여기에 청담르엘이 '대한민국에서 가장 비싼 아파트' 중 하나라는 상징성도 여론의 관심을 키웠습니다. 이 단지 전용면적 84㎡는 지난 10월 67억8000만원에 거래되며 신고가를 새로 썼습니다. 같은 면적대를 기준으로 서초구 반포동 '래미안 원베일리'(72억원)에 이어 역대 두 번째로 높은 금액입니다. 최고가 아파트라는 타이틀과 '갑질 논란'이 맞물리며 파장이 커진 셈입니다. A씨 역시 수많은 출입 금지 단지 중 이곳을 첫 항의 대상으로 삼은 배경에 대해 \"가장 상징적인 이곳에서부터 배달 기사들이 안전하게 운행하고 있다는 점을 입주민들에게 알리고, 이를 계기로 다른 아파트들의 높은 장벽도 허물고 싶었다\"고 말했습니다. \"난폭운전 때문\" vs \"미끄럽고 고급 차 많아 더 조심한다\" 입주민들과 배달 기사들의 주장은 평행선을 달리고 있습니다. 입주민들은 배달 오토바이의 출입을 전면 금지한 배경으로 '안전 문제'와 '난폭 운전'을 꼽습니다. 한 입주민은 \"입주 후 수개월 동안은 라이더들이 지하 주차장을 이용할 수 있도록 열어뒀었다\"며 \"하지만 그 기간에 과속이나 난폭 운전 등 안전 문제가 지속해서 발생해 부득이하게 출입을 금지하게 된 것\"이라고 전했습니다. 반면 배달 기사들은 즉각 반박에 나섰습니다. 단지 앞에서 만난 배달 기사 B씨는 \"지하 주차장 바닥은 미끄러운 데다, 이런 고급 단지에는 고가의 수입차들이 빼곡히 주차돼 있어 밖에서 달릴 때보다 훨씬 더 조심하고 천천히 다닐 수밖에 없다\"며 \"나를 포함해 주변 동료 기사들 모두가 똑같이 이야기한다\"고 항변했습니다. 입주민들이 내세우는 '난폭 운전'은 결국 단지 내에 배달 오토바이가 드나드는 것 자체를 꺼리는 입주민들의 핑계에 가깝다는 주장입니다. 일각에서는 \"그렇게 힘들면 해당 아파트 배달 주문을 안 받으면 그만 아니냐\"는 반응도 나옵니다. 하지만 배달 기사들의 속사정은 다릅니다. 시스템상 배달 건이 자동으로 배정되는데, 이를 거절할 경우 기사의 평점이나 수락률이 떨어져 이후 배차에 불이익을 받게 됩니다. 생계와 직결되다 보니 울며 겨자 먹기로 배달을 갈 수밖에 없는 구조입니다. 실제 이날도 단지 안으로 음식을 배달하는 기사들의 발길이 끊이지 않았습니다. 또 다른 배달 기사 C씨는 \"입주민들과 전혀 타협이 안 된다면 차라리 정문에 별도의 픽업 존을 설치해 입주민들이 정문에서 음식을 받아 가면 된다\"며 \"앞으로 날씨가 더 추워지고 눈까지 쌓일 텐데, 이 넓은 단지를 걸어 다니라는 것은 너무 이기적인 처사\"라고 목소리를 높였습니다. 실제로 단지 입구에서 가장 안쪽 동까지는 약 250m 거리로, 음식을 전달하고 돌아 나오려면 왕복 500m 이상을 걸어야 합니다. 도보로는 10분이 넘게 걸리는 거리입니다. 법적 제재는 불가능…갈등 해결 실마리는 어디에 안타깝게도 이 갈등을 법으로 강제해 풀 수 있는 마땅한 방법은 없습니다. 아파트 단지와 지하 주차장은 입주민들의 공유지(사유지)이기 때문입니다. 입주자대표회의 의결을 거쳐 안전상의 이유 등으로 외부 이륜차의 출입을 통제하는 것 자체는 민법상 적법한 소유권 행사로 인정받습니다. 반대로 입주민들이 호소하는 '지하 주차장 내 과속' 역시 경찰이 단속하기 어렵습니다. 지하 주차장은 원칙적으로 도로교통법상 '도로'가 아니라 사유지로 분류돼, 오토바이의 난폭운전을 법적으로 처벌할 근거가 마땅치 않기 때문입니다. 결국 해결의 실마리는 배달 플랫폼의 대응에 달려 있다는 분석이 나옵니다. 과거 일부 강남권 주요 고급 단지에서 비슷한 갈등이 불거졌을 때도, 배달 플랫폼 측이 해당 단지를 '배달 기피(불가) 지역'으로 지정하거나 도보 이동에 따른 별도의 할증 수수료를 부과하며 상황이 정리된 바 있습니다. 배달기사 A씨는 이와 관련 \"플랫폼 측에도 이 단지 배달 문제와 관련해 이미 여러 차례 개선 의견을 넣었지만, 지금까지 아무런 반응이 없는 상태\"라며 답답함을 호소했습니다. 이슬기 한경닷컴 기자 seulkee@hankyung.com",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "5395e05cba0313b3a58ff629",
+        "source_revision": "cea61335cc59b0fc95c3cb16",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_routes",
+        "quote": "\"배달비 1000원 더 받자고 이러는 게 아닙니다. 그 돈 더 받는다고 부자 되나요? 오토바이로 배달 일을 하는 사람이 이 거리를 걸어서 다니라는 게 말이 된다고 보십니까?\" 25일 서울 강남구 청담동 '청담르엘' 앞에서 만난 한 배달 기사는 답답함을 토로했습니다. 이날 찾은 단지 정문 앞에는 진입을 막아선 볼라드(차량 진입 억제용 말뚝)를 경계로 배달 오토바이 몇 대가 세워져 있었습니다 단지 길 건너편 상가 건물 앞 안전 펜스에는 \"걸어서 왕복 15분 배달원은 노예가 아닙니다\", \"주문은 집안에서 배달은 정문에서 받으십시오\", \"입주민의 편의가 배달노동자의 인권보다 앞설 순 없습니다\" 등 날 선 문구가 담긴 현수막 4장이 내걸렸습니다. 한쪽에서는 배달 기사들이 설치해 둔 스피커를 통해 항의성 멘트가 흘러나오고 있었습니다. '천룡인 아파트'라 불리는 강남권 단지…주목받은 이유 대단지 아파트에서 배달 오토바이의 출입을 막는 건 어제오늘 일이 아닙니다. 이미 배달 기사들 사이에서는 출입 절차가 지나치게 까다롭거나 단지 내 오토바이 진입 자체가 막힌 곳을 이른바 '천룡인 아파트'라고 부릅니다. 대부분 서울 강남과 서초에 몰려 있습니다. 실제로 이번에 갈등이 빚어진 청담르엘 바로 옆에 위치한 '청담자이'와 '아크로삼성' 역시 단지 내로 오토바이가 들어갈 수 없는 곳입니다. 이 외에도 역삼자이, 삼성힐스테이트1단지, 래미안펜타빌, 개나리SK뷰, 역삼e편한세상, 래미안서초에스티지, 대치동부센트레빌, 대치래미안하이스틴, 대치아이파크 등 배달 기사들의 진입을 거부하는 단지는 적지 않습니다. 그렇다면 왜 유독 청담르엘이 도마 위에 올랐을까요. 우선 배달 기사들이 직접 단체 행동에 나섰기 때문입니다. 온라인에서 화제가 된 현수막을 직접 걸었다고 밝힌 배달 기사 A씨는 \"이미 지난 4월부터 오토바이 진입이 금지됐다\"며 \"그동안 항의할 방법을 모른 채 시간이 지나다가, 경찰청에 집회 신고를 하고 현수막을 걸 수 있다는 걸 알게 돼 행동에 나서게 됐다\"고 설명했습니다. A씨에 따르면, 오토바이 진입을 금지한 단지 중에서도 '청담 르엘'은 직접 걸어야 하는 거리가 가장 멀다고 합니다. 여기에 청담르엘이 '대한민국에서 가장 비싼 아파트' 중 하나라는 상징성도 여론의 관심을 키웠습니다. 이 단지 전용면적 84㎡는 지난 10월 67억8000만원에 거래되며 신고가를 새로 썼습니다. 같은 면적대를 기준으로 서초구 반포동 '래미안 원베일리'(72억원)에 이어 역대 두 번째로 높은 금액입니다. 최고가 아파트라는 타이틀과 '갑질 논란'이 맞물리며 파장이 커진 셈입니다. A씨 역시 수많은 출입 금지 단지 중 이곳을 첫 항의 대상으로 삼은 배경에 대해 \"가장 상징적인 이곳에서부터 배달 기사들이 안전하게 운행하고 있다는 점을 입주민들에게 알리고, 이를 계기로 다른 아파트들의 높은 장벽도 허물고 싶었다\"고 말했습니다. \"난폭운전 때문\" vs \"미끄럽고 고급 차 많아 더 조심한다\" 입주민들과 배달 기사들의 주장은 평행선을 달리고 있습니다. 입주민들은 배달 오토바이의 출입을 전면 금지한 배경으로 '안전 문제'와 '난폭 운전'을 꼽습니다. 한 입주민은 \"입주 후 수개월 동안은 라이더들이 지하 주차장을 이용할 수 있도록 열어뒀었다\"며 \"하지만 그 기간에 과속이나 난폭 운전 등 안전 문제가 지속해서 발생해 부득이하게 출입을 금지하게 된 것\"이라고 전했습니다. 반면 배달 기사들은 즉각 반박에 나섰습니다. 단지 앞에서 만난 배달 기사 B씨는 \"지하 주차장 바닥은 미끄러운 데다, 이런 고급 단지에는 고가의 수입차들이 빼곡히 주차돼 있어 밖에서 달릴 때보다 훨씬 더 조심하고 천천히 다닐 수밖에 없다\"며 \"나를 포함해 주변 동료 기사들 모두가 똑같이 이야기한다\"고 항변했습니다. 입주민들이 내세우는 '난폭 운전'은 결국 단지 내에 배달 오토바이가 드나드는 것 자체를 꺼리는 입주민들의 핑계에 가깝다는 주장입니다. 일각에서는 \"그렇게 힘들면 해당 아파트 배달 주문을 안 받으면 그만 아니냐\"는 반응도 나옵니다. 하지만 배달 기사들의 속사정은 다릅니다. 시스템상 배달 건이 자동으로 배정되는데, 이를 거절할 경우 기사의 평점이나 수락률이 떨어져 이후 배차에 불이익을 받게 됩니다. 생계와 직결되다 보니 울며 겨자 먹기로 배달을 갈 수밖에 없는 구조입니다. 실제 이날도 단지 안으로 음식을 배달하는 기사들의 발길이 끊이지 않았습니다. 또 다른 배달 기사 C씨는 \"입주민들과 전혀 타협이 안 된다면 차라리 정문에 별도의 픽업 존을 설치해 입주민들이 정문에서 음식을 받아 가면 된다\"며 \"앞으로 날씨가 더 추워지고 눈까지 쌓일 텐데, 이 넓은 단지를 걸어 다니라는 것은 너무 이기적인 처사\"라고 목소리를 높였습니다. 실제로 단지 입구에서 가장 안쪽 동까지는 약 250m 거리로, 음식을 전달하고 돌아 나오려면 왕복 500m 이상을 걸어야 합니다. 도보로는 10분이 넘게 걸리는 거리입니다. 법적 제재는 불가능…갈등 해결 실마리는 어디에 안타깝게도 이 갈등을 법으로 강제해 풀 수 있는 마땅한 방법은 없습니다. 아파트 단지와 지하 주차장은 입주민들의 공유지(사유지)이기 때문입니다. 입주자대표회의 의결을 거쳐 안전상의 이유 등으로 외부 이륜차의 출입을 통제하는 것 자체는 민법상 적법한 소유권 행사로 인정받습니다. 반대로 입주민들이 호소하는 '지하 주차장 내 과속' 역시 경찰이 단속하기 어렵습니다. 지하 주차장은 원칙적으로 도로교통법상 '도로'가 아니라 사유지로 분류돼, 오토바이의 난폭운전을 법적으로 처벌할 근거가 마땅치 않기 때문입니다. 결국 해결의 실마리는 배달 플랫폼의 대응에 달려 있다는 분석이 나옵니다. 과거 일부 강남권 주요 고급 단지에서 비슷한 갈등이 불거졌을 때도, 배달 플랫폼 측이 해당 단지를 '배달 기피(불가) 지역'으로 지정하거나 도보 이동에 따른 별도의 할증 수수료를 부과하며 상황이 정리된 바 있습니다. 배달기사 A씨는 이와 관련 \"플랫폼 측에도 이 단지 배달 문제와 관련해 이미 여러 차례 개선 의견을 넣었지만, 지금까지 아무런 반응이 없는 상태\"라며 답답함을 호소했습니다. 이슬기 한경닷컴 기자 seulkee@hankyung.com",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "5395e05cba0313b3a58ff629",
+        "source_revision": "cea61335cc59b0fc95c3cb16",
+        "reference_source": null
+       },
+       {
+        "field_path": "/strike_status",
+        "quote": "\"배달비 1000원 더 받자고 이러는 게 아닙니다. 그 돈 더 받는다고 부자 되나요? 오토바이로 배달 일을 하는 사람이 이 거리를 걸어서 다니라는 게 말이 된다고 보십니까?\" 25일 서울 강남구 청담동 '청담르엘' 앞에서 만난 한 배달 기사는 답답함을 토로했습니다. 이날 찾은 단지 정문 앞에는 진입을 막아선 볼라드(차량 진입 억제용 말뚝)를 경계로 배달 오토바이 몇 대가 세워져 있었습니다 단지 길 건너편 상가 건물 앞 안전 펜스에는 \"걸어서 왕복 15분 배달원은 노예가 아닙니다\", \"주문은 집안에서 배달은 정문에서 받으십시오\", \"입주민의 편의가 배달노동자의 인권보다 앞설 순 없습니다\" 등 날 선 문구가 담긴 현수막 4장이 내걸렸습니다. 한쪽에서는 배달 기사들이 설치해 둔 스피커를 통해 항의성 멘트가 흘러나오고 있었습니다. '천룡인 아파트'라 불리는 강남권 단지…주목받은 이유 대단지 아파트에서 배달 오토바이의 출입을 막는 건 어제오늘 일이 아닙니다. 이미 배달 기사들 사이에서는 출입 절차가 지나치게 까다롭거나 단지 내 오토바이 진입 자체가 막힌 곳을 이른바 '천룡인 아파트'라고 부릅니다. 대부분 서울 강남과 서초에 몰려 있습니다. 실제로 이번에 갈등이 빚어진 청담르엘 바로 옆에 위치한 '청담자이'와 '아크로삼성' 역시 단지 내로 오토바이가 들어갈 수 없는 곳입니다. 이 외에도 역삼자이, 삼성힐스테이트1단지, 래미안펜타빌, 개나리SK뷰, 역삼e편한세상, 래미안서초에스티지, 대치동부센트레빌, 대치래미안하이스틴, 대치아이파크 등 배달 기사들의 진입을 거부하는 단지는 적지 않습니다. 그렇다면 왜 유독 청담르엘이 도마 위에 올랐을까요. 우선 배달 기사들이 직접 단체 행동에 나섰기 때문입니다. 온라인에서 화제가 된 현수막을 직접 걸었다고 밝힌 배달 기사 A씨는 \"이미 지난 4월부터 오토바이 진입이 금지됐다\"며 \"그동안 항의할 방법을 모른 채 시간이 지나다가, 경찰청에 집회 신고를 하고 현수막을 걸 수 있다는 걸 알게 돼 행동에 나서게 됐다\"고 설명했습니다. A씨에 따르면, 오토바이 진입을 금지한 단지 중에서도 '청담 르엘'은 직접 걸어야 하는 거리가 가장 멀다고 합니다. 여기에 청담르엘이 '대한민국에서 가장 비싼 아파트' 중 하나라는 상징성도 여론의 관심을 키웠습니다. 이 단지 전용면적 84㎡는 지난 10월 67억8000만원에 거래되며 신고가를 새로 썼습니다. 같은 면적대를 기준으로 서초구 반포동 '래미안 원베일리'(72억원)에 이어 역대 두 번째로 높은 금액입니다. 최고가 아파트라는 타이틀과 '갑질 논란'이 맞물리며 파장이 커진 셈입니다. A씨 역시 수많은 출입 금지 단지 중 이곳을 첫 항의 대상으로 삼은 배경에 대해 \"가장 상징적인 이곳에서부터 배달 기사들이 안전하게 운행하고 있다는 점을 입주민들에게 알리고, 이를 계기로 다른 아파트들의 높은 장벽도 허물고 싶었다\"고 말했습니다. \"난폭운전 때문\" vs \"미끄럽고 고급 차 많아 더 조심한다\" 입주민들과 배달 기사들의 주장은 평행선을 달리고 있습니다. 입주민들은 배달 오토바이의 출입을 전면 금지한 배경으로 '안전 문제'와 '난폭 운전'을 꼽습니다. 한 입주민은 \"입주 후 수개월 동안은 라이더들이 지하 주차장을 이용할 수 있도록 열어뒀었다\"며 \"하지만 그 기간에 과속이나 난폭 운전 등 안전 문제가 지속해서 발생해 부득이하게 출입을 금지하게 된 것\"이라고 전했습니다. 반면 배달 기사들은 즉각 반박에 나섰습니다. 단지 앞에서 만난 배달 기사 B씨는 \"지하 주차장 바닥은 미끄러운 데다, 이런 고급 단지에는 고가의 수입차들이 빼곡히 주차돼 있어 밖에서 달릴 때보다 훨씬 더 조심하고 천천히 다닐 수밖에 없다\"며 \"나를 포함해 주변 동료 기사들 모두가 똑같이 이야기한다\"고 항변했습니다. 입주민들이 내세우는 '난폭 운전'은 결국 단지 내에 배달 오토바이가 드나드는 것 자체를 꺼리는 입주민들의 핑계에 가깝다는 주장입니다. 일각에서는 \"그렇게 힘들면 해당 아파트 배달 주문을 안 받으면 그만 아니냐\"는 반응도 나옵니다. 하지만 배달 기사들의 속사정은 다릅니다. 시스템상 배달 건이 자동으로 배정되는데, 이를 거절할 경우 기사의 평점이나 수락률이 떨어져 이후 배차에 불이익을 받게 됩니다. 생계와 직결되다 보니 울며 겨자 먹기로 배달을 갈 수밖에 없는 구조입니다. 실제 이날도 단지 안으로 음식을 배달하는 기사들의 발길이 끊이지 않았습니다. 또 다른 배달 기사 C씨는 \"입주민들과 전혀 타협이 안 된다면 차라리 정문에 별도의 픽업 존을 설치해 입주민들이 정문에서 음식을 받아 가면 된다\"며 \"앞으로 날씨가 더 추워지고 눈까지 쌓일 텐데, 이 넓은 단지를 걸어 다니라는 것은 너무 이기적인 처사\"라고 목소리를 높였습니다. 실제로 단지 입구에서 가장 안쪽 동까지는 약 250m 거리로, 음식을 전달하고 돌아 나오려면 왕복 500m 이상을 걸어야 합니다. 도보로는 10분이 넘게 걸리는 거리입니다. 법적 제재는 불가능…갈등 해결 실마리는 어디에 안타깝게도 이 갈등을 법으로 강제해 풀 수 있는 마땅한 방법은 없습니다. 아파트 단지와 지하 주차장은 입주민들의 공유지(사유지)이기 때문입니다. 입주자대표회의 의결을 거쳐 안전상의 이유 등으로 외부 이륜차의 출입을 통제하는 것 자체는 민법상 적법한 소유권 행사로 인정받습니다. 반대로 입주민들이 호소하는 '지하 주차장 내 과속' 역시 경찰이 단속하기 어렵습니다. 지하 주차장은 원칙적으로 도로교통법상 '도로'가 아니라 사유지로 분류돼, 오토바이의 난폭운전을 법적으로 처벌할 근거가 마땅치 않기 때문입니다. 결국 해결의 실마리는 배달 플랫폼의 대응에 달려 있다는 분석이 나옵니다. 과거 일부 강남권 주요 고급 단지에서 비슷한 갈등이 불거졌을 때도, 배달 플랫폼 측이 해당 단지를 '배달 기피(불가) 지역'으로 지정하거나 도보 이동에 따른 별도의 할증 수수료를 부과하며 상황이 정리된 바 있습니다. 배달기사 A씨는 이와 관련 \"플랫폼 측에도 이 단지 배달 문제와 관련해 이미 여러 차례 개선 의견을 넣었지만, 지금까지 아무런 반응이 없는 상태\"라며 답답함을 호소했습니다. 이슬기 한경닷컴 기자 seulkee@hankyung.com",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "5395e05cba0313b3a58ff629",
+        "source_revision": "cea61335cc59b0fc95c3cb16",
+        "reference_source": null
+       },
+       {
+        "field_path": "/service_status",
+        "quote": "\"배달비 1000원 더 받자고 이러는 게 아닙니다. 그 돈 더 받는다고 부자 되나요? 오토바이로 배달 일을 하는 사람이 이 거리를 걸어서 다니라는 게 말이 된다고 보십니까?\" 25일 서울 강남구 청담동 '청담르엘' 앞에서 만난 한 배달 기사는 답답함을 토로했습니다. 이날 찾은 단지 정문 앞에는 진입을 막아선 볼라드(차량 진입 억제용 말뚝)를 경계로 배달 오토바이 몇 대가 세워져 있었습니다 단지 길 건너편 상가 건물 앞 안전 펜스에는 \"걸어서 왕복 15분 배달원은 노예가 아닙니다\", \"주문은 집안에서 배달은 정문에서 받으십시오\", \"입주민의 편의가 배달노동자의 인권보다 앞설 순 없습니다\" 등 날 선 문구가 담긴 현수막 4장이 내걸렸습니다. 한쪽에서는 배달 기사들이 설치해 둔 스피커를 통해 항의성 멘트가 흘러나오고 있었습니다. '천룡인 아파트'라 불리는 강남권 단지…주목받은 이유 대단지 아파트에서 배달 오토바이의 출입을 막는 건 어제오늘 일이 아닙니다. 이미 배달 기사들 사이에서는 출입 절차가 지나치게 까다롭거나 단지 내 오토바이 진입 자체가 막힌 곳을 이른바 '천룡인 아파트'라고 부릅니다. 대부분 서울 강남과 서초에 몰려 있습니다. 실제로 이번에 갈등이 빚어진 청담르엘 바로 옆에 위치한 '청담자이'와 '아크로삼성' 역시 단지 내로 오토바이가 들어갈 수 없는 곳입니다. 이 외에도 역삼자이, 삼성힐스테이트1단지, 래미안펜타빌, 개나리SK뷰, 역삼e편한세상, 래미안서초에스티지, 대치동부센트레빌, 대치래미안하이스틴, 대치아이파크 등 배달 기사들의 진입을 거부하는 단지는 적지 않습니다. 그렇다면 왜 유독 청담르엘이 도마 위에 올랐을까요. 우선 배달 기사들이 직접 단체 행동에 나섰기 때문입니다. 온라인에서 화제가 된 현수막을 직접 걸었다고 밝힌 배달 기사 A씨는 \"이미 지난 4월부터 오토바이 진입이 금지됐다\"며 \"그동안 항의할 방법을 모른 채 시간이 지나다가, 경찰청에 집회 신고를 하고 현수막을 걸 수 있다는 걸 알게 돼 행동에 나서게 됐다\"고 설명했습니다. A씨에 따르면, 오토바이 진입을 금지한 단지 중에서도 '청담 르엘'은 직접 걸어야 하는 거리가 가장 멀다고 합니다. 여기에 청담르엘이 '대한민국에서 가장 비싼 아파트' 중 하나라는 상징성도 여론의 관심을 키웠습니다. 이 단지 전용면적 84㎡는 지난 10월 67억8000만원에 거래되며 신고가를 새로 썼습니다. 같은 면적대를 기준으로 서초구 반포동 '래미안 원베일리'(72억원)에 이어 역대 두 번째로 높은 금액입니다. 최고가 아파트라는 타이틀과 '갑질 논란'이 맞물리며 파장이 커진 셈입니다. A씨 역시 수많은 출입 금지 단지 중 이곳을 첫 항의 대상으로 삼은 배경에 대해 \"가장 상징적인 이곳에서부터 배달 기사들이 안전하게 운행하고 있다는 점을 입주민들에게 알리고, 이를 계기로 다른 아파트들의 높은 장벽도 허물고 싶었다\"고 말했습니다. \"난폭운전 때문\" vs \"미끄럽고 고급 차 많아 더 조심한다\" 입주민들과 배달 기사들의 주장은 평행선을 달리고 있습니다. 입주민들은 배달 오토바이의 출입을 전면 금지한 배경으로 '안전 문제'와 '난폭 운전'을 꼽습니다. 한 입주민은 \"입주 후 수개월 동안은 라이더들이 지하 주차장을 이용할 수 있도록 열어뒀었다\"며 \"하지만 그 기간에 과속이나 난폭 운전 등 안전 문제가 지속해서 발생해 부득이하게 출입을 금지하게 된 것\"이라고 전했습니다. 반면 배달 기사들은 즉각 반박에 나섰습니다. 단지 앞에서 만난 배달 기사 B씨는 \"지하 주차장 바닥은 미끄러운 데다, 이런 고급 단지에는 고가의 수입차들이 빼곡히 주차돼 있어 밖에서 달릴 때보다 훨씬 더 조심하고 천천히 다닐 수밖에 없다\"며 \"나를 포함해 주변 동료 기사들 모두가 똑같이 이야기한다\"고 항변했습니다. 입주민들이 내세우는 '난폭 운전'은 결국 단지 내에 배달 오토바이가 드나드는 것 자체를 꺼리는 입주민들의 핑계에 가깝다는 주장입니다. 일각에서는 \"그렇게 힘들면 해당 아파트 배달 주문을 안 받으면 그만 아니냐\"는 반응도 나옵니다. 하지만 배달 기사들의 속사정은 다릅니다. 시스템상 배달 건이 자동으로 배정되는데, 이를 거절할 경우 기사의 평점이나 수락률이 떨어져 이후 배차에 불이익을 받게 됩니다. 생계와 직결되다 보니 울며 겨자 먹기로 배달을 갈 수밖에 없는 구조입니다. 실제 이날도 단지 안으로 음식을 배달하는 기사들의 발길이 끊이지 않았습니다. 또 다른 배달 기사 C씨는 \"입주민들과 전혀 타협이 안 된다면 차라리 정문에 별도의 픽업 존을 설치해 입주민들이 정문에서 음식을 받아 가면 된다\"며 \"앞으로 날씨가 더 추워지고 눈까지 쌓일 텐데, 이 넓은 단지를 걸어 다니라는 것은 너무 이기적인 처사\"라고 목소리를 높였습니다. 실제로 단지 입구에서 가장 안쪽 동까지는 약 250m 거리로, 음식을 전달하고 돌아 나오려면 왕복 500m 이상을 걸어야 합니다. 도보로는 10분이 넘게 걸리는 거리입니다. 법적 제재는 불가능…갈등 해결 실마리는 어디에 안타깝게도 이 갈등을 법으로 강제해 풀 수 있는 마땅한 방법은 없습니다. 아파트 단지와 지하 주차장은 입주민들의 공유지(사유지)이기 때문입니다. 입주자대표회의 의결을 거쳐 안전상의 이유 등으로 외부 이륜차의 출입을 통제하는 것 자체는 민법상 적법한 소유권 행사로 인정받습니다. 반대로 입주민들이 호소하는 '지하 주차장 내 과속' 역시 경찰이 단속하기 어렵습니다. 지하 주차장은 원칙적으로 도로교통법상 '도로'가 아니라 사유지로 분류돼, 오토바이의 난폭운전을 법적으로 처벌할 근거가 마땅치 않기 때문입니다. 결국 해결의 실마리는 배달 플랫폼의 대응에 달려 있다는 분석이 나옵니다. 과거 일부 강남권 주요 고급 단지에서 비슷한 갈등이 불거졌을 때도, 배달 플랫폼 측이 해당 단지를 '배달 기피(불가) 지역'으로 지정하거나 도보 이동에 따른 별도의 할증 수수료를 부과하며 상황이 정리된 바 있습니다. 배달기사 A씨는 이와 관련 \"플랫폼 측에도 이 단지 배달 문제와 관련해 이미 여러 차례 개선 의견을 넣었지만, 지금까지 아무런 반응이 없는 상태\"라며 답답함을 호소했습니다. 이슬기 한경닷컴 기자 seulkee@hankyung.com",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "5395e05cba0313b3a58ff629",
+        "source_revision": "cea61335cc59b0fc95c3cb16",
+        "reference_source": null
+       },
+       {
+        "field_path": "/normal_service_exceptions",
+        "quote": "\"배달비 1000원 더 받자고 이러는 게 아닙니다. 그 돈 더 받는다고 부자 되나요? 오토바이로 배달 일을 하는 사람이 이 거리를 걸어서 다니라는 게 말이 된다고 보십니까?\" 25일 서울 강남구 청담동 '청담르엘' 앞에서 만난 한 배달 기사는 답답함을 토로했습니다. 이날 찾은 단지 정문 앞에는 진입을 막아선 볼라드(차량 진입 억제용 말뚝)를 경계로 배달 오토바이 몇 대가 세워져 있었습니다 단지 길 건너편 상가 건물 앞 안전 펜스에는 \"걸어서 왕복 15분 배달원은 노예가 아닙니다\", \"주문은 집안에서 배달은 정문에서 받으십시오\", \"입주민의 편의가 배달노동자의 인권보다 앞설 순 없습니다\" 등 날 선 문구가 담긴 현수막 4장이 내걸렸습니다. 한쪽에서는 배달 기사들이 설치해 둔 스피커를 통해 항의성 멘트가 흘러나오고 있었습니다. '천룡인 아파트'라 불리는 강남권 단지…주목받은 이유 대단지 아파트에서 배달 오토바이의 출입을 막는 건 어제오늘 일이 아닙니다. 이미 배달 기사들 사이에서는 출입 절차가 지나치게 까다롭거나 단지 내 오토바이 진입 자체가 막힌 곳을 이른바 '천룡인 아파트'라고 부릅니다. 대부분 서울 강남과 서초에 몰려 있습니다. 실제로 이번에 갈등이 빚어진 청담르엘 바로 옆에 위치한 '청담자이'와 '아크로삼성' 역시 단지 내로 오토바이가 들어갈 수 없는 곳입니다. 이 외에도 역삼자이, 삼성힐스테이트1단지, 래미안펜타빌, 개나리SK뷰, 역삼e편한세상, 래미안서초에스티지, 대치동부센트레빌, 대치래미안하이스틴, 대치아이파크 등 배달 기사들의 진입을 거부하는 단지는 적지 않습니다. 그렇다면 왜 유독 청담르엘이 도마 위에 올랐을까요. 우선 배달 기사들이 직접 단체 행동에 나섰기 때문입니다. 온라인에서 화제가 된 현수막을 직접 걸었다고 밝힌 배달 기사 A씨는 \"이미 지난 4월부터 오토바이 진입이 금지됐다\"며 \"그동안 항의할 방법을 모른 채 시간이 지나다가, 경찰청에 집회 신고를 하고 현수막을 걸 수 있다는 걸 알게 돼 행동에 나서게 됐다\"고 설명했습니다. A씨에 따르면, 오토바이 진입을 금지한 단지 중에서도 '청담 르엘'은 직접 걸어야 하는 거리가 가장 멀다고 합니다. 여기에 청담르엘이 '대한민국에서 가장 비싼 아파트' 중 하나라는 상징성도 여론의 관심을 키웠습니다. 이 단지 전용면적 84㎡는 지난 10월 67억8000만원에 거래되며 신고가를 새로 썼습니다. 같은 면적대를 기준으로 서초구 반포동 '래미안 원베일리'(72억원)에 이어 역대 두 번째로 높은 금액입니다. 최고가 아파트라는 타이틀과 '갑질 논란'이 맞물리며 파장이 커진 셈입니다. A씨 역시 수많은 출입 금지 단지 중 이곳을 첫 항의 대상으로 삼은 배경에 대해 \"가장 상징적인 이곳에서부터 배달 기사들이 안전하게 운행하고 있다는 점을 입주민들에게 알리고, 이를 계기로 다른 아파트들의 높은 장벽도 허물고 싶었다\"고 말했습니다. \"난폭운전 때문\" vs \"미끄럽고 고급 차 많아 더 조심한다\" 입주민들과 배달 기사들의 주장은 평행선을 달리고 있습니다. 입주민들은 배달 오토바이의 출입을 전면 금지한 배경으로 '안전 문제'와 '난폭 운전'을 꼽습니다. 한 입주민은 \"입주 후 수개월 동안은 라이더들이 지하 주차장을 이용할 수 있도록 열어뒀었다\"며 \"하지만 그 기간에 과속이나 난폭 운전 등 안전 문제가 지속해서 발생해 부득이하게 출입을 금지하게 된 것\"이라고 전했습니다. 반면 배달 기사들은 즉각 반박에 나섰습니다. 단지 앞에서 만난 배달 기사 B씨는 \"지하 주차장 바닥은 미끄러운 데다, 이런 고급 단지에는 고가의 수입차들이 빼곡히 주차돼 있어 밖에서 달릴 때보다 훨씬 더 조심하고 천천히 다닐 수밖에 없다\"며 \"나를 포함해 주변 동료 기사들 모두가 똑같이 이야기한다\"고 항변했습니다. 입주민들이 내세우는 '난폭 운전'은 결국 단지 내에 배달 오토바이가 드나드는 것 자체를 꺼리는 입주민들의 핑계에 가깝다는 주장입니다. 일각에서는 \"그렇게 힘들면 해당 아파트 배달 주문을 안 받으면 그만 아니냐\"는 반응도 나옵니다. 하지만 배달 기사들의 속사정은 다릅니다. 시스템상 배달 건이 자동으로 배정되는데, 이를 거절할 경우 기사의 평점이나 수락률이 떨어져 이후 배차에 불이익을 받게 됩니다. 생계와 직결되다 보니 울며 겨자 먹기로 배달을 갈 수밖에 없는 구조입니다. 실제 이날도 단지 안으로 음식을 배달하는 기사들의 발길이 끊이지 않았습니다. 또 다른 배달 기사 C씨는 \"입주민들과 전혀 타협이 안 된다면 차라리 정문에 별도의 픽업 존을 설치해 입주민들이 정문에서 음식을 받아 가면 된다\"며 \"앞으로 날씨가 더 추워지고 눈까지 쌓일 텐데, 이 넓은 단지를 걸어 다니라는 것은 너무 이기적인 처사\"라고 목소리를 높였습니다. 실제로 단지 입구에서 가장 안쪽 동까지는 약 250m 거리로, 음식을 전달하고 돌아 나오려면 왕복 500m 이상을 걸어야 합니다. 도보로는 10분이 넘게 걸리는 거리입니다. 법적 제재는 불가능…갈등 해결 실마리는 어디에 안타깝게도 이 갈등을 법으로 강제해 풀 수 있는 마땅한 방법은 없습니다. 아파트 단지와 지하 주차장은 입주민들의 공유지(사유지)이기 때문입니다. 입주자대표회의 의결을 거쳐 안전상의 이유 등으로 외부 이륜차의 출입을 통제하는 것 자체는 민법상 적법한 소유권 행사로 인정받습니다. 반대로 입주민들이 호소하는 '지하 주차장 내 과속' 역시 경찰이 단속하기 어렵습니다. 지하 주차장은 원칙적으로 도로교통법상 '도로'가 아니라 사유지로 분류돼, 오토바이의 난폭운전을 법적으로 처벌할 근거가 마땅치 않기 때문입니다. 결국 해결의 실마리는 배달 플랫폼의 대응에 달려 있다는 분석이 나옵니다. 과거 일부 강남권 주요 고급 단지에서 비슷한 갈등이 불거졌을 때도, 배달 플랫폼 측이 해당 단지를 '배달 기피(불가) 지역'으로 지정하거나 도보 이동에 따른 별도의 할증 수수료를 부과하며 상황이 정리된 바 있습니다. 배달기사 A씨는 이와 관련 \"플랫폼 측에도 이 단지 배달 문제와 관련해 이미 여러 차례 개선 의견을 넣었지만, 지금까지 아무런 반응이 없는 상태\"라며 답답함을 호소했습니다. 이슬기 한경닷컴 기자 seulkee@hankyung.com",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "5395e05cba0313b3a58ff629",
+        "source_revision": "cea61335cc59b0fc95c3cb16",
+        "reference_source": null
+       },
+       {
+        "field_path": "/alternative_services",
+        "quote": "\"배달비 1000원 더 받자고 이러는 게 아닙니다. 그 돈 더 받는다고 부자 되나요? 오토바이로 배달 일을 하는 사람이 이 거리를 걸어서 다니라는 게 말이 된다고 보십니까?\" 25일 서울 강남구 청담동 '청담르엘' 앞에서 만난 한 배달 기사는 답답함을 토로했습니다. 이날 찾은 단지 정문 앞에는 진입을 막아선 볼라드(차량 진입 억제용 말뚝)를 경계로 배달 오토바이 몇 대가 세워져 있었습니다 단지 길 건너편 상가 건물 앞 안전 펜스에는 \"걸어서 왕복 15분 배달원은 노예가 아닙니다\", \"주문은 집안에서 배달은 정문에서 받으십시오\", \"입주민의 편의가 배달노동자의 인권보다 앞설 순 없습니다\" 등 날 선 문구가 담긴 현수막 4장이 내걸렸습니다. 한쪽에서는 배달 기사들이 설치해 둔 스피커를 통해 항의성 멘트가 흘러나오고 있었습니다. '천룡인 아파트'라 불리는 강남권 단지…주목받은 이유 대단지 아파트에서 배달 오토바이의 출입을 막는 건 어제오늘 일이 아닙니다. 이미 배달 기사들 사이에서는 출입 절차가 지나치게 까다롭거나 단지 내 오토바이 진입 자체가 막힌 곳을 이른바 '천룡인 아파트'라고 부릅니다. 대부분 서울 강남과 서초에 몰려 있습니다. 실제로 이번에 갈등이 빚어진 청담르엘 바로 옆에 위치한 '청담자이'와 '아크로삼성' 역시 단지 내로 오토바이가 들어갈 수 없는 곳입니다. 이 외에도 역삼자이, 삼성힐스테이트1단지, 래미안펜타빌, 개나리SK뷰, 역삼e편한세상, 래미안서초에스티지, 대치동부센트레빌, 대치래미안하이스틴, 대치아이파크 등 배달 기사들의 진입을 거부하는 단지는 적지 않습니다. 그렇다면 왜 유독 청담르엘이 도마 위에 올랐을까요. 우선 배달 기사들이 직접 단체 행동에 나섰기 때문입니다. 온라인에서 화제가 된 현수막을 직접 걸었다고 밝힌 배달 기사 A씨는 \"이미 지난 4월부터 오토바이 진입이 금지됐다\"며 \"그동안 항의할 방법을 모른 채 시간이 지나다가, 경찰청에 집회 신고를 하고 현수막을 걸 수 있다는 걸 알게 돼 행동에 나서게 됐다\"고 설명했습니다. A씨에 따르면, 오토바이 진입을 금지한 단지 중에서도 '청담 르엘'은 직접 걸어야 하는 거리가 가장 멀다고 합니다. 여기에 청담르엘이 '대한민국에서 가장 비싼 아파트' 중 하나라는 상징성도 여론의 관심을 키웠습니다. 이 단지 전용면적 84㎡는 지난 10월 67억8000만원에 거래되며 신고가를 새로 썼습니다. 같은 면적대를 기준으로 서초구 반포동 '래미안 원베일리'(72억원)에 이어 역대 두 번째로 높은 금액입니다. 최고가 아파트라는 타이틀과 '갑질 논란'이 맞물리며 파장이 커진 셈입니다. A씨 역시 수많은 출입 금지 단지 중 이곳을 첫 항의 대상으로 삼은 배경에 대해 \"가장 상징적인 이곳에서부터 배달 기사들이 안전하게 운행하고 있다는 점을 입주민들에게 알리고, 이를 계기로 다른 아파트들의 높은 장벽도 허물고 싶었다\"고 말했습니다. \"난폭운전 때문\" vs \"미끄럽고 고급 차 많아 더 조심한다\" 입주민들과 배달 기사들의 주장은 평행선을 달리고 있습니다. 입주민들은 배달 오토바이의 출입을 전면 금지한 배경으로 '안전 문제'와 '난폭 운전'을 꼽습니다. 한 입주민은 \"입주 후 수개월 동안은 라이더들이 지하 주차장을 이용할 수 있도록 열어뒀었다\"며 \"하지만 그 기간에 과속이나 난폭 운전 등 안전 문제가 지속해서 발생해 부득이하게 출입을 금지하게 된 것\"이라고 전했습니다. 반면 배달 기사들은 즉각 반박에 나섰습니다. 단지 앞에서 만난 배달 기사 B씨는 \"지하 주차장 바닥은 미끄러운 데다, 이런 고급 단지에는 고가의 수입차들이 빼곡히 주차돼 있어 밖에서 달릴 때보다 훨씬 더 조심하고 천천히 다닐 수밖에 없다\"며 \"나를 포함해 주변 동료 기사들 모두가 똑같이 이야기한다\"고 항변했습니다. 입주민들이 내세우는 '난폭 운전'은 결국 단지 내에 배달 오토바이가 드나드는 것 자체를 꺼리는 입주민들의 핑계에 가깝다는 주장입니다. 일각에서는 \"그렇게 힘들면 해당 아파트 배달 주문을 안 받으면 그만 아니냐\"는 반응도 나옵니다. 하지만 배달 기사들의 속사정은 다릅니다. 시스템상 배달 건이 자동으로 배정되는데, 이를 거절할 경우 기사의 평점이나 수락률이 떨어져 이후 배차에 불이익을 받게 됩니다. 생계와 직결되다 보니 울며 겨자 먹기로 배달을 갈 수밖에 없는 구조입니다. 실제 이날도 단지 안으로 음식을 배달하는 기사들의 발길이 끊이지 않았습니다. 또 다른 배달 기사 C씨는 \"입주민들과 전혀 타협이 안 된다면 차라리 정문에 별도의 픽업 존을 설치해 입주민들이 정문에서 음식을 받아 가면 된다\"며 \"앞으로 날씨가 더 추워지고 눈까지 쌓일 텐데, 이 넓은 단지를 걸어 다니라는 것은 너무 이기적인 처사\"라고 목소리를 높였습니다. 실제로 단지 입구에서 가장 안쪽 동까지는 약 250m 거리로, 음식을 전달하고 돌아 나오려면 왕복 500m 이상을 걸어야 합니다. 도보로는 10분이 넘게 걸리는 거리입니다. 법적 제재는 불가능…갈등 해결 실마리는 어디에 안타깝게도 이 갈등을 법으로 강제해 풀 수 있는 마땅한 방법은 없습니다. 아파트 단지와 지하 주차장은 입주민들의 공유지(사유지)이기 때문입니다. 입주자대표회의 의결을 거쳐 안전상의 이유 등으로 외부 이륜차의 출입을 통제하는 것 자체는 민법상 적법한 소유권 행사로 인정받습니다. 반대로 입주민들이 호소하는 '지하 주차장 내 과속' 역시 경찰이 단속하기 어렵습니다. 지하 주차장은 원칙적으로 도로교통법상 '도로'가 아니라 사유지로 분류돼, 오토바이의 난폭운전을 법적으로 처벌할 근거가 마땅치 않기 때문입니다. 결국 해결의 실마리는 배달 플랫폼의 대응에 달려 있다는 분석이 나옵니다. 과거 일부 강남권 주요 고급 단지에서 비슷한 갈등이 불거졌을 때도, 배달 플랫폼 측이 해당 단지를 '배달 기피(불가) 지역'으로 지정하거나 도보 이동에 따른 별도의 할증 수수료를 부과하며 상황이 정리된 바 있습니다. 배달기사 A씨는 이와 관련 \"플랫폼 측에도 이 단지 배달 문제와 관련해 이미 여러 차례 개선 의견을 넣었지만, 지금까지 아무런 반응이 없는 상태\"라며 답답함을 호소했습니다. 이슬기 한경닷컴 기자 seulkee@hankyung.com",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "5395e05cba0313b3a58ff629",
+        "source_revision": "cea61335cc59b0fc95c3cb16",
+        "reference_source": null
+       },
+       {
+        "field_path": "/start",
+        "quote": "\"배달비 1000원 더 받자고 이러는 게 아닙니다. 그 돈 더 받는다고 부자 되나요? 오토바이로 배달 일을 하는 사람이 이 거리를 걸어서 다니라는 게 말이 된다고 보십니까?\" 25일 서울 강남구 청담동 '청담르엘' 앞에서 만난 한 배달 기사는 답답함을 토로했습니다. 이날 찾은 단지 정문 앞에는 진입을 막아선 볼라드(차량 진입 억제용 말뚝)를 경계로 배달 오토바이 몇 대가 세워져 있었습니다 단지 길 건너편 상가 건물 앞 안전 펜스에는 \"걸어서 왕복 15분 배달원은 노예가 아닙니다\", \"주문은 집안에서 배달은 정문에서 받으십시오\", \"입주민의 편의가 배달노동자의 인권보다 앞설 순 없습니다\" 등 날 선 문구가 담긴 현수막 4장이 내걸렸습니다. 한쪽에서는 배달 기사들이 설치해 둔 스피커를 통해 항의성 멘트가 흘러나오고 있었습니다. '천룡인 아파트'라 불리는 강남권 단지…주목받은 이유 대단지 아파트에서 배달 오토바이의 출입을 막는 건 어제오늘 일이 아닙니다. 이미 배달 기사들 사이에서는 출입 절차가 지나치게 까다롭거나 단지 내 오토바이 진입 자체가 막힌 곳을 이른바 '천룡인 아파트'라고 부릅니다. 대부분 서울 강남과 서초에 몰려 있습니다. 실제로 이번에 갈등이 빚어진 청담르엘 바로 옆에 위치한 '청담자이'와 '아크로삼성' 역시 단지 내로 오토바이가 들어갈 수 없는 곳입니다. 이 외에도 역삼자이, 삼성힐스테이트1단지, 래미안펜타빌, 개나리SK뷰, 역삼e편한세상, 래미안서초에스티지, 대치동부센트레빌, 대치래미안하이스틴, 대치아이파크 등 배달 기사들의 진입을 거부하는 단지는 적지 않습니다. 그렇다면 왜 유독 청담르엘이 도마 위에 올랐을까요. 우선 배달 기사들이 직접 단체 행동에 나섰기 때문입니다. 온라인에서 화제가 된 현수막을 직접 걸었다고 밝힌 배달 기사 A씨는 \"이미 지난 4월부터 오토바이 진입이 금지됐다\"며 \"그동안 항의할 방법을 모른 채 시간이 지나다가, 경찰청에 집회 신고를 하고 현수막을 걸 수 있다는 걸 알게 돼 행동에 나서게 됐다\"고 설명했습니다. A씨에 따르면, 오토바이 진입을 금지한 단지 중에서도 '청담 르엘'은 직접 걸어야 하는 거리가 가장 멀다고 합니다. 여기에 청담르엘이 '대한민국에서 가장 비싼 아파트' 중 하나라는 상징성도 여론의 관심을 키웠습니다. 이 단지 전용면적 84㎡는 지난 10월 67억8000만원에 거래되며 신고가를 새로 썼습니다. 같은 면적대를 기준으로 서초구 반포동 '래미안 원베일리'(72억원)에 이어 역대 두 번째로 높은 금액입니다. 최고가 아파트라는 타이틀과 '갑질 논란'이 맞물리며 파장이 커진 셈입니다. A씨 역시 수많은 출입 금지 단지 중 이곳을 첫 항의 대상으로 삼은 배경에 대해 \"가장 상징적인 이곳에서부터 배달 기사들이 안전하게 운행하고 있다는 점을 입주민들에게 알리고, 이를 계기로 다른 아파트들의 높은 장벽도 허물고 싶었다\"고 말했습니다. \"난폭운전 때문\" vs \"미끄럽고 고급 차 많아 더 조심한다\" 입주민들과 배달 기사들의 주장은 평행선을 달리고 있습니다. 입주민들은 배달 오토바이의 출입을 전면 금지한 배경으로 '안전 문제'와 '난폭 운전'을 꼽습니다. 한 입주민은 \"입주 후 수개월 동안은 라이더들이 지하 주차장을 이용할 수 있도록 열어뒀었다\"며 \"하지만 그 기간에 과속이나 난폭 운전 등 안전 문제가 지속해서 발생해 부득이하게 출입을 금지하게 된 것\"이라고 전했습니다. 반면 배달 기사들은 즉각 반박에 나섰습니다. 단지 앞에서 만난 배달 기사 B씨는 \"지하 주차장 바닥은 미끄러운 데다, 이런 고급 단지에는 고가의 수입차들이 빼곡히 주차돼 있어 밖에서 달릴 때보다 훨씬 더 조심하고 천천히 다닐 수밖에 없다\"며 \"나를 포함해 주변 동료 기사들 모두가 똑같이 이야기한다\"고 항변했습니다. 입주민들이 내세우는 '난폭 운전'은 결국 단지 내에 배달 오토바이가 드나드는 것 자체를 꺼리는 입주민들의 핑계에 가깝다는 주장입니다. 일각에서는 \"그렇게 힘들면 해당 아파트 배달 주문을 안 받으면 그만 아니냐\"는 반응도 나옵니다. 하지만 배달 기사들의 속사정은 다릅니다. 시스템상 배달 건이 자동으로 배정되는데, 이를 거절할 경우 기사의 평점이나 수락률이 떨어져 이후 배차에 불이익을 받게 됩니다. 생계와 직결되다 보니 울며 겨자 먹기로 배달을 갈 수밖에 없는 구조입니다. 실제 이날도 단지 안으로 음식을 배달하는 기사들의 발길이 끊이지 않았습니다. 또 다른 배달 기사 C씨는 \"입주민들과 전혀 타협이 안 된다면 차라리 정문에 별도의 픽업 존을 설치해 입주민들이 정문에서 음식을 받아 가면 된다\"며 \"앞으로 날씨가 더 추워지고 눈까지 쌓일 텐데, 이 넓은 단지를 걸어 다니라는 것은 너무 이기적인 처사\"라고 목소리를 높였습니다. 실제로 단지 입구에서 가장 안쪽 동까지는 약 250m 거리로, 음식을 전달하고 돌아 나오려면 왕복 500m 이상을 걸어야 합니다. 도보로는 10분이 넘게 걸리는 거리입니다. 법적 제재는 불가능…갈등 해결 실마리는 어디에 안타깝게도 이 갈등을 법으로 강제해 풀 수 있는 마땅한 방법은 없습니다. 아파트 단지와 지하 주차장은 입주민들의 공유지(사유지)이기 때문입니다. 입주자대표회의 의결을 거쳐 안전상의 이유 등으로 외부 이륜차의 출입을 통제하는 것 자체는 민법상 적법한 소유권 행사로 인정받습니다. 반대로 입주민들이 호소하는 '지하 주차장 내 과속' 역시 경찰이 단속하기 어렵습니다. 지하 주차장은 원칙적으로 도로교통법상 '도로'가 아니라 사유지로 분류돼, 오토바이의 난폭운전을 법적으로 처벌할 근거가 마땅치 않기 때문입니다. 결국 해결의 실마리는 배달 플랫폼의 대응에 달려 있다는 분석이 나옵니다. 과거 일부 강남권 주요 고급 단지에서 비슷한 갈등이 불거졌을 때도, 배달 플랫폼 측이 해당 단지를 '배달 기피(불가) 지역'으로 지정하거나 도보 이동에 따른 별도의 할증 수수료를 부과하며 상황이 정리된 바 있습니다. 배달기사 A씨는 이와 관련 \"플랫폼 측에도 이 단지 배달 문제와 관련해 이미 여러 차례 개선 의견을 넣었지만, 지금까지 아무런 반응이 없는 상태\"라며 답답함을 호소했습니다. 이슬기 한경닷컴 기자 seulkee@hankyung.com",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "5395e05cba0313b3a58ff629",
+        "source_revision": "cea61335cc59b0fc95c3cb16",
+        "reference_source": null
+       },
+       {
+        "field_path": "/end",
+        "quote": "\"배달비 1000원 더 받자고 이러는 게 아닙니다. 그 돈 더 받는다고 부자 되나요? 오토바이로 배달 일을 하는 사람이 이 거리를 걸어서 다니라는 게 말이 된다고 보십니까?\" 25일 서울 강남구 청담동 '청담르엘' 앞에서 만난 한 배달 기사는 답답함을 토로했습니다. 이날 찾은 단지 정문 앞에는 진입을 막아선 볼라드(차량 진입 억제용 말뚝)를 경계로 배달 오토바이 몇 대가 세워져 있었습니다 단지 길 건너편 상가 건물 앞 안전 펜스에는 \"걸어서 왕복 15분 배달원은 노예가 아닙니다\", \"주문은 집안에서 배달은 정문에서 받으십시오\", \"입주민의 편의가 배달노동자의 인권보다 앞설 순 없습니다\" 등 날 선 문구가 담긴 현수막 4장이 내걸렸습니다. 한쪽에서는 배달 기사들이 설치해 둔 스피커를 통해 항의성 멘트가 흘러나오고 있었습니다. '천룡인 아파트'라 불리는 강남권 단지…주목받은 이유 대단지 아파트에서 배달 오토바이의 출입을 막는 건 어제오늘 일이 아닙니다. 이미 배달 기사들 사이에서는 출입 절차가 지나치게 까다롭거나 단지 내 오토바이 진입 자체가 막힌 곳을 이른바 '천룡인 아파트'라고 부릅니다. 대부분 서울 강남과 서초에 몰려 있습니다. 실제로 이번에 갈등이 빚어진 청담르엘 바로 옆에 위치한 '청담자이'와 '아크로삼성' 역시 단지 내로 오토바이가 들어갈 수 없는 곳입니다. 이 외에도 역삼자이, 삼성힐스테이트1단지, 래미안펜타빌, 개나리SK뷰, 역삼e편한세상, 래미안서초에스티지, 대치동부센트레빌, 대치래미안하이스틴, 대치아이파크 등 배달 기사들의 진입을 거부하는 단지는 적지 않습니다. 그렇다면 왜 유독 청담르엘이 도마 위에 올랐을까요. 우선 배달 기사들이 직접 단체 행동에 나섰기 때문입니다. 온라인에서 화제가 된 현수막을 직접 걸었다고 밝힌 배달 기사 A씨는 \"이미 지난 4월부터 오토바이 진입이 금지됐다\"며 \"그동안 항의할 방법을 모른 채 시간이 지나다가, 경찰청에 집회 신고를 하고 현수막을 걸 수 있다는 걸 알게 돼 행동에 나서게 됐다\"고 설명했습니다. A씨에 따르면, 오토바이 진입을 금지한 단지 중에서도 '청담 르엘'은 직접 걸어야 하는 거리가 가장 멀다고 합니다. 여기에 청담르엘이 '대한민국에서 가장 비싼 아파트' 중 하나라는 상징성도 여론의 관심을 키웠습니다. 이 단지 전용면적 84㎡는 지난 10월 67억8000만원에 거래되며 신고가를 새로 썼습니다. 같은 면적대를 기준으로 서초구 반포동 '래미안 원베일리'(72억원)에 이어 역대 두 번째로 높은 금액입니다. 최고가 아파트라는 타이틀과 '갑질 논란'이 맞물리며 파장이 커진 셈입니다. A씨 역시 수많은 출입 금지 단지 중 이곳을 첫 항의 대상으로 삼은 배경에 대해 \"가장 상징적인 이곳에서부터 배달 기사들이 안전하게 운행하고 있다는 점을 입주민들에게 알리고, 이를 계기로 다른 아파트들의 높은 장벽도 허물고 싶었다\"고 말했습니다. \"난폭운전 때문\" vs \"미끄럽고 고급 차 많아 더 조심한다\" 입주민들과 배달 기사들의 주장은 평행선을 달리고 있습니다. 입주민들은 배달 오토바이의 출입을 전면 금지한 배경으로 '안전 문제'와 '난폭 운전'을 꼽습니다. 한 입주민은 \"입주 후 수개월 동안은 라이더들이 지하 주차장을 이용할 수 있도록 열어뒀었다\"며 \"하지만 그 기간에 과속이나 난폭 운전 등 안전 문제가 지속해서 발생해 부득이하게 출입을 금지하게 된 것\"이라고 전했습니다. 반면 배달 기사들은 즉각 반박에 나섰습니다. 단지 앞에서 만난 배달 기사 B씨는 \"지하 주차장 바닥은 미끄러운 데다, 이런 고급 단지에는 고가의 수입차들이 빼곡히 주차돼 있어 밖에서 달릴 때보다 훨씬 더 조심하고 천천히 다닐 수밖에 없다\"며 \"나를 포함해 주변 동료 기사들 모두가 똑같이 이야기한다\"고 항변했습니다. 입주민들이 내세우는 '난폭 운전'은 결국 단지 내에 배달 오토바이가 드나드는 것 자체를 꺼리는 입주민들의 핑계에 가깝다는 주장입니다. 일각에서는 \"그렇게 힘들면 해당 아파트 배달 주문을 안 받으면 그만 아니냐\"는 반응도 나옵니다. 하지만 배달 기사들의 속사정은 다릅니다. 시스템상 배달 건이 자동으로 배정되는데, 이를 거절할 경우 기사의 평점이나 수락률이 떨어져 이후 배차에 불이익을 받게 됩니다. 생계와 직결되다 보니 울며 겨자 먹기로 배달을 갈 수밖에 없는 구조입니다. 실제 이날도 단지 안으로 음식을 배달하는 기사들의 발길이 끊이지 않았습니다. 또 다른 배달 기사 C씨는 \"입주민들과 전혀 타협이 안 된다면 차라리 정문에 별도의 픽업 존을 설치해 입주민들이 정문에서 음식을 받아 가면 된다\"며 \"앞으로 날씨가 더 추워지고 눈까지 쌓일 텐데, 이 넓은 단지를 걸어 다니라는 것은 너무 이기적인 처사\"라고 목소리를 높였습니다. 실제로 단지 입구에서 가장 안쪽 동까지는 약 250m 거리로, 음식을 전달하고 돌아 나오려면 왕복 500m 이상을 걸어야 합니다. 도보로는 10분이 넘게 걸리는 거리입니다. 법적 제재는 불가능…갈등 해결 실마리는 어디에 안타깝게도 이 갈등을 법으로 강제해 풀 수 있는 마땅한 방법은 없습니다. 아파트 단지와 지하 주차장은 입주민들의 공유지(사유지)이기 때문입니다. 입주자대표회의 의결을 거쳐 안전상의 이유 등으로 외부 이륜차의 출입을 통제하는 것 자체는 민법상 적법한 소유권 행사로 인정받습니다. 반대로 입주민들이 호소하는 '지하 주차장 내 과속' 역시 경찰이 단속하기 어렵습니다. 지하 주차장은 원칙적으로 도로교통법상 '도로'가 아니라 사유지로 분류돼, 오토바이의 난폭운전을 법적으로 처벌할 근거가 마땅치 않기 때문입니다. 결국 해결의 실마리는 배달 플랫폼의 대응에 달려 있다는 분석이 나옵니다. 과거 일부 강남권 주요 고급 단지에서 비슷한 갈등이 불거졌을 때도, 배달 플랫폼 측이 해당 단지를 '배달 기피(불가) 지역'으로 지정하거나 도보 이동에 따른 별도의 할증 수수료를 부과하며 상황이 정리된 바 있습니다. 배달기사 A씨는 이와 관련 \"플랫폼 측에도 이 단지 배달 문제와 관련해 이미 여러 차례 개선 의견을 넣었지만, 지금까지 아무런 반응이 없는 상태\"라며 답답함을 호소했습니다. 이슬기 한경닷컴 기자 seulkee@hankyung.com",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "5395e05cba0313b3a58ff629",
+        "source_revision": "cea61335cc59b0fc95c3cb16",
         "reference_source": null
        }
       ],
       "review_reasons": []
-     },
-     {
-      "event_ref": "8",
-      "event_name": "국제마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [
-       {
-        "raw": "서울",
-        "normalized_name": "서울",
-        "region": "서울",
-        "reference_id": null,
-        "derivation": "article_explicit",
-        "reference_source": null
-       }
-      ],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "(션이) 서울 국제마라톤이 세계 10대 마라톤에 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대도 못 들어간다\"고 말했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     },
-     {
-      "event_ref": "12",
-      "event_name": "마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "제작진이 \"(서울에) 마라톤이 잦아서 이런 일들이 많아지는 거다\"라고 말하자 션은 \"그렇다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "3ed9b6a29eb37002ebed25c0",
-        "source_revision": "0f4ec91aa4a8b418a3ec2f37",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": [
-       "EVENT_IDENTITY_REQUIRES_REVIEW"
-      ]
      }
-    ],
+    }
+   ],
+   "events": {
+    "schema_version": "1.0",
+    "article_relevance": "unrelated",
+    "processing_status": "success",
+    "source": {
+     "source_id": "5395e05cba0313b3a58ff629",
+     "source_url": "https://www.hankyung.com/article/2026112500296",
+     "source_revision": "cea61335cc59b0fc95c3cb16",
+     "published_at": "2026-11-26T06:30:02+09:00",
+     "updated_at": null,
+     "collected_at": "2026-12-01T19:07:06.135919+09:00"
+    },
+    "events": [],
     "review_reasons": []
    }
   }
@@ -22324,8 +22368,8 @@
    "status": "validation_failed"
   },
   {
-   "source_url": "https://www.hankyung.com/article/202611274537i",
-   "status": "policy_unavailable"
+   "source_url": "https://www.yna.co.kr/view/AKR20261201176000063?input=1195m",
+   "status": "validation_failed"
   },
   {
    "source_url": "https://www.nocutnews.co.kr/news/6615527?utm_source=naver&utm_medium=article&utm_campaign=20261201174028",
@@ -22338,10 +22382,6 @@
   {
    "source_url": "https://www.seoul.co.kr/news/publicnews/seoul_local/place_seoul/2026/12/01/20261201021004?wlog_tag3=naver",
    "status": "domain_blocked"
-  },
-  {
-   "source_url": "https://www.hankyung.com/article/2026112500296",
-   "status": "policy_unavailable"
   }
  ]
 }
