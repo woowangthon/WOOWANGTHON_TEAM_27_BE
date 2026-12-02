@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T15:43:46.626354+09:00",
+ "generatedAt": "2026-12-03T01:57:40.893821+09:00",
  "windowDays": 14,
  "queries": [
   "버스 파업",
@@ -17,8 +17,13 @@
    "url": "https://www.ncloud.com/product/applicationService/naverApiHub"
   }
  ],
- "articles": 244,
+ "articles": 247,
  "searchResults": [
+  {
+   "url": "https://www.mt.co.kr/policy/2026/12/02/2026120215154589073",
+   "title": "\"출근해야 하는데\" 발 동동…파업 때 지하철은 다니고 버스는 왜 멈추나",
+   "query": "버스 파업"
+  },
   {
    "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545654",
    "title": "볼리비아, 운송노조 총파업 돌입…노정 갈등 격화",
@@ -110,13 +115,13 @@
    "query": "버스 파업"
   },
   {
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453181",
-   "title": "[Who Is ?] 유정훈 한국도로공사 사장",
+   "url": "https://www.dailian.co.kr/news/view/1720511/?sc=Naver",
+   "title": "파업은 봉합했지만 적자는 그대로…서울지하철의 반복되는 위기 [기자수...",
    "query": "버스 파업"
   },
   {
-   "url": "https://www.dailian.co.kr/news/view/1720511/?sc=Naver",
-   "title": "파업은 봉합했지만 적자는 그대로…서울지하철의 반복되는 위기 [기자수...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453181",
+   "title": "[Who Is ?] 유정훈 한국도로공사 사장",
    "query": "버스 파업"
   },
   {
@@ -265,9 +270,24 @@
    "query": "버스 파업"
   },
   {
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16287386",
-   "title": "철도노조 준법투쟁, 내일 출근길은?",
-   "query": "버스 파업"
+   "url": "https://www.ajunews.com/view/20261202211839680",
+   "title": "[아주경제 오늘의 뉴스 종합] 이해욱 DL그룹 회장…강서경찰서 수사 착...",
+   "query": "지하철 파업"
+  },
+  {
+   "url": "https://www.ajunews.com/view/20261202200528617",
+   "title": "철도노조 준법투쟁 7일째…광역전철 246대 운행 지연",
+   "query": "지하철 파업"
+  },
+  {
+   "url": "https://www.news1.kr/realestate/general/6373925",
+   "title": "철도노조 준법투쟁에 열차 지연 지속…광역전철 246대 차질",
+   "query": "지하철 파업"
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612021830163359",
+   "title": "\"아침도 거르고 나왔는데…\" 철도 지연에 시민 불만",
+   "query": "지하철 파업"
   },
   {
    "url": "https://news.skbroadband.com/news/articleView.html?idxno=244204",
@@ -420,24 +440,69 @@
    "query": "지하철 파업"
   },
   {
-   "url": "https://www.mk.co.kr/article/12220391",
-   "title": "전국 철도 이틀째 지연·중단 … 논술·면접 몰린 주말이 고비",
-   "query": "지하철 파업"
+   "url": "https://mpmbc.co.kr/NewsArticle/1548436",
+   "title": "호남선 KTX 지연 51% 급증...\"종점 갈수록 피해 커져\"",
+   "query": "철도 파업"
   },
   {
-   "url": "https://biz.sbs.co.kr/article_hub/20000349451?division=NAVER",
-   "title": "수도권 1호선 출퇴근길 시민불편 '아우성'",
-   "query": "지하철 파업"
+   "url": "https://ysmbc.co.kr/NewsArticle/1548475",
+   "title": "KTX 지연 급증..여수·목포등 종점 불편 가중",
+   "query": "철도 파업"
   },
   {
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3765530",
-   "title": "철도 준법투쟁 이틀째 퇴근길 지하철 지연 괜찮을까 \"환불 위약금 없다...",
-   "query": "지하철 파업"
+   "url": "https://kjmbc.co.kr/NewsArticle/1548460",
+   "title": "호남선 KTX 지연 51% 급증..파업도 예고",
+   "query": "철도 파업"
   },
   {
-   "url": "https://www.mk.co.kr/article/12220311",
-   "title": "“왜 출퇴근 시간에”…철도노조 준법투쟁에 시민 불편 속출",
-   "query": "지하철 파업"
+   "url": "https://www.mk.co.kr/article/12224408",
+   "title": "“7시 조금 넘어 오던 집, 8시 넘어 도착”… 철도 준법투쟁에 ‘퇴근길...",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=568352",
+   "title": "일주일째 이어진 철도 지연...노조 \"답 없으면 10일부터 무기한 파업\"",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://biz.sbs.co.kr/article_hub/20000350422?division=NAVER",
+   "title": "철도노조 파업 1주일 기한 남기고 광역 전철 지연 운행 속출",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.slist.kr/news/articleView.html?idxno=786592",
+   "title": "철도노조 '준법투쟁' 7일차…광역전철 246대 20분 이상 지연 '시민 불편...",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.m-economynews.com/news/article.html?no=73892",
+   "title": "철도노조 준법투쟁 일주일째...수도권 광역전철 246대 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261202171200063?input=1195m",
+   "title": "철도노조 '준법투쟁' 7일차…광역전철 246대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261202_0003892695",
+   "title": "철도노조 투쟁 7일째, 수도권 전철 246대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.news2day.co.kr/article/20261202500267",
+   "title": "[JOB談] 철도 준법투쟁에 민영화 찬반 격돌...출근길 지연 불만 확산",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500269?wlog_tag3=naver",
+   "title": "철도노조 쟁의 7일째, 광역전철 246대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://news.tf.co.kr/read/national/2396172.htm",
+   "title": "철도노조 순천지구, 3일 순천역서 야간총회…10일 총파업 예고",
+   "query": "철도 파업"
   },
   {
    "url": "https://www.fnnews.com/news/202612021313520866",
@@ -572,37 +637,22 @@
   {
    "url": "http://www.kjdaily.com/article.php?aid=1796033575693972005",
    "title": "철도노조, 10일 총파업 예고…호남본부 조합원 결집",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "http://www.jndn.com/article.php?aid=1796029375444081005",
    "title": "철도노조 준법투쟁 닷새째…열차운행 차질 잇따라",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.newsis.com/view/NISX20261130_0003889254",
-   "title": "철도노조 투쟁 닷새째, 수도권 전철 290대 20분 이상 지연",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289847&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-   "title": "누구나 오로라가 되어 사랑하기 좋은 극장",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "https://www.newdaily.co.kr/site/data/html/2026/11/30/2026113050157.html",
    "title": "\"출장 차질 생길까 1시간 일찍 나와\" … 철도 준법투쟁에 발 묶인 시민들...",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.ajunews.com/view/20261130101518189",
-   "title": "[포토] 철도노조 준법투쟁, 열차 운행 차질",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "https://www.jbnews.com/news/articleView.html?idxno=1517183",
    "title": "준법투쟁 나흘째 철도노조, 교섭 불발 땐 10일 총파업 예고",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "https://www.g-enews.com/view.php?ud=202611291915308455153ddfb15a_1",
@@ -645,29 +695,9 @@
    "query": "파업 예고 운행"
   },
   {
-   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261127010010843",
-   "title": "서울지하철 파업 막았지만…준법투쟁 철도노조, 연말 교통대란 우려 확...",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.pressian.com/pages/articles/2026112611241511995?utm_source=naver&utm_medium=search",
-   "title": "철도노조 준법투쟁 첫날 부산·울산 철도 차질, KTX·일반열차 지연",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.ajunews.com/view/20261127095029729",
-   "title": "철도노조 준법투쟁 이틀째… 출근길 1호선 지연에 시민 불편 가중",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904706",
-   "title": "이틀째 이어진 철도노조 투쟁에…1호선 출근길 곳곳 '지연 발생'",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.hankyung.com/article/202611274537i",
-   "title": "[포토] 철도노조 안전운행 투쟁…12월 10일 총파업 예고",
-   "query": "파업 예고 운행"
+   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290474&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "title": "기자도 경찰도 없지만... 두 남자가 노들섬 나무에 오른 이유",
+   "query": "집회 교통 통제"
   },
   {
    "url": "https://www.mt.co.kr/society/2026/12/02/2026120210085361880",
@@ -775,14 +805,24 @@
    "query": "집회 교통 통제"
   },
   {
-   "url": "https://newscham.net/130189/",
-   "title": "추경호는 무죄, 표결에 없던 90명은 재판 밖에",
-   "query": "집회 교통 통제"
+   "url": "https://www.vegannews.co.kr/news/article.html?no=415195",
+   "title": "부산브릿지마라톤 6일 교통통제…시내버스 우회 운행",
+   "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88025",
-   "title": "경찰, 수능 당일 전국 '경계강화' 발령…AI 부정행위 엄단·특별 교통관...",
-   "query": "집회 교통 통제"
+   "url": "https://www.kado.net/news/articleView.html?idxno=2088755",
+   "title": "\"시민도 품어야 진짜 축제\"…황영조, 서울 도심 마라톤에 쓴소리",
+   "query": "마라톤 도로 통제"
+  },
+  {
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=517550",
+   "title": "[뉴스워커_스포츠] \"불꽃축제는 되는데\" 마라톤 온라인서 억울함 호소....",
+   "query": "마라톤 도로 통제"
+  },
+  {
+   "url": "https://www.huffingtonpost.kr/article/262598",
+   "title": "[허프 생각] 올해 마라톤 대회 100번 이상 열렸다 : 좋은 운동도 누군가...",
+   "query": "마라톤 도로 통제"
   },
   {
    "url": "https://www.munhwa.com/article/11635758?ref=naver",
@@ -920,13 +960,13 @@
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.mt.co.kr/policy/2026/12/01/2026120114023480729",
-   "title": "[단독]서울시, '민폐 마라톤'에 칼 뽑았다…도심 코스·횟수 제한한다",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16290729",
+   "title": "가수 션, 도심 마라톤 통제 쓴소리",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16290729",
-   "title": "가수 션, 도심 마라톤 통제 쓴소리",
+   "url": "https://www.mt.co.kr/policy/2026/12/01/2026120114023480729",
+   "title": "[단독]서울시, '민폐 마라톤'에 칼 뽑았다…도심 코스·횟수 제한한다",
    "query": "마라톤 도로 통제"
   },
   {
@@ -950,13 +990,13 @@
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122251",
-   "title": "한국마사회, 경주로 달리는 이색 야간 러닝 행사 개최",
+   "url": "https://kpenews.com/View.aspx?No=4338293",
+   "title": "한국마사회 경주로 야간 러닝 성료..T1 '케리아'도 달렸다",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://kpenews.com/View.aspx?No=4338293",
-   "title": "한국마사회 경주로 야간 러닝 성료..T1 '케리아'도 달렸다",
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122251",
+   "title": "한국마사회, 경주로 달리는 이색 야간 러닝 행사 개최",
    "query": "마라톤 도로 통제"
   },
   {
@@ -1015,24 +1055,9 @@
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.newsen.com/news_view.php?uid=202612011457402410",
-   "title": "션X황영조, 서울 도심 마라톤에 쓴소리 “시민 불편 줘선 안 돼” (션과...",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "https://www.segye.com/newsView/20261201513015?OutUrl=naver",
-   "title": "경주마 대신 시민들이 달렸다…한국마사회 렛츠런파크 경주로 달군 ‘이...",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "https://www.tenasia.co.kr/article/2026120117944",
-   "title": "션, 마라톤 논란에 소신 발언했다…\"교통 통제 너무 잦아, 시민과 공생...",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "https://www.mk.co.kr/article/12222773",
-   "title": "“교통 통제는 아니라고 본다”…황영조, ‘도심 마라톤 논란’에 소신...",
-   "query": "마라톤 도로 통제"
+   "url": "https://www.sedaily.com/article/20122007?ref=naver",
+   "title": "주말마다 길 막고 달리더니…“동남아처럼 새벽 2시에 하자” 황영조도...",
+   "query": "축제 버스 우회"
   },
   {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363744113",
@@ -1170,13 +1195,13 @@
    "query": "축제 버스 우회"
   },
   {
-   "url": "https://www.segye.com/newsView/20261123513308?OutUrl=naver",
-   "title": "“달구벌이 들썩인다”…삼성 라이온즈, 29일 20년 만의 도심 카퍼레이...",
+   "url": "https://www.idaegu.com/news/articleView.html?idxno=667215",
+   "title": "20년 만에 대구 도심에 삼성라이온즈 우승 카퍼레이드…'V9' 감동 다시 한...",
    "query": "축제 버스 우회"
   },
   {
-   "url": "https://www.idaegu.com/news/articleView.html?idxno=667215",
-   "title": "20년 만에 대구 도심에 삼성라이온즈 우승 카퍼레이드…'V9' 감동 다시 한...",
+   "url": "https://www.segye.com/newsView/20261123513308?OutUrl=naver",
+   "title": "“달구벌이 들썩인다”…삼성 라이온즈, 29일 20년 만의 도심 카퍼레이...",
    "query": "축제 버스 우회"
   },
   {
@@ -1227,16 +1252,6 @@
   {
    "url": "https://www.mydaily.co.kr/page/view/2026112009382960644",
    "title": "마라톤 대회는 어쩌다 천덕꾸러기가 됐나 [뉴스토리]",
-   "query": "축제 버스 우회"
-  },
-  {
-   "url": "https://www.slist.kr/news/articleView.html?idxno=783366",
-   "title": "마라톤 참가자 사망에 도심 교통 마비까지…'뉴스토리', 대회 안전관리...",
-   "query": "축제 버스 우회"
-  },
-  {
-   "url": "https://www.seoul.co.kr/news/plan/Runner-supply-depot/2026/11/20/20261120035001?wlog_tag3=naver",
-   "title": "우후죽순 마라톤대회 ‘그들만의 축제’… 美日은 ‘지역 축제’로 [박...",
    "query": "축제 버스 우회"
   }
  ],
@@ -1320,7 +1335,7 @@
    "articleTitle": "\"지하철 파업 끝난 줄 알았는데\" 출근길 시민 혼란…코레일 준법투쟁·...",
    "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771202",
    "publishedAt": "2026-12-01T10:20:00.000",
-   "sourceCount": 7,
+   "sourceCount": 6,
    "model": "gemini-3.5-flash-lite"
   },
   {
@@ -1333,11 +1348,11 @@
    "status": "conditional",
    "quote": "요구가 받아들여지지 않으면 12월 10일 오전 9시부터 무기한 총파업에 들어가겠다고 예고했다",
    "start": "2026-12-10",
-   "dateQuote": "12월 10일",
+   "dateQuote": "오는 10일",
    "articleTitle": "철도노조 안전운행 투쟁 12월 4일까지…10일 파업 예고",
    "url": "https://www.vegannews.co.kr/news/article.html?no=414106",
    "publishedAt": "2026-11-30T22:48:00.000",
-   "sourceCount": 10,
+   "sourceCount": 7,
    "model": "gemini-3.5-flash-lite"
   },
   {
@@ -1367,24 +1382,6 @@
    "articleTitle": "잦은 파업 예고에 출근길 '혼란'…서울 시내버스 뇌관은[대중교통 분쟁...",
    "url": "https://www.newsis.com/view/NISX20261128_0003887093",
    "publishedAt": "2026-11-29T08:01:00.000",
-   "sourceCount": 1,
-   "model": "gemini-3.5-flash-lite"
-  },
-  {
-   "id": "822b2815b77e8083",
-   "mode": "rail",
-   "operator": "전국철도노동조합",
-   "regions": [
-    "부산",
-    "울산"
-   ],
-   "status": "scheduled",
-   "quote": "12월 10일 총파업 예고",
-   "start": "2026-12-10",
-   "dateQuote": "12월 10일",
-   "articleTitle": "철도노조 준법투쟁 첫날 부산·울산 철도 차질, KTX·일반열차 지연",
-   "url": "https://www.pressian.com/pages/articles/2026112611241511995?utm_source=naver&utm_medium=search",
-   "publishedAt": "2026-11-27T14:34:00.000",
    "sourceCount": 1,
    "model": "gemini-3.5-flash-lite"
   }
@@ -21003,176 +21000,6 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-12-02T15:43:21.200441+09:00",
-   "conflict": false,
-   "demo": false,
-   "disruption_confirmed": false,
-   "event_id": "58633fafcdb61c9aeaa830fd",
-   "event_name": "서울교통공사",
-   "evidence": [
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/article_relevance",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/transport_mode",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/affected_regions",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/affected_routes",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/strike_status",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/service_status",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/normal_service_exceptions",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/alternative_services",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/start",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/end",
-     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
-     "reference_source": null,
-     "source_id": "90c05a416cae67448e3562ad",
-     "source_part": "body",
-     "source_revision": "3d6cddfe7b61c7cab40a77fc"
-    }
-   ],
-   "exceptions": [],
-   "id": "ef9410b1f8e95ea2ca163360",
-   "modes": [
-    "subway"
-   ],
-   "period": {
-    "condition": null,
-    "end": {
-     "assertion": "unknown",
-     "basis": "unknown",
-     "date": null,
-     "open_ended": null,
-     "raw": null,
-     "time": null,
-     "timezone": "Asia/Seoul"
-    },
-    "precision": "PARTIAL",
-    "start": {
-     "assertion": "unknown",
-     "basis": "unknown",
-     "date": null,
-     "open_ended": null,
-     "raw": null,
-     "time": null,
-     "timezone": "Asia/Seoul"
-    }
-   },
-   "published_at": "2026-11-25T10:20:03+09:00",
-   "review_reasons": [
-    "UNSUPPORTED_OR_AMBIGUOUS_STATUS",
-    "DATE_UNCONFIRMED"
-   ],
-   "scope": [
-    {
-     "derivation": "article_explicit",
-     "normalized_name": "8호선",
-     "raw": "8호선",
-     "reference_id": null,
-     "reference_source": null,
-     "region": "서울"
-    },
-    {
-     "derivation": "article_explicit",
-     "normalized_name": "서울역",
-     "raw": "서울역",
-     "reference_id": null,
-     "reference_source": null,
-     "region": "서울"
-    }
-   ],
-   "service_status": [],
-   "source_url": "https://www.newsis.com/view/NISX20261125_0003882314",
-   "status": "UNKNOWN",
-   "status_effective_at": null,
-   "strike_status": "unknown",
-   "type": "STRIKE",
-   "updated_at": null,
-   "version": 1,
-   "body_verified": true
-  },
-  {
-   "assertion": "planned",
    "checked_at": "2026-12-02T15:43:24.077146+09:00",
    "conflict": false,
    "demo": false,
@@ -21363,9 +21190,827 @@
    "updated_at": "2026-12-02T15:29:52+09:00",
    "version": 1,
    "body_verified": true
+  },
+  {
+   "assertion": "planned",
+   "checked_at": "2026-12-03T01:57:34.294409+09:00",
+   "conflict": false,
+   "demo": false,
+   "disruption_confirmed": false,
+   "event_id": "58633fafcdb61c9aeaa830fd",
+   "event_name": "서울교통공사",
+   "evidence": [
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/article_relevance",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/transport_mode",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/affected_regions",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/affected_routes",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/strike_status",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/service_status",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/normal_service_exceptions",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/alternative_services",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/start",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/end",
+     "quote": "[서울=뉴시스] 이영환 기자 = 서울 지하철 1~8호선을 운영하는 서울교통공사 노사가 임금·단체협약 협상을 타결하며 예고했던 파업이 철회된 25일 서울 용산구 서울역에서 시민들이 지하철을 이용하고 있다.",
+     "reference_source": null,
+     "source_id": "90c05a416cae67448e3562ad",
+     "source_part": "body",
+     "source_revision": "3d6cddfe7b61c7cab40a77fc"
+    }
+   ],
+   "exceptions": [],
+   "id": "ef9410b1f8e95ea2ca163360",
+   "modes": [
+    "subway"
+   ],
+   "period": {
+    "condition": null,
+    "end": {
+     "assertion": "unknown",
+     "basis": "unknown",
+     "date": null,
+     "open_ended": null,
+     "raw": null,
+     "time": null,
+     "timezone": "Asia/Seoul"
+    },
+    "precision": "PARTIAL",
+    "start": {
+     "assertion": "unknown",
+     "basis": "unknown",
+     "date": null,
+     "open_ended": null,
+     "raw": null,
+     "time": null,
+     "timezone": "Asia/Seoul"
+    }
+   },
+   "published_at": "2026-11-25T10:20:03+09:00",
+   "review_reasons": [
+    "UNSUPPORTED_OR_AMBIGUOUS_STATUS",
+    "DATE_UNCONFIRMED"
+   ],
+   "scope": [
+    {
+     "derivation": "article_explicit",
+     "normalized_name": "8호선",
+     "raw": "8호선",
+     "reference_id": null,
+     "reference_source": null,
+     "region": "서울"
+    },
+    {
+     "derivation": "article_explicit",
+     "normalized_name": "서울역",
+     "raw": "서울역",
+     "reference_id": null,
+     "reference_source": null,
+     "region": "서울"
+    }
+   ],
+   "service_status": [],
+   "source_url": "https://www.newsis.com/view/NISX20261125_0003882314",
+   "status": "UNKNOWN",
+   "status_effective_at": null,
+   "strike_status": "unknown",
+   "type": "STRIKE",
+   "updated_at": null,
+   "version": 1,
+   "body_verified": true
   }
  ],
  "extractions": [
+  {
+   "strikes": [
+    {
+     "article_relevance": "unrelated",
+     "transport_mode": "unknown",
+     "affected_regions": [],
+     "affected_routes": [],
+     "start": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "end": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "strike_status": {
+      "value": "unknown",
+      "conditions": [
+       "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다."
+      ],
+      "scope_raw": null,
+      "effective_at": null
+     },
+     "service_status": [],
+     "normal_service_exceptions": [],
+     "alternative_services": [],
+     "evidence_and_timestamps": {
+      "source_url": "https://www.fnnews.com/news/202612021830163359",
+      "published_at": "2026-12-02T18:29:36+09:00",
+      "updated_at": "2026-12-02T18:38:08+09:00",
+      "collected_at": "2026-12-03T01:57:13.957886+09:00",
+      "field_evidence": [
+       {
+        "field_path": "/article_relevance",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "2ede1d7d10e4542d86eba91c",
+        "source_revision": "0c1c63305ccd8ed1fb6591d2",
+        "reference_source": null
+       },
+       {
+        "field_path": "/transport_mode",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "2ede1d7d10e4542d86eba91c",
+        "source_revision": "0c1c63305ccd8ed1fb6591d2",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_regions",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "2ede1d7d10e4542d86eba91c",
+        "source_revision": "0c1c63305ccd8ed1fb6591d2",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_routes",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "2ede1d7d10e4542d86eba91c",
+        "source_revision": "0c1c63305ccd8ed1fb6591d2",
+        "reference_source": null
+       },
+       {
+        "field_path": "/strike_status",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "2ede1d7d10e4542d86eba91c",
+        "source_revision": "0c1c63305ccd8ed1fb6591d2",
+        "reference_source": null
+       },
+       {
+        "field_path": "/service_status",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "2ede1d7d10e4542d86eba91c",
+        "source_revision": "0c1c63305ccd8ed1fb6591d2",
+        "reference_source": null
+       },
+       {
+        "field_path": "/normal_service_exceptions",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "2ede1d7d10e4542d86eba91c",
+        "source_revision": "0c1c63305ccd8ed1fb6591d2",
+        "reference_source": null
+       },
+       {
+        "field_path": "/alternative_services",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "2ede1d7d10e4542d86eba91c",
+        "source_revision": "0c1c63305ccd8ed1fb6591d2",
+        "reference_source": null
+       },
+       {
+        "field_path": "/start",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "2ede1d7d10e4542d86eba91c",
+        "source_revision": "0c1c63305ccd8ed1fb6591d2",
+        "reference_source": null
+       },
+       {
+        "field_path": "/end",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "2ede1d7d10e4542d86eba91c",
+        "source_revision": "0c1c63305ccd8ed1fb6591d2",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     }
+    }
+   ],
+   "events": {
+    "schema_version": "1.0",
+    "article_relevance": "unrelated",
+    "processing_status": "success",
+    "source": {
+     "source_id": "2ede1d7d10e4542d86eba91c",
+     "source_url": "https://www.fnnews.com/news/202612021830163359",
+     "source_revision": "0c1c63305ccd8ed1fb6591d2",
+     "published_at": "2026-12-02T18:29:36+09:00",
+     "updated_at": "2026-12-02T18:38:08+09:00",
+     "collected_at": "2026-12-03T01:57:13.957886+09:00"
+    },
+    "events": [],
+    "review_reasons": []
+   }
+  },
+  {
+   "strikes": [
+    {
+     "article_relevance": "unrelated",
+     "transport_mode": "unknown",
+     "affected_regions": [],
+     "affected_routes": [],
+     "start": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "end": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "strike_status": {
+      "value": "unknown",
+      "conditions": [
+       "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다."
+      ],
+      "scope_raw": null,
+      "effective_at": null
+     },
+     "service_status": [],
+     "normal_service_exceptions": [],
+     "alternative_services": [],
+     "evidence_and_timestamps": {
+      "source_url": "https://www.yna.co.kr/view/AKR20261202171200063?input=1195m",
+      "published_at": "2026-12-02T17:45:25+09:00",
+      "updated_at": "2026-12-02T17:45:25+09:00",
+      "collected_at": "2026-12-03T01:57:16.558421+09:00",
+      "field_evidence": [
+       {
+        "field_path": "/article_relevance",
+        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "fe13aeb25f710956b8c26662",
+        "source_revision": "e65650e043f56bf32b0dc117",
+        "reference_source": null
+       },
+       {
+        "field_path": "/transport_mode",
+        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "fe13aeb25f710956b8c26662",
+        "source_revision": "e65650e043f56bf32b0dc117",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_regions",
+        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "fe13aeb25f710956b8c26662",
+        "source_revision": "e65650e043f56bf32b0dc117",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_routes",
+        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "fe13aeb25f710956b8c26662",
+        "source_revision": "e65650e043f56bf32b0dc117",
+        "reference_source": null
+       },
+       {
+        "field_path": "/strike_status",
+        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "fe13aeb25f710956b8c26662",
+        "source_revision": "e65650e043f56bf32b0dc117",
+        "reference_source": null
+       },
+       {
+        "field_path": "/service_status",
+        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "fe13aeb25f710956b8c26662",
+        "source_revision": "e65650e043f56bf32b0dc117",
+        "reference_source": null
+       },
+       {
+        "field_path": "/normal_service_exceptions",
+        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "fe13aeb25f710956b8c26662",
+        "source_revision": "e65650e043f56bf32b0dc117",
+        "reference_source": null
+       },
+       {
+        "field_path": "/alternative_services",
+        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "fe13aeb25f710956b8c26662",
+        "source_revision": "e65650e043f56bf32b0dc117",
+        "reference_source": null
+       },
+       {
+        "field_path": "/start",
+        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "fe13aeb25f710956b8c26662",
+        "source_revision": "e65650e043f56bf32b0dc117",
+        "reference_source": null
+       },
+       {
+        "field_path": "/end",
+        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "fe13aeb25f710956b8c26662",
+        "source_revision": "e65650e043f56bf32b0dc117",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     }
+    }
+   ],
+   "events": {
+    "schema_version": "1.0",
+    "article_relevance": "unrelated",
+    "processing_status": "success",
+    "source": {
+     "source_id": "fe13aeb25f710956b8c26662",
+     "source_url": "https://www.yna.co.kr/view/AKR20261202171200063?input=1195m",
+     "source_revision": "e65650e043f56bf32b0dc117",
+     "published_at": "2026-12-02T17:45:25+09:00",
+     "updated_at": "2026-12-02T17:45:25+09:00",
+     "collected_at": "2026-12-03T01:57:16.558421+09:00"
+    },
+    "events": [],
+    "review_reasons": []
+   }
+  },
+  {
+   "strikes": [
+    {
+     "article_relevance": "unrelated",
+     "transport_mode": "unknown",
+     "affected_regions": [],
+     "affected_routes": [],
+     "start": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "end": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "strike_status": {
+      "value": "unknown",
+      "conditions": [],
+      "scope_raw": null,
+      "effective_at": null
+     },
+     "service_status": [],
+     "normal_service_exceptions": [],
+     "alternative_services": [],
+     "evidence_and_timestamps": {
+      "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
+      "published_at": null,
+      "updated_at": null,
+      "collected_at": "2026-12-03T01:57:21.024114+09:00",
+      "field_evidence": [
+       {
+        "field_path": "/article_relevance",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/transport_mode",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_regions",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_routes",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/strike_status",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/service_status",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/normal_service_exceptions",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/alternative_services",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/start",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/end",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     }
+    }
+   ],
+   "events": {
+    "schema_version": "1.0",
+    "article_relevance": "unrelated",
+    "processing_status": "success",
+    "source": {
+     "source_id": "1ed2d72d8320b796742279fa",
+     "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
+     "source_revision": "57bde12436337e305cf6b1eb",
+     "published_at": null,
+     "updated_at": null,
+     "collected_at": "2026-12-03T01:57:21.024114+09:00"
+    },
+    "events": [],
+    "review_reasons": []
+   }
+  },
+  {
+   "strikes": [
+    {
+     "article_relevance": "unrelated",
+     "transport_mode": "unknown",
+     "affected_regions": [],
+     "affected_routes": [],
+     "start": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "end": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "strike_status": {
+      "value": "unknown",
+      "conditions": [],
+      "scope_raw": null,
+      "effective_at": null
+     },
+     "service_status": [],
+     "normal_service_exceptions": [],
+     "alternative_services": [],
+     "evidence_and_timestamps": {
+      "source_url": "https://www.newsis.com/view/NISX20261127_0003885393",
+      "published_at": "2026-11-30T18:56:23+09:00",
+      "updated_at": null,
+      "collected_at": "2026-12-03T01:57:32.545648+09:00",
+      "field_evidence": [
+       {
+        "field_path": "/article_relevance",
+        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "c0eb9b9886c46f3c9f134ced",
+        "source_revision": "a8e35435f11fd10b35bac525",
+        "reference_source": null
+       },
+       {
+        "field_path": "/transport_mode",
+        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "c0eb9b9886c46f3c9f134ced",
+        "source_revision": "a8e35435f11fd10b35bac525",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_regions",
+        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "c0eb9b9886c46f3c9f134ced",
+        "source_revision": "a8e35435f11fd10b35bac525",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_routes",
+        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "c0eb9b9886c46f3c9f134ced",
+        "source_revision": "a8e35435f11fd10b35bac525",
+        "reference_source": null
+       },
+       {
+        "field_path": "/strike_status",
+        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "c0eb9b9886c46f3c9f134ced",
+        "source_revision": "a8e35435f11fd10b35bac525",
+        "reference_source": null
+       },
+       {
+        "field_path": "/service_status",
+        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "c0eb9b9886c46f3c9f134ced",
+        "source_revision": "a8e35435f11fd10b35bac525",
+        "reference_source": null
+       },
+       {
+        "field_path": "/normal_service_exceptions",
+        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "c0eb9b9886c46f3c9f134ced",
+        "source_revision": "a8e35435f11fd10b35bac525",
+        "reference_source": null
+       },
+       {
+        "field_path": "/alternative_services",
+        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "c0eb9b9886c46f3c9f134ced",
+        "source_revision": "a8e35435f11fd10b35bac525",
+        "reference_source": null
+       },
+       {
+        "field_path": "/start",
+        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "c0eb9b9886c46f3c9f134ced",
+        "source_revision": "a8e35435f11fd10b35bac525",
+        "reference_source": null
+       },
+       {
+        "field_path": "/end",
+        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "c0eb9b9886c46f3c9f134ced",
+        "source_revision": "a8e35435f11fd10b35bac525",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     }
+    }
+   ],
+   "events": {
+    "schema_version": "1.0",
+    "article_relevance": "unrelated",
+    "processing_status": "success",
+    "source": {
+     "source_id": "c0eb9b9886c46f3c9f134ced",
+     "source_url": "https://www.newsis.com/view/NISX20261127_0003885393",
+     "source_revision": "a8e35435f11fd10b35bac525",
+     "published_at": "2026-11-30T18:56:23+09:00",
+     "updated_at": null,
+     "collected_at": "2026-12-03T01:57:32.545648+09:00"
+    },
+    "events": [],
+    "review_reasons": []
+   }
+  },
   {
    "strikes": [
     {
@@ -21430,7 +22075,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261127_0003886873",
       "published_at": "2026-11-29T08:34:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-02T15:43:21.200441+09:00",
+      "collected_at": "2026-12-03T01:57:34.294409+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21550,355 +22195,7 @@
      "source_revision": "3d6cddfe7b61c7cab40a77fc",
      "published_at": "2026-11-29T08:34:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-02T15:43:21.200441+09:00"
-    },
-    "events": [],
-    "review_reasons": []
-   }
-  },
-  {
-   "strikes": [
-    {
-     "article_relevance": "related",
-     "transport_mode": "rail",
-     "affected_regions": [],
-     "affected_routes": [
-      {
-       "raw": "2번",
-       "normalized_name": "2번",
-       "region": null,
-       "reference_id": null,
-       "derivation": "article_explicit",
-       "reference_source": null
-      },
-      {
-       "raw": "서울역",
-       "normalized_name": "서울역",
-       "region": null,
-       "reference_id": null,
-       "derivation": "article_explicit",
-       "reference_source": null
-      },
-      {
-       "raw": "4호선",
-       "normalized_name": "4호선",
-       "region": null,
-       "reference_id": null,
-       "derivation": "article_explicit",
-       "reference_source": null
-      },
-      {
-       "raw": "광역",
-       "normalized_name": "광역",
-       "region": null,
-       "reference_id": null,
-       "derivation": "article_explicit",
-       "reference_source": null
-      },
-      {
-       "raw": "개선",
-       "normalized_name": "개선",
-       "region": null,
-       "reference_id": null,
-       "derivation": "article_explicit",
-       "reference_source": null
-      }
-     ],
-     "start": {
-      "raw": "2026.12.02 15:19",
-      "date": "2026-12-02",
-      "time": "15:19",
-      "timezone": "Asia/Seoul",
-      "basis": "explicit",
-      "assertion": "planned",
-      "open_ended": null
-     },
-     "end": {
-      "raw": "무기한",
-      "date": "2026-12-02",
-      "time": "15:29",
-      "timezone": "Asia/Seoul",
-      "basis": "explicit",
-      "assertion": "planned",
-      "open_ended": true
-     },
-     "strike_status": {
-      "value": "unknown",
-      "conditions": [],
-      "scope_raw": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-      "effective_at": null
-     },
-     "service_status": [],
-     "normal_service_exceptions": [],
-     "alternative_services": [],
-     "evidence_and_timestamps": {
-      "source_url": "https://www.fnnews.com/news/202612021313520866",
-      "published_at": "2026-12-02T15:19:11+09:00",
-      "updated_at": "2026-12-02T15:29:52+09:00",
-      "collected_at": "2026-12-02T15:43:24.077146+09:00",
-      "field_evidence": [
-       {
-        "field_path": "/article_relevance",
-        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/transport_mode",
-        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_regions",
-        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_routes",
-        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/strike_status",
-        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/service_status",
-        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/normal_service_exceptions",
-        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/alternative_services",
-        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/start",
-        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/end",
-        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": [
-       "UNSUPPORTED_OR_AMBIGUOUS_STATUS"
-      ]
-     }
-    },
-    {
-     "article_relevance": "unrelated",
-     "transport_mode": "unknown",
-     "affected_regions": [],
-     "affected_routes": [],
-     "start": {
-      "raw": null,
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": null
-     },
-     "end": {
-      "raw": null,
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": null
-     },
-     "strike_status": {
-      "value": "unknown",
-      "conditions": [
-       "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다."
-      ],
-      "scope_raw": null,
-      "effective_at": null
-     },
-     "service_status": [],
-     "normal_service_exceptions": [],
-     "alternative_services": [],
-     "evidence_and_timestamps": {
-      "source_url": "https://www.fnnews.com/news/202612021313520866",
-      "published_at": "2026-12-02T15:19:11+09:00",
-      "updated_at": "2026-12-02T15:29:52+09:00",
-      "collected_at": "2026-12-02T15:43:24.077146+09:00",
-      "field_evidence": [
-       {
-        "field_path": "/article_relevance",
-        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/transport_mode",
-        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_regions",
-        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_routes",
-        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/strike_status",
-        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/service_status",
-        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/normal_service_exceptions",
-        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/alternative_services",
-        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/start",
-        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       },
-       {
-        "field_path": "/end",
-        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "6b41d8222e115e5bd0f94a49",
-        "source_revision": "f2da134df8319c109693697f",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     }
-    }
-   ],
-   "events": {
-    "schema_version": "1.0",
-    "article_relevance": "unrelated",
-    "processing_status": "success",
-    "source": {
-     "source_id": "6b41d8222e115e5bd0f94a49",
-     "source_url": "https://www.fnnews.com/news/202612021313520866",
-     "source_revision": "f2da134df8319c109693697f",
-     "published_at": "2026-12-02T15:19:11+09:00",
-     "updated_at": "2026-12-02T15:29:52+09:00",
-     "collected_at": "2026-12-02T15:43:24.077146+09:00"
+     "collected_at": "2026-12-03T01:57:34.294409+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21939,109 +22236,109 @@
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
-      "published_at": null,
+      "source_url": "https://www.newsis.com/view/NISX20261202_0003892695",
+      "published_at": "2026-12-02T21:08:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-02T15:43:28.047675+09:00",
+      "collected_at": "2026-12-03T01:57:36.555861+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        }
       ],
@@ -22054,499 +22351,12 @@
     "article_relevance": "unrelated",
     "processing_status": "success",
     "source": {
-     "source_id": "1ed2d72d8320b796742279fa",
-     "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
-     "source_revision": "57bde12436337e305cf6b1eb",
-     "published_at": null,
+     "source_id": "60236d0f9d5d1378e2ee7f9a",
+     "source_url": "https://www.newsis.com/view/NISX20261202_0003892695",
+     "source_revision": "96b2eacd9bcf918b7329dc0b",
+     "published_at": "2026-12-02T21:08:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-02T15:43:28.047675+09:00"
-    },
-    "events": [],
-    "review_reasons": []
-   }
-  },
-  {
-   "strikes": [
-    {
-     "article_relevance": "unrelated",
-     "transport_mode": "unknown",
-     "affected_regions": [],
-     "affected_routes": [],
-     "start": {
-      "raw": null,
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": null
-     },
-     "end": {
-      "raw": null,
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": null
-     },
-     "strike_status": {
-      "value": "unknown",
-      "conditions": [],
-      "scope_raw": null,
-      "effective_at": null
-     },
-     "service_status": [],
-     "normal_service_exceptions": [],
-     "alternative_services": [],
-     "evidence_and_timestamps": {
-      "source_url": "https://www.newsis.com/view/NISX20261127_0003885393",
-      "published_at": "2026-11-30T18:56:23+09:00",
-      "updated_at": null,
-      "collected_at": "2026-12-02T15:43:38.932936+09:00",
-      "field_evidence": [
-       {
-        "field_path": "/article_relevance",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/transport_mode",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_regions",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_routes",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/strike_status",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/service_status",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/normal_service_exceptions",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/alternative_services",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/start",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/end",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     }
-    }
-   ],
-   "events": {
-    "schema_version": "1.0",
-    "article_relevance": "unrelated",
-    "processing_status": "success",
-    "source": {
-     "source_id": "c0eb9b9886c46f3c9f134ced",
-     "source_url": "https://www.newsis.com/view/NISX20261127_0003885393",
-     "source_revision": "a8e35435f11fd10b35bac525",
-     "published_at": "2026-11-30T18:56:23+09:00",
-     "updated_at": null,
-     "collected_at": "2026-12-02T15:43:38.932936+09:00"
-    },
-    "events": [],
-    "review_reasons": []
-   }
-  },
-  {
-   "strikes": [
-    {
-     "article_relevance": "unrelated",
-     "transport_mode": "unknown",
-     "affected_regions": [],
-     "affected_routes": [],
-     "start": {
-      "raw": null,
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": null
-     },
-     "end": {
-      "raw": null,
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": null
-     },
-     "strike_status": {
-      "value": "unknown",
-      "conditions": [
-       "요구가 받아들여지지 않으면 내달 10일부터는 무기한 총파업에 나설 예정이다."
-      ],
-      "scope_raw": null,
-      "effective_at": null
-     },
-     "service_status": [],
-     "normal_service_exceptions": [],
-     "alternative_services": [],
-     "evidence_and_timestamps": {
-      "source_url": "https://www.yna.co.kr/view/AKR20261127162600004?input=1195m",
-      "published_at": "2026-11-27T19:29:52+09:00",
-      "updated_at": "2026-11-27T19:33:15+09:00",
-      "collected_at": "2026-12-02T15:43:41.496383+09:00",
-      "field_evidence": [
-       {
-        "field_path": "/article_relevance",
-        "quote": "요구가 받아들여지지 않으면 내달 10일부터는 무기한 총파업에 나설 예정이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "99ad3e3538ddff4ae624c58d",
-        "source_revision": "11c223ba43ac96321d2659ad",
-        "reference_source": null
-       },
-       {
-        "field_path": "/transport_mode",
-        "quote": "요구가 받아들여지지 않으면 내달 10일부터는 무기한 총파업에 나설 예정이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "99ad3e3538ddff4ae624c58d",
-        "source_revision": "11c223ba43ac96321d2659ad",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_regions",
-        "quote": "요구가 받아들여지지 않으면 내달 10일부터는 무기한 총파업에 나설 예정이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "99ad3e3538ddff4ae624c58d",
-        "source_revision": "11c223ba43ac96321d2659ad",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_routes",
-        "quote": "요구가 받아들여지지 않으면 내달 10일부터는 무기한 총파업에 나설 예정이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "99ad3e3538ddff4ae624c58d",
-        "source_revision": "11c223ba43ac96321d2659ad",
-        "reference_source": null
-       },
-       {
-        "field_path": "/strike_status",
-        "quote": "요구가 받아들여지지 않으면 내달 10일부터는 무기한 총파업에 나설 예정이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "99ad3e3538ddff4ae624c58d",
-        "source_revision": "11c223ba43ac96321d2659ad",
-        "reference_source": null
-       },
-       {
-        "field_path": "/service_status",
-        "quote": "요구가 받아들여지지 않으면 내달 10일부터는 무기한 총파업에 나설 예정이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "99ad3e3538ddff4ae624c58d",
-        "source_revision": "11c223ba43ac96321d2659ad",
-        "reference_source": null
-       },
-       {
-        "field_path": "/normal_service_exceptions",
-        "quote": "요구가 받아들여지지 않으면 내달 10일부터는 무기한 총파업에 나설 예정이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "99ad3e3538ddff4ae624c58d",
-        "source_revision": "11c223ba43ac96321d2659ad",
-        "reference_source": null
-       },
-       {
-        "field_path": "/alternative_services",
-        "quote": "요구가 받아들여지지 않으면 내달 10일부터는 무기한 총파업에 나설 예정이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "99ad3e3538ddff4ae624c58d",
-        "source_revision": "11c223ba43ac96321d2659ad",
-        "reference_source": null
-       },
-       {
-        "field_path": "/start",
-        "quote": "요구가 받아들여지지 않으면 내달 10일부터는 무기한 총파업에 나설 예정이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "99ad3e3538ddff4ae624c58d",
-        "source_revision": "11c223ba43ac96321d2659ad",
-        "reference_source": null
-       },
-       {
-        "field_path": "/end",
-        "quote": "요구가 받아들여지지 않으면 내달 10일부터는 무기한 총파업에 나설 예정이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "99ad3e3538ddff4ae624c58d",
-        "source_revision": "11c223ba43ac96321d2659ad",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     }
-    }
-   ],
-   "events": {
-    "schema_version": "1.0",
-    "article_relevance": "unrelated",
-    "processing_status": "success",
-    "source": {
-     "source_id": "99ad3e3538ddff4ae624c58d",
-     "source_url": "https://www.yna.co.kr/view/AKR20261127162600004?input=1195m",
-     "source_revision": "11c223ba43ac96321d2659ad",
-     "published_at": "2026-11-27T19:29:52+09:00",
-     "updated_at": "2026-11-27T19:33:15+09:00",
-     "collected_at": "2026-12-02T15:43:41.496383+09:00"
-    },
-    "events": [],
-    "review_reasons": []
-   }
-  },
-  {
-   "strikes": [
-    {
-     "article_relevance": "unrelated",
-     "transport_mode": "unknown",
-     "affected_regions": [],
-     "affected_routes": [],
-     "start": {
-      "raw": null,
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": null
-     },
-     "end": {
-      "raw": null,
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": null
-     },
-     "strike_status": {
-      "value": "unknown",
-      "conditions": [
-       "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다."
-      ],
-      "scope_raw": null,
-      "effective_at": null
-     },
-     "service_status": [],
-     "normal_service_exceptions": [],
-     "alternative_services": [],
-     "evidence_and_timestamps": {
-      "source_url": "https://www.hankyung.com/article/202611274537i",
-      "published_at": "2026-11-27T12:33:02+09:00",
-      "updated_at": null,
-      "collected_at": "2026-12-02T15:43:44.560605+09:00",
-      "field_evidence": [
-       {
-        "field_path": "/article_relevance",
-        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "630f1b37d6effab474ca1299",
-        "source_revision": "569a6d7d80d998edfcb48f04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/transport_mode",
-        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "630f1b37d6effab474ca1299",
-        "source_revision": "569a6d7d80d998edfcb48f04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_regions",
-        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "630f1b37d6effab474ca1299",
-        "source_revision": "569a6d7d80d998edfcb48f04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_routes",
-        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "630f1b37d6effab474ca1299",
-        "source_revision": "569a6d7d80d998edfcb48f04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/strike_status",
-        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "630f1b37d6effab474ca1299",
-        "source_revision": "569a6d7d80d998edfcb48f04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/service_status",
-        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "630f1b37d6effab474ca1299",
-        "source_revision": "569a6d7d80d998edfcb48f04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/normal_service_exceptions",
-        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "630f1b37d6effab474ca1299",
-        "source_revision": "569a6d7d80d998edfcb48f04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/alternative_services",
-        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "630f1b37d6effab474ca1299",
-        "source_revision": "569a6d7d80d998edfcb48f04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/start",
-        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "630f1b37d6effab474ca1299",
-        "source_revision": "569a6d7d80d998edfcb48f04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/end",
-        "quote": "안전운행 투쟁이 다음 달 4일까지 예정된 가운데 철도노조는 요구사항이 수용되지 않을 경우 다음 달 10일부터 무기한 총파업에 돌입할 방침이다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "630f1b37d6effab474ca1299",
-        "source_revision": "569a6d7d80d998edfcb48f04",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     }
-    }
-   ],
-   "events": {
-    "schema_version": "1.0",
-    "article_relevance": "unrelated",
-    "processing_status": "success",
-    "source": {
-     "source_id": "630f1b37d6effab474ca1299",
-     "source_url": "https://www.hankyung.com/article/202611274537i",
-     "source_revision": "569a6d7d80d998edfcb48f04",
-     "published_at": "2026-11-27T12:33:02+09:00",
-     "updated_at": null,
-     "collected_at": "2026-12-02T15:43:44.560605+09:00"
+     "collected_at": "2026-12-03T01:57:36.555861+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22592,7 +22402,7 @@
       "source_url": "https://www.hankyung.com/article/2026112500296",
       "published_at": "2026-11-26T06:30:02+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-02T15:43:46.560491+09:00",
+      "collected_at": "2026-12-03T01:57:38.974252+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22709,9 +22519,647 @@
      "source_revision": "cea61335cc59b0fc95c3cb16",
      "published_at": "2026-11-26T06:30:02+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-02T15:43:46.560491+09:00"
+     "collected_at": "2026-12-03T01:57:38.974252+09:00"
     },
     "events": [],
+    "review_reasons": []
+   }
+  },
+  {
+   "strikes": [
+    {
+     "article_relevance": "unrelated",
+     "transport_mode": "unknown",
+     "affected_regions": [],
+     "affected_routes": [],
+     "start": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "end": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "strike_status": {
+      "value": "unknown",
+      "conditions": [
+       "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시"
+      ],
+      "scope_raw": null,
+      "effective_at": null
+     },
+     "service_status": [],
+     "normal_service_exceptions": [],
+     "alternative_services": [],
+     "evidence_and_timestamps": {
+      "source_url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500043?wlog_tag3=naver",
+      "published_at": "2026-12-02T09:38:15+09:00",
+      "updated_at": "2026-12-02T09:38:15+09:00",
+      "collected_at": "2026-12-03T01:57:40.786648+09:00",
+      "field_evidence": [
+       {
+        "field_path": "/article_relevance",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       },
+       {
+        "field_path": "/transport_mode",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_regions",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_routes",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       },
+       {
+        "field_path": "/strike_status",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       },
+       {
+        "field_path": "/service_status",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       },
+       {
+        "field_path": "/normal_service_exceptions",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       },
+       {
+        "field_path": "/alternative_services",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       },
+       {
+        "field_path": "/start",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       },
+       {
+        "field_path": "/end",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     }
+    }
+   ],
+   "events": {
+    "schema_version": "1.0",
+    "article_relevance": "related",
+    "processing_status": "partial",
+    "source": {
+     "source_id": "ed5354545f40f66a85c827b2",
+     "source_url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500043?wlog_tag3=naver",
+     "source_revision": "862172bfcbd6660b73d955b7",
+     "published_at": "2026-12-02T09:38:15+09:00",
+     "updated_at": "2026-12-02T09:38:15+09:00",
+     "collected_at": "2026-12-03T01:57:40.786648+09:00"
+    },
+    "events": [
+     {
+      "event_ref": "1",
+      "event_name": "도심 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "네이버블로",
+        "normalized_name": "네이버블로",
+        "region": null,
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       },
+       {
+        "raw": "증가로",
+        "normalized_name": "증가로",
+        "region": null,
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "13",
+      "event_name": "하는데 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "서울",
+        "normalized_name": "서울",
+        "region": "서울",
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "14",
+      "event_name": "마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": [
+       "EVENT_IDENTITY_REQUIRES_REVIEW"
+      ]
+     },
+     {
+      "event_ref": "15",
+      "event_name": "근교에 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "서울",
+        "normalized_name": "서울",
+        "region": "서울",
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "22",
+      "event_name": "한복판에서 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "전국적으로",
+        "normalized_name": "전국적으로",
+        "region": null,
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null,
+        "direction": null,
+        "section": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "23",
+      "event_name": "승인한 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "서울시로",
+        "normalized_name": "서울시로",
+        "region": null,
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       },
+       {
+        "raw": "117건으로",
+        "normalized_name": "117건으로",
+        "region": null,
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "26",
+      "event_name": "내년 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "27",
+      "event_name": "초 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "7개로",
+        "normalized_name": "7개로",
+        "region": "서울",
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null,
+        "direction": null,
+        "section": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "28",
+      "event_name": "바로가기 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "바로",
+        "normalized_name": "바로",
+        "region": "서울",
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null,
+        "direction": null,
+        "section": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "862172bfcbd6660b73d955b7",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     }
+    ],
     "review_reasons": []
    }
   }
@@ -22733,10 +23181,6 @@
   {
    "source_url": "https://www.seoul.co.kr/news/publicnews/seoul_local/place_seoul/2026/12/01/20261201021004?wlog_tag3=naver",
    "status": "domain_blocked"
-  },
-  {
-   "source_url": "https://www.newsis.com/view/NISX20261202_0003892380",
-   "status": "body_fetch_failed"
   }
  ]
 }
