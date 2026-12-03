@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T20:11:34.678673+09:00",
+ "generatedAt": "2026-12-04T06:13:23.120758+09:00",
  "windowDays": 14,
  "queries": [
   "버스 파업",
@@ -17,8 +17,23 @@
    "url": "https://www.ncloud.com/product/applicationService/naverApiHub"
   }
  ],
- "articles": 256,
+ "articles": 255,
  "searchResults": [
+  {
+   "url": "https://www.goodnews1.com/news/articleView.html?idxno=467004",
+   "title": "서울 시내버스 통상임금 1심 선고…업계 최대 1조 원대 부담 기로",
+   "query": "버스 파업"
+  },
+  {
+   "url": "https://biz.sbs.co.kr/article_hub/20000350757?division=NAVER",
+   "title": "'최대 1조원 청구서' 서울 버스 통상임금 오늘 첫 판결",
+   "query": "버스 파업"
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261203151700004?input=1195m",
+   "title": "'최대 1조원 청구서' 서울 버스 통상임금 오늘 첫 판결 나온다",
+   "query": "버스 파업"
+  },
   {
    "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409690",
    "title": "[발자국] 철도노조 준법투쟁 8일째, 시민들 \"이용 불편 커···협상 잘 ...",
@@ -252,21 +267,6 @@
   {
    "url": "https://www.newsjeju.net/news/articleView.html?idxno=429035",
    "title": "\"섬식 정류장 철거, 상대식 일원화\"...제주BRT 자문단, 새 권고안 제시",
-   "query": "버스 파업"
-  },
-  {
-   "url": "https://www.newsis.com/view/NISX20261127_0003885963",
-   "title": "\"1호선 탈출해 버스 탔다\"…준법투쟁 이틀째, 지하철 곳곳 지연",
-   "query": "버스 파업"
-  },
-  {
-   "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=602854",
-   "title": "[종합] 제주BRT 정책자문단, '섬식정류장 철거' 권고...\"상대식 일원화\"",
-   "query": "버스 파업"
-  },
-  {
-   "url": "http://www.samdailbo.com/news/articleView.html?idxno=273260",
-   "title": "제주BRT정책자문단 \"'섬식 정류장' 철거해야\" 권고",
    "query": "버스 파업"
   },
   {
@@ -525,13 +525,13 @@
    "query": "철도 파업"
   },
   {
-   "url": "https://www.slist.kr/news/articleView.html?idxno=786592",
-   "title": "철도노조 '준법투쟁' 7일차…광역전철 246대 20분 이상 지연 '시민 불편...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000350422?division=NAVER",
+   "title": "철도노조 파업 1주일 기한 남기고 광역 전철 지연 운행 속출",
    "query": "철도 파업"
   },
   {
-   "url": "https://biz.sbs.co.kr/article_hub/20000350422?division=NAVER",
-   "title": "철도노조 파업 1주일 기한 남기고 광역 전철 지연 운행 속출",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=786592",
+   "title": "철도노조 '준법투쟁' 7일차…광역전철 246대 20분 이상 지연 '시민 불편...",
    "query": "철도 파업"
   },
   {
@@ -620,13 +620,13 @@
    "query": "철도 파업"
   },
   {
-   "url": "http://www.segyebiz.com/newsView/20261201519134?OutUrl=naver",
-   "title": "철도노조 준법투쟁 엿새째… 10일 총파업 위기",
+   "url": "https://www.ytn.co.kr/_ln/0102_202612011950523130",
+   "title": "철도노조 준법투쟁 지속...광역전철 272대 20분 이상 지연",
    "query": "철도 파업"
   },
   {
-   "url": "https://www.ytn.co.kr/_ln/0102_202612011950523130",
-   "title": "철도노조 준법투쟁 지속...광역전철 272대 20분 이상 지연",
+   "url": "http://www.segyebiz.com/newsView/20261201519134?OutUrl=naver",
+   "title": "철도노조 준법투쟁 엿새째… 10일 총파업 위기",
    "query": "철도 파업"
   },
   {
@@ -810,8 +810,33 @@
    "query": "집회 교통 통제"
   },
   {
+   "url": "https://www.newsis.com/view/NISX20261203_0003895106",
+   "title": "2년 새 민원 3.6배 급증…'마라톤 문턱' 높인 서울시",
+   "query": "마라톤 도로 통제"
+  },
+  {
+   "url": "https://www.mk.co.kr/article/12225743",
+   "title": "마라토너들이 주말마다 서울정복, 이제 못한다…연간 8개로 제한",
+   "query": "마라톤 도로 통제"
+  },
+  {
+   "url": "https://www.news1.kr/society/general-society/6375365",
+   "title": "\"목숨보다 마라톤이 중요해?\"…사이렌 울린 구급차 길 막은 '런라니들'...",
+   "query": "마라톤 도로 통제"
+  },
+  {
+   "url": "https://www.chosun.com/sports/sports_general/2026/12/04/L767BBIRHVCUNMZGXP2H7O6TZQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "title": "활주로·경마장을 달린다… 짜릿한 ‘금지 구역’ 마라톤",
+   "query": "마라톤 도로 통제"
+  },
+  {
+   "url": "https://www.ytn.co.kr/_ln/0103_202612032249072256",
+   "title": "황영조 \"새벽 2시에 뛰자\" 소신 발언...서울시, 내년 마라톤 대폭 축소 ...",
+   "query": "마라톤 도로 통제"
+  },
+  {
    "url": "https://www.segye.com/newsView/20261203517333?OutUrl=naver",
-   "title": "“주말마다 교통 체증” 민폐 논란에… 서울 도심 마라톤 8개로 확 줄인...",
+   "title": "서울 도심 마라톤 8개로 확 줄인다",
    "query": "마라톤 도로 통제"
   },
   {
@@ -1035,29 +1060,9 @@
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.munhwa.com/article/11635971?ref=naver",
-   "title": "서울시, 내년 도심 마라톤 8개로 제한…주말 교통불편 줄인다",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "https://www.mk.co.kr/article/12224946",
-   "title": "“적당히 좀 해라” 민원에 서울시, 마라톤 확 줄인다…내년 도심대회 ...",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030081&t=NN",
-   "title": "\"마라톤이 벼슬이냐\" 커지는 불만…서울시 결국 '결단'",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "https://www.ikbc.co.kr/article/view/kbc202612030033",
-   "title": "성인 3명 중 2명 \"도심 마라톤 대회 '반대'\"...대회 운영 불만족 48%",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "https://swtvnews.com/news/newsview.php?ncode=1065579995399528",
-   "title": "내년 서울 도심 마라톤, 8개 대회로 제한...'마라톤 교통지옥' 탈출하나",
-   "query": "마라톤 도로 통제"
+   "url": "https://www.ulsanpress.net/news/articleView.html?idxno=588273",
+   "title": "울산시, 민선 9기 공약 이행에 11조874억원 투입",
+   "query": "축제 버스 우회"
   },
   {
    "url": "https://www.viva100.com/article/20261203501093",
@@ -1260,13 +1265,13 @@
    "query": "축제 버스 우회"
   },
   {
-   "url": "https://www.idaegu.com/news/articleView.html?idxno=667215",
-   "title": "20년 만에 대구 도심에 삼성라이온즈 우승 카퍼레이드…'V9' 감동 다시 한...",
+   "url": "https://www.segye.com/newsView/20261123513308?OutUrl=naver",
+   "title": "“달구벌이 들썩인다”…삼성 라이온즈, 29일 20년 만의 도심 카퍼레이...",
    "query": "축제 버스 우회"
   },
   {
-   "url": "https://www.segye.com/newsView/20261123513308?OutUrl=naver",
-   "title": "“달구벌이 들썩인다”…삼성 라이온즈, 29일 20년 만의 도심 카퍼레이...",
+   "url": "https://www.idaegu.com/news/articleView.html?idxno=667215",
+   "title": "20년 만에 대구 도심에 삼성라이온즈 우승 카퍼레이드…'V9' 감동 다시 한...",
    "query": "축제 버스 우회"
   },
   {
@@ -1287,16 +1292,6 @@
   {
    "url": "https://www.ekn.kr/web/view.php?key=20261122020492890",
    "title": "[패트롤] 고양시-동두천시-양주시-연천군-의정부시",
-   "query": "축제 버스 우회"
-  },
-  {
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008856666&plink=ORI&cooper=NAVER",
-   "title": "[뉴스토리]마라톤 열풍의 역습…'달리다 쓰러지고, 도로는 마비되고'",
-   "query": "축제 버스 우회"
-  },
-  {
-   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003286891&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-   "title": "세종시 자전거도로 안전 문제,정책·예산으로 풀어야",
    "query": "축제 버스 우회"
   }
  ],
@@ -21235,7 +21230,169 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-12-03T20:11:12.753826+09:00",
+   "checked_at": "2026-12-04T06:12:57.288882+09:00",
+   "conflict": false,
+   "demo": false,
+   "disruption_confirmed": false,
+   "event_id": "5172e96ef0587009ad5ffc86",
+   "event_name": "파업 사건",
+   "evidence": [
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/article_relevance",
+     "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+     "reference_source": null,
+     "source_id": "7fe3ffe5bad40daac6515a89",
+     "source_part": "body",
+     "source_revision": "b2c1cedba254729a2243a5de"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/transport_mode",
+     "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+     "reference_source": null,
+     "source_id": "7fe3ffe5bad40daac6515a89",
+     "source_part": "body",
+     "source_revision": "b2c1cedba254729a2243a5de"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/affected_regions",
+     "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+     "reference_source": null,
+     "source_id": "7fe3ffe5bad40daac6515a89",
+     "source_part": "body",
+     "source_revision": "b2c1cedba254729a2243a5de"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/affected_routes",
+     "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+     "reference_source": null,
+     "source_id": "7fe3ffe5bad40daac6515a89",
+     "source_part": "body",
+     "source_revision": "b2c1cedba254729a2243a5de"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/strike_status",
+     "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+     "reference_source": null,
+     "source_id": "7fe3ffe5bad40daac6515a89",
+     "source_part": "body",
+     "source_revision": "b2c1cedba254729a2243a5de"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/service_status",
+     "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+     "reference_source": null,
+     "source_id": "7fe3ffe5bad40daac6515a89",
+     "source_part": "body",
+     "source_revision": "b2c1cedba254729a2243a5de"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/normal_service_exceptions",
+     "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+     "reference_source": null,
+     "source_id": "7fe3ffe5bad40daac6515a89",
+     "source_part": "body",
+     "source_revision": "b2c1cedba254729a2243a5de"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/alternative_services",
+     "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+     "reference_source": null,
+     "source_id": "7fe3ffe5bad40daac6515a89",
+     "source_part": "body",
+     "source_revision": "b2c1cedba254729a2243a5de"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/start",
+     "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+     "reference_source": null,
+     "source_id": "7fe3ffe5bad40daac6515a89",
+     "source_part": "body",
+     "source_revision": "b2c1cedba254729a2243a5de"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/end",
+     "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+     "reference_source": null,
+     "source_id": "7fe3ffe5bad40daac6515a89",
+     "source_part": "body",
+     "source_revision": "b2c1cedba254729a2243a5de"
+    }
+   ],
+   "exceptions": [],
+   "id": "981e9003c58fd1c167cd20bd",
+   "modes": [
+    "bus"
+   ],
+   "period": {
+    "condition": null,
+    "end": {
+     "assertion": "unknown",
+     "basis": "unknown",
+     "date": null,
+     "open_ended": null,
+     "raw": null,
+     "time": null,
+     "timezone": "Asia/Seoul"
+    },
+    "precision": "PARTIAL",
+    "start": {
+     "assertion": "unknown",
+     "basis": "unknown",
+     "date": null,
+     "open_ended": null,
+     "raw": null,
+     "time": null,
+     "timezone": "Asia/Seoul"
+    }
+   },
+   "published_at": "2026-12-04T05:30:01+09:00",
+   "review_reasons": [
+    "UNSUPPORTED_OR_AMBIGUOUS_STATUS",
+    "DATE_UNCONFIRMED"
+   ],
+   "scope": [
+    {
+     "derivation": "article_explicit",
+     "normalized_name": "서울",
+     "raw": "서울",
+     "reference_id": null,
+     "reference_source": null,
+     "region": "서울"
+    }
+   ],
+   "service_status": [],
+   "source_url": "https://www.yna.co.kr/view/AKR20261203151700004?input=1195m",
+   "status": "UNKNOWN",
+   "status_effective_at": null,
+   "strike_status": "unknown",
+   "type": "STRIKE",
+   "updated_at": "2026-12-04T05:30:01+09:00",
+   "version": 1,
+   "body_verified": true
+  },
+  {
+   "assertion": "planned",
+   "checked_at": "2026-12-04T06:13:01.687689+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
@@ -21399,7 +21556,7 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-12-03T20:11:27.758816+09:00",
+   "checked_at": "2026-12-04T06:13:14.038785+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
@@ -21572,6 +21729,179 @@
   {
    "strikes": [
     {
+     "article_relevance": "related",
+     "transport_mode": "bus",
+     "affected_regions": [
+      {
+       "raw": "서울",
+       "normalized_name": "서울",
+       "region": "서울",
+       "reference_id": null,
+       "derivation": "article_explicit",
+       "reference_source": null
+      }
+     ],
+     "affected_routes": [],
+     "start": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "end": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "strike_status": {
+      "value": "unknown",
+      "conditions": [],
+      "scope_raw": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+      "effective_at": null
+     },
+     "service_status": [],
+     "normal_service_exceptions": [],
+     "alternative_services": [],
+     "evidence_and_timestamps": {
+      "source_url": "https://www.yna.co.kr/view/AKR20261203151700004?input=1195m",
+      "published_at": "2026-12-04T05:30:01+09:00",
+      "updated_at": "2026-12-04T05:30:01+09:00",
+      "collected_at": "2026-12-04T06:12:57.288882+09:00",
+      "field_evidence": [
+       {
+        "field_path": "/article_relevance",
+        "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "7fe3ffe5bad40daac6515a89",
+        "source_revision": "b2c1cedba254729a2243a5de",
+        "reference_source": null
+       },
+       {
+        "field_path": "/transport_mode",
+        "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "7fe3ffe5bad40daac6515a89",
+        "source_revision": "b2c1cedba254729a2243a5de",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_regions",
+        "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "7fe3ffe5bad40daac6515a89",
+        "source_revision": "b2c1cedba254729a2243a5de",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_routes",
+        "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "7fe3ffe5bad40daac6515a89",
+        "source_revision": "b2c1cedba254729a2243a5de",
+        "reference_source": null
+       },
+       {
+        "field_path": "/strike_status",
+        "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "7fe3ffe5bad40daac6515a89",
+        "source_revision": "b2c1cedba254729a2243a5de",
+        "reference_source": null
+       },
+       {
+        "field_path": "/service_status",
+        "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "7fe3ffe5bad40daac6515a89",
+        "source_revision": "b2c1cedba254729a2243a5de",
+        "reference_source": null
+       },
+       {
+        "field_path": "/normal_service_exceptions",
+        "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "7fe3ffe5bad40daac6515a89",
+        "source_revision": "b2c1cedba254729a2243a5de",
+        "reference_source": null
+       },
+       {
+        "field_path": "/alternative_services",
+        "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "7fe3ffe5bad40daac6515a89",
+        "source_revision": "b2c1cedba254729a2243a5de",
+        "reference_source": null
+       },
+       {
+        "field_path": "/start",
+        "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "7fe3ffe5bad40daac6515a89",
+        "source_revision": "b2c1cedba254729a2243a5de",
+        "reference_source": null
+       },
+       {
+        "field_path": "/end",
+        "quote": "서울 버스 노사는 올해 9월 임금을 3.2% 인상하기로 합의해 파업 위기를 넘겼으나 통상임금 문제는 매듭짓지 못했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "7fe3ffe5bad40daac6515a89",
+        "source_revision": "b2c1cedba254729a2243a5de",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": [
+       "UNSUPPORTED_OR_AMBIGUOUS_STATUS",
+       "DATE_UNCONFIRMED"
+      ]
+     }
+    }
+   ],
+   "events": {
+    "schema_version": "1.0",
+    "article_relevance": "unrelated",
+    "processing_status": "success",
+    "source": {
+     "source_id": "7fe3ffe5bad40daac6515a89",
+     "source_url": "https://www.yna.co.kr/view/AKR20261203151700004?input=1195m",
+     "source_revision": "b2c1cedba254729a2243a5de",
+     "published_at": "2026-12-04T05:30:01+09:00",
+     "updated_at": "2026-12-04T05:30:01+09:00",
+     "collected_at": "2026-12-04T06:12:57.288882+09:00"
+    },
+    "events": [],
+    "review_reasons": []
+   }
+  },
+  {
+   "strikes": [
+    {
      "article_relevance": "unrelated",
      "transport_mode": "unknown",
      "affected_regions": [],
@@ -21609,7 +21939,7 @@
       "source_url": "https://www.fnnews.com/news/202612021830163359",
       "published_at": "2026-12-02T18:29:36+09:00",
       "updated_at": "2026-12-02T18:38:08+09:00",
-      "collected_at": "2026-12-03T20:11:11.202038+09:00",
+      "collected_at": "2026-12-04T06:13:00.023305+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21726,7 +22056,7 @@
      "source_revision": "0c1c63305ccd8ed1fb6591d2",
      "published_at": "2026-12-02T18:29:36+09:00",
      "updated_at": "2026-12-02T18:38:08+09:00",
-     "collected_at": "2026-12-03T20:11:11.202038+09:00"
+     "collected_at": "2026-12-04T06:13:00.023305+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21781,7 +22111,7 @@
       "source_url": "https://www.yna.co.kr/view/AKR20261203186700063?input=1195m",
       "published_at": "2026-12-03T18:45:28+09:00",
       "updated_at": "2026-12-03T18:45:28+09:00",
-      "collected_at": "2026-12-03T20:11:12.753826+09:00",
+      "collected_at": "2026-12-04T06:13:01.687689+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21901,7 +22231,7 @@
      "source_revision": "0de52f55994a77b76204ab04",
      "published_at": "2026-12-03T18:45:28+09:00",
      "updated_at": "2026-12-03T18:45:28+09:00",
-     "collected_at": "2026-12-03T20:11:12.753826+09:00"
+     "collected_at": "2026-12-04T06:13:01.687689+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21942,109 +22272,109 @@
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.hankyung.com/article/2026120383241",
-      "published_at": "2026-12-03T18:10:27+09:00",
+      "source_url": "https://www.newsis.com/view/NISX20261203_0003895106",
+      "published_at": "2026-12-04T06:03:00+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-03T20:11:18.981712+09:00",
+      "collected_at": "2026-12-04T06:13:07.856287+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
+        "quote": "[서울=뉴시스] 황준선 기자 = 15일 오전 서울 영등포구 안양천 일대에서 열린 서울평화마라톤대회에서 참가자들이 달리고 있다. 2026.11.15. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "source_id": "a686232377d45f3cf745ff63",
+        "source_revision": "e2ca721bad8168df32f0c808",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
+        "quote": "[서울=뉴시스] 황준선 기자 = 15일 오전 서울 영등포구 안양천 일대에서 열린 서울평화마라톤대회에서 참가자들이 달리고 있다. 2026.11.15. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "source_id": "a686232377d45f3cf745ff63",
+        "source_revision": "e2ca721bad8168df32f0c808",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
+        "quote": "[서울=뉴시스] 황준선 기자 = 15일 오전 서울 영등포구 안양천 일대에서 열린 서울평화마라톤대회에서 참가자들이 달리고 있다. 2026.11.15. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "source_id": "a686232377d45f3cf745ff63",
+        "source_revision": "e2ca721bad8168df32f0c808",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
+        "quote": "[서울=뉴시스] 황준선 기자 = 15일 오전 서울 영등포구 안양천 일대에서 열린 서울평화마라톤대회에서 참가자들이 달리고 있다. 2026.11.15. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "source_id": "a686232377d45f3cf745ff63",
+        "source_revision": "e2ca721bad8168df32f0c808",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
+        "quote": "[서울=뉴시스] 황준선 기자 = 15일 오전 서울 영등포구 안양천 일대에서 열린 서울평화마라톤대회에서 참가자들이 달리고 있다. 2026.11.15. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "source_id": "a686232377d45f3cf745ff63",
+        "source_revision": "e2ca721bad8168df32f0c808",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
+        "quote": "[서울=뉴시스] 황준선 기자 = 15일 오전 서울 영등포구 안양천 일대에서 열린 서울평화마라톤대회에서 참가자들이 달리고 있다. 2026.11.15. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "source_id": "a686232377d45f3cf745ff63",
+        "source_revision": "e2ca721bad8168df32f0c808",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
+        "quote": "[서울=뉴시스] 황준선 기자 = 15일 오전 서울 영등포구 안양천 일대에서 열린 서울평화마라톤대회에서 참가자들이 달리고 있다. 2026.11.15. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "source_id": "a686232377d45f3cf745ff63",
+        "source_revision": "e2ca721bad8168df32f0c808",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
+        "quote": "[서울=뉴시스] 황준선 기자 = 15일 오전 서울 영등포구 안양천 일대에서 열린 서울평화마라톤대회에서 참가자들이 달리고 있다. 2026.11.15. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "source_id": "a686232377d45f3cf745ff63",
+        "source_revision": "e2ca721bad8168df32f0c808",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
+        "quote": "[서울=뉴시스] 황준선 기자 = 15일 오전 서울 영등포구 안양천 일대에서 열린 서울평화마라톤대회에서 참가자들이 달리고 있다. 2026.11.15. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "source_id": "a686232377d45f3cf745ff63",
+        "source_revision": "e2ca721bad8168df32f0c808",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
+        "quote": "[서울=뉴시스] 황준선 기자 = 15일 오전 서울 영등포구 안양천 일대에서 열린 서울평화마라톤대회에서 참가자들이 달리고 있다. 2026.11.15. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "source_id": "a686232377d45f3cf745ff63",
+        "source_revision": "e2ca721bad8168df32f0c808",
         "reference_source": null
        }
       ],
@@ -22055,19 +22385,19 @@
    "events": {
     "schema_version": "1.0",
     "article_relevance": "related",
-    "processing_status": "partial",
+    "processing_status": "success",
     "source": {
-     "source_id": "d44360cc444102c61bcc0c8f",
-     "source_url": "https://www.hankyung.com/article/2026120383241",
-     "source_revision": "d20fe9c968e2b63c6b27ff08",
-     "published_at": "2026-12-03T18:10:27+09:00",
+     "source_id": "a686232377d45f3cf745ff63",
+     "source_url": "https://www.newsis.com/view/NISX20261203_0003895106",
+     "source_revision": "e2ca721bad8168df32f0c808",
+     "published_at": "2026-12-04T06:03:00+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-03T20:11:18.981712+09:00"
+     "collected_at": "2026-12-04T06:13:07.856287+09:00"
     },
     "events": [
      {
       "event_ref": "0",
-      "event_name": "도심 마라톤",
+      "event_name": "서울평화마라톤",
       "event_type": "MARATHON",
       "event_status": "UNKNOWN",
       "event_period": {
@@ -22094,249 +22424,26 @@
       },
       "event_locations": [
        {
-        "raw": "8개로",
-        "normalized_name": "8개로",
-        "region": null,
-        "reference_id": null,
-        "derivation": "article_explicit",
-        "reference_source": null,
-        "direction": null,
-        "section": null
-       }
-      ],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     },
-     {
-      "event_ref": "1",
-      "event_name": "마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [
-       {
-        "raw": "서울",
-        "normalized_name": "서울",
+        "raw": "황준선",
+        "normalized_name": "황준선",
         "region": "서울",
         "reference_id": null,
         "derivation": "article_explicit",
-        "reference_source": null
-       }
-      ],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": [
-       "EVENT_IDENTITY_REQUIRES_REVIEW"
-      ]
-     },
-     {
-      "event_ref": "3",
-      "event_name": "서울마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     },
-     {
-      "event_ref": "4",
-      "event_name": "서울하프마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [
-       {
-        "raw": "공모로",
-        "normalized_name": "공모로",
-        "region": null,
-        "reference_id": null,
-        "derivation": "article_explicit",
         "reference_source": null,
         "direction": null,
         "section": null
        }
       ],
-      "impacts": [
-       {
-        "impact_ref": "4ced42ddc185f8c5e20e9fec",
-        "impact_type": "ROAD_CLOSURE",
-        "impact_status": "ANNOUNCED",
-        "assertion": "planned",
-        "period": {
-         "start": {
-          "raw": null,
-          "date": null,
-          "time": null,
-          "timezone": "Asia/Seoul",
-          "basis": "unknown",
-          "assertion": "unknown",
-          "open_ended": null
-         },
-         "end": {
-          "raw": null,
-          "date": null,
-          "time": null,
-          "timezone": "Asia/Seoul",
-          "basis": "unknown",
-          "assertion": "unknown",
-          "open_ended": null
-         },
-         "precision": "UNKNOWN",
-         "condition": null
-        },
-        "affected_scope": [
-         {
-          "raw": "공모로",
-          "normalized_name": "공모로",
-          "region": null,
-          "reference_id": null,
-          "derivation": "article_explicit",
-          "reference_source": null,
-          "direction": null,
-          "section": null
-         }
-        ],
-        "affected_modes": [
-         "car",
-         "taxi",
-         "bus"
-        ],
-        "exceptions": [],
-        "conditions": [],
-        "source_recommendations": [],
-        "evidence": [
-         {
-          "field_path": "/impacts",
-          "quote": "서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다.",
-          "source_part": "body",
-          "effective_at": null,
-          "derivation": "explicit",
-          "source_id": "d44360cc444102c61bcc0c8f",
-          "source_revision": "d20fe9c968e2b63c6b27ff08",
-          "reference_source": null
-         },
-         {
-          "field_path": "/period/date",
-          "quote": "서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다.",
-          "source_part": "body",
-          "effective_at": null,
-          "derivation": "normalized",
-          "source_id": "d44360cc444102c61bcc0c8f",
-          "source_revision": "d20fe9c968e2b63c6b27ff08",
-          "reference_source": null
-         }
-        ],
-        "review_reasons": []
-       }
-      ],
+      "impacts": [],
       "evidence": [
        {
         "field_path": "/event",
-        "quote": "서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다.",
+        "quote": "[서울=뉴시스] 황준선 기자 = 15일 오전 서울 영등포구 안양천 일대에서 열린 서울평화마라톤대회에서 참가자들이 달리고 있다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "d44360cc444102c61bcc0c8f",
-        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "source_id": "a686232377d45f3cf745ff63",
+        "source_revision": "e2ca721bad8168df32f0c808",
         "reference_source": null
        }
       ],
@@ -22386,7 +22493,7 @@
       "source_url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500043?wlog_tag3=naver",
       "published_at": "2026-12-02T09:38:15+09:00",
       "updated_at": "2026-12-02T09:38:15+09:00",
-      "collected_at": "2026-12-03T20:11:23.131711+09:00",
+      "collected_at": "2026-12-04T06:13:12.307168+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22503,7 +22610,7 @@
      "source_revision": "a7aba8a1f3ec5ecb31789ce1",
      "published_at": "2026-12-02T09:38:15+09:00",
      "updated_at": "2026-12-02T09:38:15+09:00",
-     "collected_at": "2026-12-03T20:11:23.131711+09:00"
+     "collected_at": "2026-12-04T06:13:12.307168+09:00"
     },
     "events": [
      {
@@ -22993,167 +23100,6 @@
   {
    "strikes": [
     {
-     "article_relevance": "unrelated",
-     "transport_mode": "unknown",
-     "affected_regions": [],
-     "affected_routes": [],
-     "start": {
-      "raw": null,
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": null
-     },
-     "end": {
-      "raw": null,
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": null
-     },
-     "strike_status": {
-      "value": "unknown",
-      "conditions": [],
-      "scope_raw": null,
-      "effective_at": null
-     },
-     "service_status": [],
-     "normal_service_exceptions": [],
-     "alternative_services": [],
-     "evidence_and_timestamps": {
-      "source_url": "https://www.newsis.com/view/NISX20261127_0003885393",
-      "published_at": "2026-11-30T18:56:23+09:00",
-      "updated_at": null,
-      "collected_at": "2026-12-03T20:11:25.878919+09:00",
-      "field_evidence": [
-       {
-        "field_path": "/article_relevance",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/transport_mode",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_regions",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_routes",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/strike_status",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/service_status",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/normal_service_exceptions",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/alternative_services",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/start",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       },
-       {
-        "field_path": "/end",
-        "quote": "[전주=뉴시스] 박현준 기자 = 30일 전북 전주시 덕진구에 있는 효성 전주호남액화수소충전소에서 수소전기버스가 수소를 충전하는 모습. 2026.11.30 [email protected] *재판매 및 DB 금지",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "c0eb9b9886c46f3c9f134ced",
-        "source_revision": "a8e35435f11fd10b35bac525",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     }
-    }
-   ],
-   "events": {
-    "schema_version": "1.0",
-    "article_relevance": "unrelated",
-    "processing_status": "success",
-    "source": {
-     "source_id": "c0eb9b9886c46f3c9f134ced",
-     "source_url": "https://www.newsis.com/view/NISX20261127_0003885393",
-     "source_revision": "a8e35435f11fd10b35bac525",
-     "published_at": "2026-11-30T18:56:23+09:00",
-     "updated_at": null,
-     "collected_at": "2026-12-03T20:11:25.878919+09:00"
-    },
-    "events": [],
-    "review_reasons": []
-   }
-  },
-  {
-   "strikes": [
-    {
      "article_relevance": "related",
      "transport_mode": "subway",
      "affected_regions": [
@@ -23215,7 +23161,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261127_0003886873",
       "published_at": "2026-11-29T08:34:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-03T20:11:27.758816+09:00",
+      "collected_at": "2026-12-04T06:13:14.038785+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23335,7 +23281,7 @@
      "source_revision": "3d6cddfe7b61c7cab40a77fc",
      "published_at": "2026-11-29T08:34:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-03T20:11:27.758816+09:00"
+     "collected_at": "2026-12-04T06:13:14.038785+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23379,7 +23325,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261203_0003894239",
       "published_at": "2026-12-03T19:46:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-03T20:11:30.843832+09:00",
+      "collected_at": "2026-12-04T06:13:16.039768+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23496,7 +23442,7 @@
      "source_revision": "96b2eacd9bcf918b7329dc0b",
      "published_at": "2026-12-03T19:46:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-03T20:11:30.843832+09:00"
+     "collected_at": "2026-12-04T06:13:16.039768+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23540,7 +23486,7 @@
       "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
       "published_at": null,
       "updated_at": null,
-      "collected_at": "2026-12-03T20:11:34.433440+09:00",
+      "collected_at": "2026-12-04T06:13:20.424375+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23657,7 +23603,7 @@
      "source_revision": "57bde12436337e305cf6b1eb",
      "published_at": null,
      "updated_at": null,
-     "collected_at": "2026-12-03T20:11:34.433440+09:00"
+     "collected_at": "2026-12-04T06:13:20.424375+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23703,7 +23649,7 @@
       "source_url": "https://www.hankyung.com/article/2026112500296",
       "published_at": "2026-11-26T06:30:02+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-03T20:11:34.566823+09:00",
+      "collected_at": "2026-12-04T06:13:23.034877+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23820,7 +23766,7 @@
      "source_revision": "cea61335cc59b0fc95c3cb16",
      "published_at": "2026-11-26T06:30:02+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-03T20:11:34.566823+09:00"
+     "collected_at": "2026-12-04T06:13:23.034877+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23830,11 +23776,11 @@
  "transportReferences": [],
  "extractionFailures": [
   {
-   "source_url": "https://www.yna.co.kr/view/AKR20261201009700087?input=1195m",
+   "source_url": "https://www.yna.co.kr/view/AKR20261201176000063?input=1195m",
    "status": "validation_failed"
   },
   {
-   "source_url": "https://www.yna.co.kr/view/AKR20261201176000063?input=1195m",
+   "source_url": "https://www.yna.co.kr/view/AKR20261201009700087?input=1195m",
    "status": "validation_failed"
   },
   {
