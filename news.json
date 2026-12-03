@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T01:57:40.893821+09:00",
+ "generatedAt": "2026-12-03T20:11:34.678673+09:00",
  "windowDays": 14,
  "queries": [
   "버스 파업",
@@ -17,10 +17,35 @@
    "url": "https://www.ncloud.com/product/applicationService/naverApiHub"
   }
  ],
- "articles": 247,
+ "articles": 256,
  "searchResults": [
   {
-   "url": "https://www.mt.co.kr/policy/2026/12/02/2026120215154589073",
+   "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409690",
+   "title": "[발자국] 철도노조 준법투쟁 8일째, 시민들 \"이용 불편 커···협상 잘 ...",
+   "query": "버스 파업"
+  },
+  {
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2026758",
+   "title": "470억 손배 취하에도 교섭 난항…한화오션, 의제 범위 두고 평행선",
+   "query": "버스 파업"
+  },
+  {
+   "url": "http://www.00news.co.kr/news/articleView.html?idxno=108572",
+   "title": "[12·3 비상계엄 2년①] 맨몸으로 막아선 그 밤...헌정 지킨 국민",
+   "query": "버스 파업"
+  },
+  {
+   "url": "http://worknworld.kctu.org/news/articleView.html?idxno=510426",
+   "title": "[르포] \"미등록 이주노동자들 신고 우예 하노?\" 하던 내가 이제는 연대...",
+   "query": "버스 파업"
+  },
+  {
+   "url": "https://www.mt.co.kr/policy/2026/12/03/2026120219455566588",
+   "title": "서울 버스 파업땐 운행률 6.8%… \"필수공익사업 지정해야\"",
+   "query": "버스 파업"
+  },
+  {
+   "url": "https://www.mt.co.kr/policy/2026/12/03/2026120215154589073",
    "title": "\"출근해야 하는데\" 발 동동…파업 때 지하철은 다니고 버스는 왜 멈추나",
    "query": "버스 파업"
   },
@@ -245,29 +270,24 @@
    "query": "버스 파업"
   },
   {
-   "url": "https://www.yna.co.kr/view/AKR20261127063500056?input=1195m",
-   "title": "제주 BRT자문단 \"섬식정류장 전면 철거·양문형 버스 구입 중단\"",
-   "query": "버스 파업"
+   "url": "https://newscham.net/130258/",
+   "title": "김건희는 징역 9년, 내란은 확정판결 0건",
+   "query": "지하철 파업"
   },
   {
-   "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=402817",
-   "title": "혈세 설치·철거..제주 섬식정류장 폐지 권고",
-   "query": "버스 파업"
+   "url": "https://sports.donga.com/life/article/all/20261203/135133941/1",
+   "title": "[여담:旅談] 석탄을 캐던 산에서 시간을 캐다, 강원랜드 M650",
+   "query": "지하철 파업"
   },
   {
-   "url": "https://www.news1.kr/realestate/general/6367937",
-   "title": "\"평소보다 20분 늦게 와\"…철도노조 준법투쟁에 출근길 1호선 '몸살'",
-   "query": "버스 파업"
+   "url": "https://www.dailian.co.kr/news/view/1722967/?sc=Naver",
+   "title": "\"철도노조 때문에 아침저녁으로 무슨 고생이야\" [박영국의 디스]",
+   "query": "지하철 파업"
   },
   {
-   "url": "https://news.tf.co.kr/read/economy/2393964.htm",
-   "title": "장관 중재에도 12월 9일 공동파업 예고…한화오션, 원-하청교섭 지속",
-   "query": "버스 파업"
-  },
-  {
-   "url": "https://www.kado.net/news/articleView.html?idxno=2087661",
-   "title": "철도노조 준법투쟁 첫날 열차 지연에 시민 불편",
-   "query": "버스 파업"
+   "url": "https://www.ajunews.com/view/20261203072752029",
+   "title": "\"오늘도 지각할까 걱정\"…철도노조 준법투쟁에 시민들 '발 동동'",
+   "query": "지하철 파업"
   },
   {
    "url": "https://www.ajunews.com/view/20261202211839680",
@@ -415,29 +435,69 @@
    "query": "지하철 파업"
   },
   {
-   "url": "https://www.munhwa.com/article/11634712?ref=naver",
-   "title": "“이렇게 사람 많은 건 처음” 지하철 1·3·4호선 퇴근길 대란…철도노...",
-   "query": "지하철 파업"
+   "url": "https://www.kyeonggi.com/article/20261203580590",
+   "title": "철도노조 준법투쟁 여드레째…수도권 광역전철 238대 지연",
+   "query": "철도 파업"
   },
   {
-   "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/27/2026112790251.html",
-   "title": "철도노조 준법투쟁 이틀째…수도권 전철 지연 445대",
-   "query": "지하철 파업"
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261204.22008001233",
+   "title": "KTX·SRT 통합운행 석 달, 167편 지연",
+   "query": "철도 파업"
   },
   {
-   "url": "https://www.yna.co.kr/view/AKR20261127162600004?input=1195m",
-   "title": "철도노조 준법투쟁 둘째날 서울 지하철 1호선 '퇴근길 대란'",
-   "query": "지하철 파업"
+   "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2318515",
+   "title": "철도노조 준법투쟁 돌입 8일 차…광역전철 238대 20분 이상 지연",
+   "query": "철도 파업"
   },
   {
-   "url": "https://www.news1.kr/realestate/general/6368905",
-   "title": "철도노조 준법투쟁 2일차…20분 이상 지연 광역전철 445대(종합)",
-   "query": "지하철 파업"
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030203&t=NN",
+   "title": "벌써 8일째 불편 '속출' 어쩌나…광역전철 238대 20분 이상 지연",
+   "query": "철도 파업"
   },
   {
-   "url": "https://www.sedaily.com/article/20120008?ref=naver",
-   "title": "“40분 동안 겨우 역 5개 가더라” 지하철 ‘지연증명서’까지 등장…다...",
-   "query": "지하철 파업"
+   "url": "https://www.slist.kr/news/articleView.html?idxno=786959",
+   "title": "철도노조 '준법투쟁' 8일차…광역전철 238대 '20분 이상 지연'",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261203186700063?input=1195m",
+   "title": "철도노조 '준법투쟁' 8일 차…광역전철 238대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261203_0003894239",
+   "title": "철도노조 투쟁 8일째, 수도권 전철 238대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.ekn.kr/web/view.php?key=20261203028548499",
+   "title": "[패트롤] 경기도-국힘 김은혜의원-경기교육청-교육공무직 경기지부",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.news1.kr/local/ulsan/6374654",
+   "title": "철도노조 준법투쟁 8일째…시민들 \"노사 원만히 협의하길\"",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729159&ref=A",
+   "title": "철도노조 호남본부 총파업 앞두고 야간총회",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.redaily.co.kr/news/articleView.html?idxno=18390",
+   "title": "총파업 앞둔 철도노조… 무궁화호 기관차에 내건 요구안 [열차한컷]",
+   "query": "철도 파업"
+  },
+  {
+   "url": "http://www.newskr.kr/news/articleView.html?idxno=108495",
+   "title": "[오늘의 이슈]엔비디아 3% 하락…예산 825조원 확정",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261202_0003893311",
+   "title": "[오늘의 주요일정]사회(12월3일 목요일)",
+   "query": "철도 파업"
   },
   {
    "url": "https://mpmbc.co.kr/NewsArticle/1548436",
@@ -465,13 +525,13 @@
    "query": "철도 파업"
   },
   {
-   "url": "https://biz.sbs.co.kr/article_hub/20000350422?division=NAVER",
-   "title": "철도노조 파업 1주일 기한 남기고 광역 전철 지연 운행 속출",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=786592",
+   "title": "철도노조 '준법투쟁' 7일차…광역전철 246대 20분 이상 지연 '시민 불편...",
    "query": "철도 파업"
   },
   {
-   "url": "https://www.slist.kr/news/articleView.html?idxno=786592",
-   "title": "철도노조 '준법투쟁' 7일차…광역전철 246대 20분 이상 지연 '시민 불편...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000350422?division=NAVER",
+   "title": "철도노조 파업 1주일 기한 남기고 광역 전철 지연 운행 속출",
    "query": "철도 파업"
   },
   {
@@ -582,57 +642,17 @@
   {
    "url": "https://www.news1.kr/realestate/general/6372520",
    "title": "철도노조 준법투쟁 엿새째…광역전철 272회 20분 이상 지연",
-   "query": "철도 파업"
-  },
-  {
-   "url": "http://www.jndn.com/article.php?aid=1796116979444172005",
-   "title": "지역 철도 공무직 노동자 7일 총파업 예고",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "https://www.yna.co.kr/view/AKR20261201176000063?input=1195m",
    "title": "철도노조 준법투쟁 지속…광역전철 272대 20분 이상 지연",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000403",
    "title": "KTX·SRT 통합 3개월…커진 고속철, 커진 파업 리스크",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.newsis.com/view/NISX20261201_0003891117",
-   "title": "철도노조 투쟁 엿새째, 수도권 전철 272대 20분 이상 지연",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.chosun.com/national/labor/2026/12/01/QZRG7IMGJZDLNCV3XU4VPJHLBQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "title": "코레일 청소 노동자들도 5일부터 파업, 이용객 불편 더 커질 듯",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.seoul.co.kr/news/society/2026/12/01/20261201500288?wlog_tag3=naver",
-   "title": "철도노조 쟁의 엿새째, 광역전철 272대 20분 이상 지연",
-   "query": "철도 파업"
-  },
-  {
-   "url": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=122&in_cate2=0&gopage=1&bi_pidx=39797",
-   "title": "헌재, 노동쟁의 제3자 개입 금지 ‘위헌’ 결정…‘업무방해방조’는 불...",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.forbeskorea.co.kr/news/articleView.html?idxno=403011",
-   "title": "김진호의 '음악과 삶' - 거리로 나온 프랑스 연주자들, 그들을 키운 프...",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301232586260192",
-   "title": "철도ㆍ조선ㆍ복지 줄줄이 파업 예고…연말까지 노사 갈등",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.bbc.com/korean/articles/cm36g4xn1wjpo?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D",
-   "title": "스페인 총선서 보수·극우 압승... 산체스 8년 만에 퇴진",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "http://www.kjdaily.com/article.php?aid=1796033575693972005",
@@ -675,24 +695,14 @@
    "query": "파업 예고 운행"
   },
   {
-   "url": "https://www.g-enews.com/view.php?ud=202611281829563915740eacf404_1",
-   "title": "철도노조 준법투쟁 첫 주말…전철 운행 차질 이어져",
-   "query": "파업 예고 운행"
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261204.22005001265",
+   "title": "“내란 끝까지 청산” vs “계엄은 국민계몽” 곳곳 집회",
+   "query": "집회 교통 통제"
   },
   {
-   "url": "https://www.ajunews.com/view/20261127214900556",
-   "title": "[아주경제 오늘의 뉴스 종합] 철도노조 준법투쟁 이틀째… 출근길 1호선...",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.kyeonggi.com/article/20261127580224",
-   "title": "열차는 줄줄이 지연에 사람 밀치고 고성…철도 준법투쟁 이틀째, ‘최악...",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.g-enews.com/view.php?ud=20261127191857584324debea800_1",
-   "title": "철도노조 준법투쟁 이틀째…수도권 광역전철 445대 지연",
-   "query": "파업 예고 운행"
+   "url": "http://www.breaknews.com/1256281",
+   "title": "민주당, 825조 예산 시한 내 합의…사법개혁·민생 총력전",
+   "query": "집회 교통 통제"
   },
   {
    "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290474&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
@@ -800,259 +810,264 @@
    "query": "집회 교통 통제"
   },
   {
-   "url": "https://newscham.net/130198/",
-   "title": "한덕수 15년이 깨졌다, ‘막지 않은 책임’은 지워졌다",
-   "query": "집회 교통 통제"
-  },
-  {
-   "url": "https://www.vegannews.co.kr/news/article.html?no=415195",
-   "title": "부산브릿지마라톤 6일 교통통제…시내버스 우회 운행",
+   "url": "https://www.segye.com/newsView/20261203517333?OutUrl=naver",
+   "title": "“주말마다 교통 체증” 민폐 논란에… 서울 도심 마라톤 8개로 확 줄인...",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.kado.net/news/articleView.html?idxno=2088755",
-   "title": "\"시민도 품어야 진짜 축제\"…황영조, 서울 도심 마라톤에 쓴소리",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04437846645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "title": "[미리보는 이데일리 신문]역대급 대출규제 통했다… 서울 아파트값 95주...",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=517550",
-   "title": "[뉴스워커_스포츠] \"불꽃축제는 되는데\" 마라톤 온라인서 억울함 호소....",
+   "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436289",
+   "title": "서울시, 내년 도심 마라톤대회 연 8개로 대폭 제한… '주말 교통대란' 차...",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.huffingtonpost.kr/article/262598",
-   "title": "[허프 생각] 올해 마라톤 대회 100번 이상 열렸다 : 좋은 운동도 누군가...",
+   "url": "https://www.kmib.co.kr/article/20261203501891",
+   "title": "서울시, 내년부터 도심 마라톤 연 8개로 ‘제한’",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.munhwa.com/article/11635758?ref=naver",
-   "title": "[이슈]“마라톤 새벽 2시에 하자” 황영조의 제안",
+   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261203185704y1q",
+   "title": "[DM왔어요] \"항공편·호텔 정보 팔아요\"…불법거래에 직접 나선 박보검",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "http://www.yonhapnewstv.co.kr/news/AKR20261202150007UPA",
-   "title": "'새벽 2시 마라톤 제안' 황영조…\"주말 도로 통제는 문제\" 쓴소리",
+   "url": "https://www.ytn.co.kr/_ln/0115_202612031854313405",
+   "title": "주말마다 막히던 서울...내년 도심 마라톤 8개로 제한",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.nocutnews.co.kr/news/6615942?utm_source=naver&utm_medium=article&utm_campaign=20261202142538",
-   "title": "\"마라톤 새벽 2시에 하자\" 황영조, 도심 통제 논란에 꺼낸 제안[뉴스럽...",
+   "url": "https://www.ytn.co.kr/_ln/0103_202612031826563761",
+   "title": "황영조 \"새벽 2시에 뛰자\" 소신 발언...서울시, 내년 마라톤 대폭 축소 ...",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.heraldmuse.com/article/10956791?ref=naver",
-   "title": "“너무 자주 막아, 교통 통제 잘못됐다” 션·황영조, 도심 마라톤에 일...",
+   "url": "http://www.starnewsk.com/news/articleView.html?idxno=61741",
+   "title": "\"주말마다 길 막혀\"…민원 3.6배 폭증에 서울 마라톤 대폭 줄인다",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.kmib.co.kr/article/20261202500888",
-   "title": "황영조, 도심 마라톤 논란에 “교통 통제는 잘못됐다”",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876620&plink=ORI&cooper=NAVER",
+   "title": "[D리포트] \"대회 수·참가 인원 줄이고 시간 당기고\"…불편 줄어들까",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.sportsseoul.com/news/read/1653771?ref=naver",
-   "title": "“주말에 왜 불편 주나”…션·황영조, 도심 마라톤에 쓴소리",
+   "url": "https://www.hankyung.com/article/2026120383241",
+   "title": "서울시, 내년 도심 마라톤 대회 8개로 제한",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.naeil.com/news/read/610835?ref=naver",
-   "title": "도심 마라톤 불만 급증…해법 골몰",
+   "url": "https://www.goodnews1.com/news/articleView.html?idxno=466980",
+   "title": "내년 서울 도심 마라톤대회 8개로 제한…교통혼잡 최소화",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/02/2026120290131.html",
-   "title": "'민폐 마라톤' 논란에 션·황영조 작심 발언…\"새벽 2시에 뛰어야\"",
+   "url": "https://www.sedaily.com/article/20122519?ref=naver",
+   "title": "시민 불편에 제동…도심 마라톤 14회 → 8회로 줄인다",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728109&ref=A",
-   "title": "“주말에 도로 왜 막아”…션·황영조, 마라톤 논란 작심 발언 [잇슈#태...",
+   "url": "https://www.mk.co.kr/article/12225392",
+   "title": "우후죽순 도심 마라톤, 年 8개로 제한",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "http://www.newsmaker.or.kr/news/articleView.html?idxno=186849",
-   "title": "화순군, 6일 마라톤 구간 오전 8시부터 교통 통제",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771688",
+   "title": "서울시, 내년 도심 마라톤 14개서 8개로…비도심도 40% 축소",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://economist.co.kr/article/view/ecn202612020015",
-   "title": "'5년 33억 벌려고' 민폐 마라톤...션도 \"너무 잦아\" 작심 비판",
+   "url": "https://news.skbroadband.com/news/articleView.html?idxno=244994",
+   "title": "서울시, 내년 도심 마라톤 대회 8개로 축소",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://gj.newdaily.co.kr/site/data/html/2026/12/01/2026120150427.html",
-   "title": "화순고인돌 마라톤 6일 개최…오전 8시~낮 12시 30분 교통 통제",
+   "url": "https://www.newdaily.co.kr/site/data/html/2026/12/03/2026120350307.html",
+   "title": "대회 3배 늘면서 민원 폭증 … 상인들도 장사 안돼 [긴급진단- 서울시가...",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500043?wlog_tag3=naver",
-   "title": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황...",
+   "url": "https://sports.donga.com/sports/article/all/20261203/135138688/1",
+   "title": "서울 도심마라톤대회, 내년 8개로 준다…국내 유일 WA ‘플래티넘 라벨...",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=96360",
-   "title": "션·황영조, 도심 마라톤 교통 통제 잦아-시민과 공생해야",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876399&plink=ORI&cooper=NAVER",
+   "title": "[자막뉴스] 내년부터 '프로 불편' 마라톤 확 준다…약 40~50% 줄어들 전망",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://sports.khan.co.kr/article/202612020847003?pt=nv",
-   "title": "‘마라톤 전설’ 황영조도 션도 일침…도심 마라톤에 “왜 시민들 불편...",
+   "url": "https://www.newstree.kr/article/view/ntr202612030018",
+   "title": "서울시 칼빼들었다…내년부터 ‘도심 마라톤’ 8개로 제한",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.onews.tv/news/articleView.html?idxno=292981",
-   "title": "경주마 달리던 렛츠런파크 경주로, 시민 러닝 코스로 활용",
+   "url": "http://www.newsmaker.or.kr/news/articleView.html?idxno=186958",
+   "title": "서울시 내년 도심 마라톤 14개 → 8개(57%) 확 줄인다.",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "http://www.amnews.co.kr/news/articleView.html?idxno=75923",
-   "title": "마사회, 'SPOTV 나이트런' 성황리 마쳐",
+   "url": "https://www.hankookilbo.com/news/article/A2026120315040000308?did=NA",
+   "title": "쏟아지는 교통불편 민원에 내년 서울 도심 마라톤, 14개→8개 확 줄인다",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://kormedi.com/?p=2916618",
-   "title": "션, ‘도시 마라톤’ 논란에 작심 쓴소리 ”교통 통제 너무 잦아…이대...",
+   "url": "http://www.inews24.com/view/2033497",
+   "title": "\"길 전세 냈냐\" 마라톤 원성 폭주…서울시 결국 '총량제 수술'",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.edaily.co.kr/News/Read?newsId=04811766645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "title": "\"동남아처럼 새벽 2시에 해라\"…도로 막는 마라톤에 황영조도 일침",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1322894&inflow=N",
+   "title": "서울시, 도심 마라톤 14개→8개로 줄인다",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321329",
-   "title": "말 달리던 모래길 달린 시민들…렛츠런파크 서울 야간 달리기 성료",
+   "url": "https://news.ifm.kr/news/articleView.html?idxno=486311",
+   "title": "주말마다 멈춰선 서울 도심…서울시, 마라톤 대회 14개서 8개로 줄인다",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612010194&t=NN",
-   "title": "\"주말마다 교통 통제, 왜 불편 주나\"…션·황영조, 도심 마라톤에 쓴소...",
+   "url": "https://www.smartbizn.com/news/articleView.html?idxno=161438",
+   "title": "주말마다 서울 도심 막는 마라톤, 14개서 내년 8개로 줄인다···교통혼...",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://news.knn.co.kr/news/article/195210",
-   "title": "부울경 최초 '국제마라톤'...교통통제 불가피",
+   "url": "https://www.insight.co.kr/news/584658",
+   "title": "\"주말마다 도로 막혀 불편\"... 서울 도심 마라톤, 14개서 8개로 제한",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.wikitree.co.kr/articles/1179393",
-   "title": "“새벽 2시 시작, 오전 6시 전 끝내자”… ‘마라톤 교통통제’ 비판 쏟...",
+   "url": "https://www.nongmin.com/article/20261203500260",
+   "title": "결국 마라톤대회 줄인다…서울시 “도심 출발 연간 8개로 제한”",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.joongang.co.kr/article/25483656",
-   "title": "“교통 통제는 아니라고 본다”…황영조, 도심 마라톤에 쓴소리",
+   "url": "https://www.dt.co.kr/article/12098773?ref=naver",
+   "title": "주말 도심 ‘민폐 마라톤’ 대폭 규제… 서울시, 대회 14→8개 감축",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "http://www.queen.co.kr/news/articleView.html?idxno=467239",
-   "title": "경주마 달리던 트랙 위를 시민이 질주…한국마사회·SPOTV 나이트런 성황",
+   "url": "https://www.sedaily.com/article/20122318?ref=naver",
+   "title": "“주말마다 마라톤 때문에 길 막히더니”…결국 ‘특단의 조치’ 꺼내든...",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.mt.co.kr/policy/2026/12/01/2026120115521358662",
-   "title": "\"새벽 2시에 뛰자\" 황영조도 탄식…서울 '민폐 마라톤' 칼 빼든 이유",
+   "url": "https://biz.chosun.com/topics/topics_social/2026/12/03/GUU3UVFI5ZG7JPXMQ32HFEB2UE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "title": "“도로 막힌다” 민원 1744건… 서울 도심 마라톤 14개 → 8개로 줄인다",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600536511507",
-   "title": "한국마사회, 경주로 개방해 이색 러닝 행사 개최…시민 참여형 콘텐츠 ...",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3454405",
+   "title": "달릴 권리와 이동할 권리… 서울시, 도심 마라톤 14개서 8개로 축소",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16290729",
-   "title": "가수 션, 도심 마라톤 통제 쓴소리",
+   "url": "https://www.ytn.co.kr/_ln/0115_202612031342290635",
+   "title": "서울시, 내년 도심 마라톤대회 8개로 제한",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.mt.co.kr/policy/2026/12/01/2026120114023480729",
-   "title": "[단독]서울시, '민폐 마라톤'에 칼 뽑았다…도심 코스·횟수 제한한다",
+   "url": "https://news.tf.co.kr/read/national/2396566.htm",
+   "title": "전국 성인 3명 중 2명 \"도심 도로 통제 마라톤 반대\"",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.insight.co.kr/news/584351",
-   "title": "도심 마라톤 없애야 할까... 황영조가 '교통 통제 논란'에 내놓은 답",
+   "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234364",
+   "title": "서울시, 내년 도심 마라톤 8개로 제한…교통 통제 최소화",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150326.html",
-   "title": "경주로 달리는 이색 러닝 … 마사회, 복합문화레저공간으로 외연 확장",
+   "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250998",
+   "title": "서울시 내년 도심 마라톤대회 8개 제한... 선정 기준 공개",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.joongdo.co.kr/web/view.php?key=20261201010000298",
-   "title": "경마 없는 시간도 경쟁력…마사회, 경주장 시민 여가 콘텐츠 입혀",
+   "url": "https://www.newspim.com/news/view/20261203000832",
+   "title": "서울시, 내년 도심 마라톤 8개로 제한…시민 불편 최소화",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022827",
-   "title": "\"너무 자주 막아\" 기안84 이어 션도 쓴소리…'도심 마라톤 논란' 소신발...",
+   "url": "https://www.joongang.co.kr/article/25484277",
+   "title": "“주말마다 이게 뭐냐” 민원 폭주에…서울 마라톤 8개로 줄인다",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://kpenews.com/View.aspx?No=4338293",
-   "title": "한국마사회 경주로 야간 러닝 성료..T1 '케리아'도 달렸다",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2026667",
+   "title": "서울 도심 마라톤 내년 8개로 축소…교통통제 최소화",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122251",
-   "title": "한국마사회, 경주로 달리는 이색 야간 러닝 행사 개최",
+   "url": "https://news.jtbc.co.kr/article/NB12331154?influxDiv=NAVER",
+   "title": "\"도로는 시민의 것, 이동권 존중\"...서울시 \"도심 마라톤 8개로 제한\"",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.mt.co.kr/entertainment/2026/12/01/2026120115362476669",
-   "title": "주말마다 길 막는 마라톤…션·황영조 \"시민 공감 있어야 축제 된다\"",
+   "url": "https://mhnse.com/news/articleView.html?idxno=1721566",
+   "title": "[공식발표] '마라톤 민원 1744건'…서울 도심 일반대회 11개→5개로 줄인...",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=214980",
-   "title": "한국마사회, 이색 러닝 'SPOTV NIGHT RUN' 성료…'건전 레저문화' 확대",
+   "url": "https://www.kukinews.com/article/view/kuk202612030108",
+   "title": "서울시, 마라톤 교통관리 원점부터 다시 짠다…도심 대회 14개→8개로 축...",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.pressian.com/pages/articles/2026120113421201668?utm_source=naver&utm_medium=search",
-   "title": "화순고인돌 전국 마라톤대회 6일 주요 도로 및 마을 진입로 등 교통 통...",
+   "url": "https://www.wikitree.co.kr/articles/1180051",
+   "title": "주말마다 꽉 막힌 서울 도로…결국 내년부터 '이렇게' 바뀐다",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.slist.kr/news/articleView.html?idxno=786270",
-   "title": "황영조, 도심 마라톤 교통 통제에 쓴소리…\"새벽 2시에 뛰고 6시 전 끝내...",
+   "url": "https://www.joongang.co.kr/article/25484265",
+   "title": "서울시, 내년 도심 마라톤대회 8개로 제한…비도심도 40% 축소",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.greened.kr/news/articleView.html?idxno=356098",
-   "title": "화순군, 화순고인돌 전국 마라톤 6일 개최…오전 8시~낮 12시 30분 주요 ...",
+   "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55491",
+   "title": "\"매주 교통통제\" 불만…서울 도심마라톤 8개로 줄인다",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.etoday.co.kr/news/view/2655402",
-   "title": "션·황영조, 도심 마라톤 교통 통제 쓴소리…“왜 시민에 불편 주나”",
+   "url": "https://news.cpbc.co.kr/article/1177448?division=NAVER",
+   "title": "오세훈, 불편 민원 급증에…도심 교통통제 마라톤 14개→8개 축소",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3768933",
-   "title": "한국마사회·SPOTV, 렛츠런파크서 나이트런…경주로 달린 참가자들",
+   "url": "https://www.munhwa.com/article/11635971?ref=naver",
+   "title": "서울시, 내년 도심 마라톤 8개로 제한…주말 교통불편 줄인다",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.cstimes.com/news/articleView.html?idxno=730166",
-   "title": "마사회·SPOTV, '2026 SPOTV NIGHT RUN' 성황리 마무리",
+   "url": "https://www.mk.co.kr/article/12224946",
+   "title": "“적당히 좀 해라” 민원에 서울시, 마라톤 확 줄인다…내년 도심대회 ...",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "http://www.osen.co.kr/article/G1112917282",
-   "title": "션, 도심 마라톤 교통 통제에 일침 \"너무 자주 막아..시민과 공생해야 ...",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030081&t=NN",
+   "title": "\"마라톤이 벼슬이냐\" 커지는 불만…서울시 결국 '결단'",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.fnnews.com/news/202612011514575219",
-   "title": "\"너무 자주 막는다\"…마라톤 즐기는 션도 도심 교통 통제에 쓴소리",
+   "url": "https://www.ikbc.co.kr/article/view/kbc202612030033",
+   "title": "성인 3명 중 2명 \"도심 마라톤 대회 '반대'\"...대회 운영 불만족 48%",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.mk.co.kr/article/12222811",
-   "title": "“주말마다 왜 불편을”…션·황영조, 도심 마라톤 논란 작심발언",
+   "url": "https://swtvnews.com/news/newsview.php?ncode=1065579995399528",
+   "title": "내년 서울 도심 마라톤, 8개 대회로 제한...'마라톤 교통지옥' 탈출하나",
    "query": "마라톤 도로 통제"
+  },
+  {
+   "url": "https://www.viva100.com/article/20261203501093",
+   "title": "버스 공영제부터 보육모델까지…울산시 공약이행계획 확정",
+   "query": "축제 버스 우회"
+  },
+  {
+   "url": "https://www.idaegu.com/news/articleView.html?idxno=667498",
+   "title": "경주 첨성대 일대 상습 교통체증, 스마트 교통체계로 푼다",
+   "query": "축제 버스 우회"
   },
   {
    "url": "https://www.sedaily.com/article/20122007?ref=naver",
@@ -1060,8 +1075,58 @@
    "query": "축제 버스 우회"
   },
   {
+   "url": "https://www.huffingtonpost.kr/article/262598",
+   "title": "[허프 생각] 올해 마라톤 대회 100번 이상 열렸다 : 좋은 운동도 누군가...",
+   "query": "축제 버스 우회"
+  },
+  {
+   "url": "https://www.naeil.com/news/read/610835?ref=naver",
+   "title": "도심 마라톤 불만 급증…해법 골몰",
+   "query": "축제 버스 우회"
+  },
+  {
+   "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/02/2026120290131.html",
+   "title": "'민폐 마라톤' 논란에 션·황영조 작심 발언…\"새벽 2시에 뛰어야\"",
+   "query": "축제 버스 우회"
+  },
+  {
+   "url": "https://economist.co.kr/article/view/ecn202612020015",
+   "title": "'5년 33억 벌려고' 민폐 마라톤...션도 \"너무 잦아\" 작심 비판",
+   "query": "축제 버스 우회"
+  },
+  {
+   "url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500043?wlog_tag3=naver",
+   "title": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황...",
+   "query": "축제 버스 우회"
+  },
+  {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04811766645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "title": "\"동남아처럼 새벽 2시에 해라\"…도로 막는 마라톤에 황영조도 일침",
+   "query": "축제 버스 우회"
+  },
+  {
+   "url": "https://www.wikitree.co.kr/articles/1179393",
+   "title": "“새벽 2시 시작, 오전 6시 전 끝내자”… ‘마라톤 교통통제’ 비판 쏟...",
+   "query": "축제 버스 우회"
+  },
+  {
    "url": "https://www.joongboo.com/news/articleView.html?idxno=363744113",
    "title": "오산시, 2027~2028년 경기도종합체육대회 준비 본격화",
+   "query": "축제 버스 우회"
+  },
+  {
+   "url": "https://www.mt.co.kr/entertainment/2026/12/01/2026120115362476669",
+   "title": "주말마다 길 막는 마라톤…션·황영조 \"시민 공감 있어야 축제 된다\"",
+   "query": "축제 버스 우회"
+  },
+  {
+   "url": "https://www.etoday.co.kr/news/view/2655402",
+   "title": "션·황영조, 도심 마라톤 교통 통제 쓴소리…“왜 시민에 불편 주나”",
+   "query": "축제 버스 우회"
+  },
+  {
+   "url": "https://www.mk.co.kr/article/12222811",
+   "title": "“주말마다 왜 불편을”…션·황영조, 도심 마라톤 논란 작심발언",
    "query": "축제 버스 우회"
   },
   {
@@ -1233,29 +1298,24 @@
    "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003286891&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
    "title": "세종시 자전거도로 안전 문제,정책·예산으로 풀어야",
    "query": "축제 버스 우회"
-  },
-  {
-   "url": "http://www.djtimes.co.kr/news/articleView.html?idxno=114323",
-   "title": "[창간 33주년 기획특집 - 당진시대가 묻고 김기재가 답하다] \"당진의 대...",
-   "query": "축제 버스 우회"
-  },
-  {
-   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=802825",
-   "title": "[위클리오늘] 의정부시, 내년 예산 1조 6,946억 원 편성",
-   "query": "축제 버스 우회"
-  },
-  {
-   "url": "https://mhnse.com/news/articleView.html?idxno=1704603",
-   "title": "마라톤 참가자 사망…골든타임 4분 벗어나 응급처치→목격자 증언으로...",
-   "query": "축제 버스 우회"
-  },
-  {
-   "url": "https://www.mydaily.co.kr/page/view/2026112009382960644",
-   "title": "마라톤 대회는 어쩌다 천덕꾸러기가 됐나 [뉴스토리]",
-   "query": "축제 버스 우회"
   }
  ],
  "strikes": [
+  {
+   "id": "8e912b0f2f890f05",
+   "mode": "bus",
+   "operator": "서울버스",
+   "regions": [
+    "서울"
+   ],
+   "status": "historical",
+   "quote": "지난 1월 파업에 이어 9월에도 파업예고",
+   "articleTitle": "서울 버스 파업땐 운행률 6.8%… \"필수공익사업 지정해야\"",
+   "url": "https://www.mt.co.kr/policy/2026/12/03/2026120219455566588",
+   "publishedAt": "2026-12-03T03:00:00.000",
+   "sourceCount": 1,
+   "model": "gemini-3.5-flash-lite"
+  },
   {
    "id": "7fd76d5135d28507",
    "mode": "rail",
@@ -1306,24 +1366,6 @@
    "model": "gemini-3.5-flash-lite"
   },
   {
-   "id": "73ec298dfcbb046b",
-   "mode": "rail",
-   "operator": "코레일 청소 노동자",
-   "regions": [
-    "서울",
-    "전국"
-   ],
-   "status": "scheduled",
-   "quote": "코레일 청소 노동자들도 5일부터 파업",
-   "start": "2026-12-05",
-   "dateQuote": "5일부터",
-   "articleTitle": "코레일 청소 노동자들도 5일부터 파업, 이용객 불편 더 커질 듯",
-   "url": "https://www.chosun.com/national/labor/2026/12/01/QZRG7IMGJZDLNCV3XU4VPJHLBQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "publishedAt": "2026-12-01T17:56:00.000",
-   "sourceCount": 1,
-   "model": "gemini-3.5-flash-lite"
-  },
-  {
    "id": "c4260016815b4948",
    "mode": "subway",
    "operator": "서울교통공사",
@@ -1352,7 +1394,7 @@
    "articleTitle": "철도노조 안전운행 투쟁 12월 4일까지…10일 파업 예고",
    "url": "https://www.vegannews.co.kr/news/article.html?no=414106",
    "publishedAt": "2026-11-30T22:48:00.000",
-   "sourceCount": 7,
+   "sourceCount": 5,
    "model": "gemini-3.5-flash-lite"
   },
   {
@@ -21193,7 +21235,171 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-12-03T01:57:34.294409+09:00",
+   "checked_at": "2026-12-03T20:11:12.753826+09:00",
+   "conflict": false,
+   "demo": false,
+   "disruption_confirmed": false,
+   "event_id": "fcaaf6b42c4e4bee2faf15ec",
+   "event_name": "철도노조",
+   "evidence": [
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/article_relevance",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/transport_mode",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/affected_regions",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/affected_routes",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/strike_status",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/service_status",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/normal_service_exceptions",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/alternative_services",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/start",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/end",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    }
+   ],
+   "exceptions": [],
+   "id": "4a049cb798441b3ecd72659e",
+   "modes": [
+    "rail"
+   ],
+   "period": {
+    "condition": null,
+    "end": {
+     "assertion": "unknown",
+     "basis": "unknown",
+     "date": null,
+     "open_ended": true,
+     "raw": "무기한",
+     "time": null,
+     "timezone": "Asia/Seoul"
+    },
+    "precision": "PARTIAL",
+    "start": {
+     "assertion": "planned",
+     "basis": "explicit",
+     "date": null,
+     "open_ended": null,
+     "raw": "오전 9시",
+     "time": "09:00",
+     "timezone": "Asia/Seoul"
+    }
+   },
+   "published_at": "2026-12-03T18:45:28+09:00",
+   "review_reasons": [
+    "UNSUPPORTED_OR_AMBIGUOUS_STATUS",
+    "DATE_UNCONFIRMED"
+   ],
+   "scope": [
+    {
+     "derivation": "article_explicit",
+     "direction": null,
+     "normalized_name": "대전역",
+     "raw": "대전역",
+     "reference_id": null,
+     "reference_source": null,
+     "region": null,
+     "section": null
+    }
+   ],
+   "service_status": [],
+   "source_url": "https://www.yna.co.kr/view/AKR20261203186700063?input=1195m",
+   "status": "UNKNOWN",
+   "status_effective_at": null,
+   "strike_status": "unknown",
+   "type": "STRIKE",
+   "updated_at": "2026-12-03T18:45:28+09:00",
+   "version": 1,
+   "body_verified": true
+  },
+  {
+   "assertion": "planned",
+   "checked_at": "2026-12-03T20:11:27.758816+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
@@ -21403,7 +21609,7 @@
       "source_url": "https://www.fnnews.com/news/202612021830163359",
       "published_at": "2026-12-02T18:29:36+09:00",
       "updated_at": "2026-12-02T18:38:08+09:00",
-      "collected_at": "2026-12-03T01:57:13.957886+09:00",
+      "collected_at": "2026-12-03T20:11:11.202038+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21520,7 +21726,7 @@
      "source_revision": "0c1c63305ccd8ed1fb6591d2",
      "published_at": "2026-12-02T18:29:36+09:00",
      "updated_at": "2026-12-02T18:38:08+09:00",
-     "collected_at": "2026-12-03T01:57:13.957886+09:00"
+     "collected_at": "2026-12-03T20:11:11.202038+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21529,147 +21735,159 @@
   {
    "strikes": [
     {
-     "article_relevance": "unrelated",
-     "transport_mode": "unknown",
+     "article_relevance": "related",
+     "transport_mode": "rail",
      "affected_regions": [],
-     "affected_routes": [],
+     "affected_routes": [
+      {
+       "raw": "대전역",
+       "normalized_name": "대전역",
+       "region": null,
+       "reference_id": null,
+       "derivation": "article_explicit",
+       "reference_source": null,
+       "direction": null,
+       "section": null
+      }
+     ],
      "start": {
-      "raw": null,
+      "raw": "오전 9시",
       "date": null,
-      "time": null,
+      "time": "09:00",
       "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
+      "basis": "explicit",
+      "assertion": "planned",
       "open_ended": null
      },
      "end": {
-      "raw": null,
+      "raw": "무기한",
       "date": null,
       "time": null,
       "timezone": "Asia/Seoul",
       "basis": "unknown",
       "assertion": "unknown",
-      "open_ended": null
+      "open_ended": true
      },
      "strike_status": {
       "value": "unknown",
-      "conditions": [
-       "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다."
-      ],
-      "scope_raw": null,
+      "conditions": [],
+      "scope_raw": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
       "effective_at": null
      },
      "service_status": [],
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.yna.co.kr/view/AKR20261202171200063?input=1195m",
-      "published_at": "2026-12-02T17:45:25+09:00",
-      "updated_at": "2026-12-02T17:45:25+09:00",
-      "collected_at": "2026-12-03T01:57:16.558421+09:00",
+      "source_url": "https://www.yna.co.kr/view/AKR20261203186700063?input=1195m",
+      "published_at": "2026-12-03T18:45:28+09:00",
+      "updated_at": "2026-12-03T18:45:28+09:00",
+      "collected_at": "2026-12-03T20:11:12.753826+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "fe13aeb25f710956b8c26662",
-        "source_revision": "e65650e043f56bf32b0dc117",
+        "source_id": "cd25490148ac1d956eccf97f",
+        "source_revision": "0de52f55994a77b76204ab04",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "fe13aeb25f710956b8c26662",
-        "source_revision": "e65650e043f56bf32b0dc117",
+        "source_id": "cd25490148ac1d956eccf97f",
+        "source_revision": "0de52f55994a77b76204ab04",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "fe13aeb25f710956b8c26662",
-        "source_revision": "e65650e043f56bf32b0dc117",
+        "source_id": "cd25490148ac1d956eccf97f",
+        "source_revision": "0de52f55994a77b76204ab04",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "fe13aeb25f710956b8c26662",
-        "source_revision": "e65650e043f56bf32b0dc117",
+        "source_id": "cd25490148ac1d956eccf97f",
+        "source_revision": "0de52f55994a77b76204ab04",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "fe13aeb25f710956b8c26662",
-        "source_revision": "e65650e043f56bf32b0dc117",
+        "source_id": "cd25490148ac1d956eccf97f",
+        "source_revision": "0de52f55994a77b76204ab04",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "fe13aeb25f710956b8c26662",
-        "source_revision": "e65650e043f56bf32b0dc117",
+        "source_id": "cd25490148ac1d956eccf97f",
+        "source_revision": "0de52f55994a77b76204ab04",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "fe13aeb25f710956b8c26662",
-        "source_revision": "e65650e043f56bf32b0dc117",
+        "source_id": "cd25490148ac1d956eccf97f",
+        "source_revision": "0de52f55994a77b76204ab04",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "fe13aeb25f710956b8c26662",
-        "source_revision": "e65650e043f56bf32b0dc117",
+        "source_id": "cd25490148ac1d956eccf97f",
+        "source_revision": "0de52f55994a77b76204ab04",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "fe13aeb25f710956b8c26662",
-        "source_revision": "e65650e043f56bf32b0dc117",
+        "source_id": "cd25490148ac1d956eccf97f",
+        "source_revision": "0de52f55994a77b76204ab04",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "철도노조는 \"사측에서 책임 있는 답을 내놓지 않을 경우\" 10일 오전 9시부터 무기한 총파업에 나설 예정이라고 천명했다.",
+        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "fe13aeb25f710956b8c26662",
-        "source_revision": "e65650e043f56bf32b0dc117",
+        "source_id": "cd25490148ac1d956eccf97f",
+        "source_revision": "0de52f55994a77b76204ab04",
         "reference_source": null
        }
       ],
-      "review_reasons": []
+      "review_reasons": [
+       "UNSUPPORTED_OR_AMBIGUOUS_STATUS",
+       "DATE_UNCONFIRMED"
+      ]
      }
     }
    ],
@@ -21678,12 +21896,12 @@
     "article_relevance": "unrelated",
     "processing_status": "success",
     "source": {
-     "source_id": "fe13aeb25f710956b8c26662",
-     "source_url": "https://www.yna.co.kr/view/AKR20261202171200063?input=1195m",
-     "source_revision": "e65650e043f56bf32b0dc117",
-     "published_at": "2026-12-02T17:45:25+09:00",
-     "updated_at": "2026-12-02T17:45:25+09:00",
-     "collected_at": "2026-12-03T01:57:16.558421+09:00"
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_url": "https://www.yna.co.kr/view/AKR20261203186700063?input=1195m",
+     "source_revision": "0de52f55994a77b76204ab04",
+     "published_at": "2026-12-03T18:45:28+09:00",
+     "updated_at": "2026-12-03T18:45:28+09:00",
+     "collected_at": "2026-12-03T20:11:12.753826+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21724,109 +21942,109 @@
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
-      "published_at": null,
+      "source_url": "https://www.hankyung.com/article/2026120383241",
+      "published_at": "2026-12-03T18:10:27+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-03T01:57:21.024114+09:00",
+      "collected_at": "2026-12-03T20:11:18.981712+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다. 도로 통제가 필요한 여의도공원과 월드컵공원 출발 대회도 기존 33개에서 20개로 줄인다. 서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다. 자료에 따르면 여러 자치구에 걸쳐 도로를 통제한 대회는 2024년 12개에서 올해 34개로 늘었다. 같은 기간 마라톤 민원은 490건에서 1744건으로 증가했다. 올해 시에 접수된 전체 민원의 84%가 교통통제에 따른 불편이었다. 시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤, 서울달리기, 서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다. 후원 대회는 오전 7시30분 전에 출발해야 하며 우회 버스 노선이 100개 이하여야 한다. 참가 인원 상한치는 광화문광장 출발 대회가 1만5000명, 서울광장 출발 대회가 1만2000명이다. 여의도공원 출발 대회는 연 12회, 월드컵공원은 8회로 제한한다. 도심 대회와 같은 날 열 수 없으며 우회 버스 노선도 10개를 넘을 수 없다. 김영리 기자 smartkim@hankyung.com",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
         "reference_source": null
        }
       ],
@@ -21836,17 +22054,939 @@
    ],
    "events": {
     "schema_version": "1.0",
-    "article_relevance": "unrelated",
-    "processing_status": "success",
+    "article_relevance": "related",
+    "processing_status": "partial",
     "source": {
-     "source_id": "1ed2d72d8320b796742279fa",
-     "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
-     "source_revision": "57bde12436337e305cf6b1eb",
-     "published_at": null,
+     "source_id": "d44360cc444102c61bcc0c8f",
+     "source_url": "https://www.hankyung.com/article/2026120383241",
+     "source_revision": "d20fe9c968e2b63c6b27ff08",
+     "published_at": "2026-12-03T18:10:27+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-03T01:57:21.024114+09:00"
+     "collected_at": "2026-12-03T20:11:18.981712+09:00"
     },
-    "events": [],
+    "events": [
+     {
+      "event_ref": "0",
+      "event_name": "도심 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "8개로",
+        "normalized_name": "8개로",
+        "region": null,
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null,
+        "direction": null,
+        "section": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "서울시가 주말 교통 불편을 줄이기 위해 내년 도심 마라톤대회를 올해(14개)보다 6개 줄어든 8개로 축소한다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "1",
+      "event_name": "마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "서울",
+        "normalized_name": "서울",
+        "region": "서울",
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "서울시는 3일 이 같은 내용의 ‘마라톤대회 관리 강화계획’을 발표했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": [
+       "EVENT_IDENTITY_REQUIRES_REVIEW"
+      ]
+     },
+     {
+      "event_ref": "3",
+      "event_name": "서울마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "시는 서울경찰청과 협의해 사대문 안을 지나는 도심 대회 가운데 서울마라톤",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "4",
+      "event_name": "서울하프마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "공모로",
+        "normalized_name": "공모로",
+        "region": null,
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null,
+        "direction": null,
+        "section": null
+       }
+      ],
+      "impacts": [
+       {
+        "impact_ref": "4ced42ddc185f8c5e20e9fec",
+        "impact_type": "ROAD_CLOSURE",
+        "impact_status": "ANNOUNCED",
+        "assertion": "planned",
+        "period": {
+         "start": {
+          "raw": null,
+          "date": null,
+          "time": null,
+          "timezone": "Asia/Seoul",
+          "basis": "unknown",
+          "assertion": "unknown",
+          "open_ended": null
+         },
+         "end": {
+          "raw": null,
+          "date": null,
+          "time": null,
+          "timezone": "Asia/Seoul",
+          "basis": "unknown",
+          "assertion": "unknown",
+          "open_ended": null
+         },
+         "precision": "UNKNOWN",
+         "condition": null
+        },
+        "affected_scope": [
+         {
+          "raw": "공모로",
+          "normalized_name": "공모로",
+          "region": null,
+          "reference_id": null,
+          "derivation": "article_explicit",
+          "reference_source": null,
+          "direction": null,
+          "section": null
+         }
+        ],
+        "affected_modes": [
+         "car",
+         "taxi",
+         "bus"
+        ],
+        "exceptions": [],
+        "conditions": [],
+        "source_recommendations": [],
+        "evidence": [
+         {
+          "field_path": "/impacts",
+          "quote": "서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다.",
+          "source_part": "body",
+          "effective_at": null,
+          "derivation": "explicit",
+          "source_id": "d44360cc444102c61bcc0c8f",
+          "source_revision": "d20fe9c968e2b63c6b27ff08",
+          "reference_source": null
+         },
+         {
+          "field_path": "/period/date",
+          "quote": "서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다.",
+          "source_part": "body",
+          "effective_at": null,
+          "derivation": "normalized",
+          "source_id": "d44360cc444102c61bcc0c8f",
+          "source_revision": "d20fe9c968e2b63c6b27ff08",
+          "reference_source": null
+         }
+        ],
+        "review_reasons": []
+       }
+      ],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "서울하프마라톤 등 공동 주최 대회 3개와 공모로 뽑는 후원 대회 5개에만 교통통제를 허용할 방침이다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "d44360cc444102c61bcc0c8f",
+        "source_revision": "d20fe9c968e2b63c6b27ff08",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     }
+    ],
+    "review_reasons": []
+   }
+  },
+  {
+   "strikes": [
+    {
+     "article_relevance": "unrelated",
+     "transport_mode": "unknown",
+     "affected_regions": [],
+     "affected_routes": [],
+     "start": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "end": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "strike_status": {
+      "value": "unknown",
+      "conditions": [
+       "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 노성철 서울시의원, 예산 심의 마지막 날 서울시 스케이트보드팀 창단 요청 서울시의회 노성철 의원(더불어민주당·동작3)은 3일 점심시간 임만균 서울시의회 의장을 찾아 서울시 직장운동경기부 스케이트보드팀 창단안을 전달하고, 2027년도 서울시 예산에 창단 비용 3억원을 반영해 달라고 요청했다.\n노 의원은 이날 오전 8시쯤 서울시체육회 사무처로부터 창단 예산과 관련한 긴급 연락을 받았다. 마침 오전 10시 동작구청에서 류삼영 구청장이 강준이 선수에게 구청장 표창장을 수여한다는 소식을 듣고 현장을 찾았다. 노 의원은 표창식에서 강 선수의 어머니를 만나 졸업 이후 훈련 여건과 창단 예산의 필요성을 논의했다.\n 노 의원은 같은 날 점심 임 의장에게 예산 심사 막바지에도 창단 예산을 반드시 반영해 달라고 요청했다. 자치구 표창으로 이어진 성과를 서울시 차원의 체계적인 선수 육성으로 연결해야 한다는 뜻이다. 고교 졸업을 앞둔 국가대표 선수가 훈련을 멈추지 않고 2028년 LA올림픽에 도전하려면 서울시의 안정적인 지원 기반이 필요하다고 덧붙였다.\n영등포고 3학년인 강준이 선수는 올해 아이치·나고야 아시안게임 남자 스트리트에서 한국 스케이트보드 역사상 첫 아시안게임 금메달을 거머쥐었다. 세계선수권대회 남자 스트리트에서도 은메달을 추가하며 국제 경 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시"
+      ],
+      "scope_raw": null,
+      "effective_at": null
+     },
+     "service_status": [],
+     "normal_service_exceptions": [],
+     "alternative_services": [],
+     "evidence_and_timestamps": {
+      "source_url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500043?wlog_tag3=naver",
+      "published_at": "2026-12-02T09:38:15+09:00",
+      "updated_at": "2026-12-02T09:38:15+09:00",
+      "collected_at": "2026-12-03T20:11:23.131711+09:00",
+      "field_evidence": [
+       {
+        "field_path": "/article_relevance",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 노성철 서울시의원, 예산 심의 마지막 날 서울시 스케이트보드팀 창단 요청 서울시의회 노성철 의원(더불어민주당·동작3)은 3일 점심시간 임만균 서울시의회 의장을 찾아 서울시 직장운동경기부 스케이트보드팀 창단안을 전달하고, 2027년도 서울시 예산에 창단 비용 3억원을 반영해 달라고 요청했다.\n노 의원은 이날 오전 8시쯤 서울시체육회 사무처로부터 창단 예산과 관련한 긴급 연락을 받았다. 마침 오전 10시 동작구청에서 류삼영 구청장이 강준이 선수에게 구청장 표창장을 수여한다는 소식을 듣고 현장을 찾았다. 노 의원은 표창식에서 강 선수의 어머니를 만나 졸업 이후 훈련 여건과 창단 예산의 필요성을 논의했다.\n 노 의원은 같은 날 점심 임 의장에게 예산 심사 막바지에도 창단 예산을 반드시 반영해 달라고 요청했다. 자치구 표창으로 이어진 성과를 서울시 차원의 체계적인 선수 육성으로 연결해야 한다는 뜻이다. 고교 졸업을 앞둔 국가대표 선수가 훈련을 멈추지 않고 2028년 LA올림픽에 도전하려면 서울시의 안정적인 지원 기반이 필요하다고 덧붙였다.\n영등포고 3학년인 강준이 선수는 올해 아이치·나고야 아시안게임 남자 스트리트에서 한국 스케이트보드 역사상 첫 아시안게임 금메달을 거머쥐었다. 세계선수권대회 남자 스트리트에서도 은메달을 추가하며 국제 경 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       },
+       {
+        "field_path": "/transport_mode",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 노성철 서울시의원, 예산 심의 마지막 날 서울시 스케이트보드팀 창단 요청 서울시의회 노성철 의원(더불어민주당·동작3)은 3일 점심시간 임만균 서울시의회 의장을 찾아 서울시 직장운동경기부 스케이트보드팀 창단안을 전달하고, 2027년도 서울시 예산에 창단 비용 3억원을 반영해 달라고 요청했다.\n노 의원은 이날 오전 8시쯤 서울시체육회 사무처로부터 창단 예산과 관련한 긴급 연락을 받았다. 마침 오전 10시 동작구청에서 류삼영 구청장이 강준이 선수에게 구청장 표창장을 수여한다는 소식을 듣고 현장을 찾았다. 노 의원은 표창식에서 강 선수의 어머니를 만나 졸업 이후 훈련 여건과 창단 예산의 필요성을 논의했다.\n 노 의원은 같은 날 점심 임 의장에게 예산 심사 막바지에도 창단 예산을 반드시 반영해 달라고 요청했다. 자치구 표창으로 이어진 성과를 서울시 차원의 체계적인 선수 육성으로 연결해야 한다는 뜻이다. 고교 졸업을 앞둔 국가대표 선수가 훈련을 멈추지 않고 2028년 LA올림픽에 도전하려면 서울시의 안정적인 지원 기반이 필요하다고 덧붙였다.\n영등포고 3학년인 강준이 선수는 올해 아이치·나고야 아시안게임 남자 스트리트에서 한국 스케이트보드 역사상 첫 아시안게임 금메달을 거머쥐었다. 세계선수권대회 남자 스트리트에서도 은메달을 추가하며 국제 경 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_regions",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 노성철 서울시의원, 예산 심의 마지막 날 서울시 스케이트보드팀 창단 요청 서울시의회 노성철 의원(더불어민주당·동작3)은 3일 점심시간 임만균 서울시의회 의장을 찾아 서울시 직장운동경기부 스케이트보드팀 창단안을 전달하고, 2027년도 서울시 예산에 창단 비용 3억원을 반영해 달라고 요청했다.\n노 의원은 이날 오전 8시쯤 서울시체육회 사무처로부터 창단 예산과 관련한 긴급 연락을 받았다. 마침 오전 10시 동작구청에서 류삼영 구청장이 강준이 선수에게 구청장 표창장을 수여한다는 소식을 듣고 현장을 찾았다. 노 의원은 표창식에서 강 선수의 어머니를 만나 졸업 이후 훈련 여건과 창단 예산의 필요성을 논의했다.\n 노 의원은 같은 날 점심 임 의장에게 예산 심사 막바지에도 창단 예산을 반드시 반영해 달라고 요청했다. 자치구 표창으로 이어진 성과를 서울시 차원의 체계적인 선수 육성으로 연결해야 한다는 뜻이다. 고교 졸업을 앞둔 국가대표 선수가 훈련을 멈추지 않고 2028년 LA올림픽에 도전하려면 서울시의 안정적인 지원 기반이 필요하다고 덧붙였다.\n영등포고 3학년인 강준이 선수는 올해 아이치·나고야 아시안게임 남자 스트리트에서 한국 스케이트보드 역사상 첫 아시안게임 금메달을 거머쥐었다. 세계선수권대회 남자 스트리트에서도 은메달을 추가하며 국제 경 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_routes",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 노성철 서울시의원, 예산 심의 마지막 날 서울시 스케이트보드팀 창단 요청 서울시의회 노성철 의원(더불어민주당·동작3)은 3일 점심시간 임만균 서울시의회 의장을 찾아 서울시 직장운동경기부 스케이트보드팀 창단안을 전달하고, 2027년도 서울시 예산에 창단 비용 3억원을 반영해 달라고 요청했다.\n노 의원은 이날 오전 8시쯤 서울시체육회 사무처로부터 창단 예산과 관련한 긴급 연락을 받았다. 마침 오전 10시 동작구청에서 류삼영 구청장이 강준이 선수에게 구청장 표창장을 수여한다는 소식을 듣고 현장을 찾았다. 노 의원은 표창식에서 강 선수의 어머니를 만나 졸업 이후 훈련 여건과 창단 예산의 필요성을 논의했다.\n 노 의원은 같은 날 점심 임 의장에게 예산 심사 막바지에도 창단 예산을 반드시 반영해 달라고 요청했다. 자치구 표창으로 이어진 성과를 서울시 차원의 체계적인 선수 육성으로 연결해야 한다는 뜻이다. 고교 졸업을 앞둔 국가대표 선수가 훈련을 멈추지 않고 2028년 LA올림픽에 도전하려면 서울시의 안정적인 지원 기반이 필요하다고 덧붙였다.\n영등포고 3학년인 강준이 선수는 올해 아이치·나고야 아시안게임 남자 스트리트에서 한국 스케이트보드 역사상 첫 아시안게임 금메달을 거머쥐었다. 세계선수권대회 남자 스트리트에서도 은메달을 추가하며 국제 경 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       },
+       {
+        "field_path": "/strike_status",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 노성철 서울시의원, 예산 심의 마지막 날 서울시 스케이트보드팀 창단 요청 서울시의회 노성철 의원(더불어민주당·동작3)은 3일 점심시간 임만균 서울시의회 의장을 찾아 서울시 직장운동경기부 스케이트보드팀 창단안을 전달하고, 2027년도 서울시 예산에 창단 비용 3억원을 반영해 달라고 요청했다.\n노 의원은 이날 오전 8시쯤 서울시체육회 사무처로부터 창단 예산과 관련한 긴급 연락을 받았다. 마침 오전 10시 동작구청에서 류삼영 구청장이 강준이 선수에게 구청장 표창장을 수여한다는 소식을 듣고 현장을 찾았다. 노 의원은 표창식에서 강 선수의 어머니를 만나 졸업 이후 훈련 여건과 창단 예산의 필요성을 논의했다.\n 노 의원은 같은 날 점심 임 의장에게 예산 심사 막바지에도 창단 예산을 반드시 반영해 달라고 요청했다. 자치구 표창으로 이어진 성과를 서울시 차원의 체계적인 선수 육성으로 연결해야 한다는 뜻이다. 고교 졸업을 앞둔 국가대표 선수가 훈련을 멈추지 않고 2028년 LA올림픽에 도전하려면 서울시의 안정적인 지원 기반이 필요하다고 덧붙였다.\n영등포고 3학년인 강준이 선수는 올해 아이치·나고야 아시안게임 남자 스트리트에서 한국 스케이트보드 역사상 첫 아시안게임 금메달을 거머쥐었다. 세계선수권대회 남자 스트리트에서도 은메달을 추가하며 국제 경 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       },
+       {
+        "field_path": "/service_status",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 노성철 서울시의원, 예산 심의 마지막 날 서울시 스케이트보드팀 창단 요청 서울시의회 노성철 의원(더불어민주당·동작3)은 3일 점심시간 임만균 서울시의회 의장을 찾아 서울시 직장운동경기부 스케이트보드팀 창단안을 전달하고, 2027년도 서울시 예산에 창단 비용 3억원을 반영해 달라고 요청했다.\n노 의원은 이날 오전 8시쯤 서울시체육회 사무처로부터 창단 예산과 관련한 긴급 연락을 받았다. 마침 오전 10시 동작구청에서 류삼영 구청장이 강준이 선수에게 구청장 표창장을 수여한다는 소식을 듣고 현장을 찾았다. 노 의원은 표창식에서 강 선수의 어머니를 만나 졸업 이후 훈련 여건과 창단 예산의 필요성을 논의했다.\n 노 의원은 같은 날 점심 임 의장에게 예산 심사 막바지에도 창단 예산을 반드시 반영해 달라고 요청했다. 자치구 표창으로 이어진 성과를 서울시 차원의 체계적인 선수 육성으로 연결해야 한다는 뜻이다. 고교 졸업을 앞둔 국가대표 선수가 훈련을 멈추지 않고 2028년 LA올림픽에 도전하려면 서울시의 안정적인 지원 기반이 필요하다고 덧붙였다.\n영등포고 3학년인 강준이 선수는 올해 아이치·나고야 아시안게임 남자 스트리트에서 한국 스케이트보드 역사상 첫 아시안게임 금메달을 거머쥐었다. 세계선수권대회 남자 스트리트에서도 은메달을 추가하며 국제 경 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       },
+       {
+        "field_path": "/normal_service_exceptions",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 노성철 서울시의원, 예산 심의 마지막 날 서울시 스케이트보드팀 창단 요청 서울시의회 노성철 의원(더불어민주당·동작3)은 3일 점심시간 임만균 서울시의회 의장을 찾아 서울시 직장운동경기부 스케이트보드팀 창단안을 전달하고, 2027년도 서울시 예산에 창단 비용 3억원을 반영해 달라고 요청했다.\n노 의원은 이날 오전 8시쯤 서울시체육회 사무처로부터 창단 예산과 관련한 긴급 연락을 받았다. 마침 오전 10시 동작구청에서 류삼영 구청장이 강준이 선수에게 구청장 표창장을 수여한다는 소식을 듣고 현장을 찾았다. 노 의원은 표창식에서 강 선수의 어머니를 만나 졸업 이후 훈련 여건과 창단 예산의 필요성을 논의했다.\n 노 의원은 같은 날 점심 임 의장에게 예산 심사 막바지에도 창단 예산을 반드시 반영해 달라고 요청했다. 자치구 표창으로 이어진 성과를 서울시 차원의 체계적인 선수 육성으로 연결해야 한다는 뜻이다. 고교 졸업을 앞둔 국가대표 선수가 훈련을 멈추지 않고 2028년 LA올림픽에 도전하려면 서울시의 안정적인 지원 기반이 필요하다고 덧붙였다.\n영등포고 3학년인 강준이 선수는 올해 아이치·나고야 아시안게임 남자 스트리트에서 한국 스케이트보드 역사상 첫 아시안게임 금메달을 거머쥐었다. 세계선수권대회 남자 스트리트에서도 은메달을 추가하며 국제 경 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       },
+       {
+        "field_path": "/alternative_services",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 노성철 서울시의원, 예산 심의 마지막 날 서울시 스케이트보드팀 창단 요청 서울시의회 노성철 의원(더불어민주당·동작3)은 3일 점심시간 임만균 서울시의회 의장을 찾아 서울시 직장운동경기부 스케이트보드팀 창단안을 전달하고, 2027년도 서울시 예산에 창단 비용 3억원을 반영해 달라고 요청했다.\n노 의원은 이날 오전 8시쯤 서울시체육회 사무처로부터 창단 예산과 관련한 긴급 연락을 받았다. 마침 오전 10시 동작구청에서 류삼영 구청장이 강준이 선수에게 구청장 표창장을 수여한다는 소식을 듣고 현장을 찾았다. 노 의원은 표창식에서 강 선수의 어머니를 만나 졸업 이후 훈련 여건과 창단 예산의 필요성을 논의했다.\n 노 의원은 같은 날 점심 임 의장에게 예산 심사 막바지에도 창단 예산을 반드시 반영해 달라고 요청했다. 자치구 표창으로 이어진 성과를 서울시 차원의 체계적인 선수 육성으로 연결해야 한다는 뜻이다. 고교 졸업을 앞둔 국가대표 선수가 훈련을 멈추지 않고 2028년 LA올림픽에 도전하려면 서울시의 안정적인 지원 기반이 필요하다고 덧붙였다.\n영등포고 3학년인 강준이 선수는 올해 아이치·나고야 아시안게임 남자 스트리트에서 한국 스케이트보드 역사상 첫 아시안게임 금메달을 거머쥐었다. 세계선수권대회 남자 스트리트에서도 은메달을 추가하며 국제 경 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       },
+       {
+        "field_path": "/start",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 노성철 서울시의원, 예산 심의 마지막 날 서울시 스케이트보드팀 창단 요청 서울시의회 노성철 의원(더불어민주당·동작3)은 3일 점심시간 임만균 서울시의회 의장을 찾아 서울시 직장운동경기부 스케이트보드팀 창단안을 전달하고, 2027년도 서울시 예산에 창단 비용 3억원을 반영해 달라고 요청했다.\n노 의원은 이날 오전 8시쯤 서울시체육회 사무처로부터 창단 예산과 관련한 긴급 연락을 받았다. 마침 오전 10시 동작구청에서 류삼영 구청장이 강준이 선수에게 구청장 표창장을 수여한다는 소식을 듣고 현장을 찾았다. 노 의원은 표창식에서 강 선수의 어머니를 만나 졸업 이후 훈련 여건과 창단 예산의 필요성을 논의했다.\n 노 의원은 같은 날 점심 임 의장에게 예산 심사 막바지에도 창단 예산을 반드시 반영해 달라고 요청했다. 자치구 표창으로 이어진 성과를 서울시 차원의 체계적인 선수 육성으로 연결해야 한다는 뜻이다. 고교 졸업을 앞둔 국가대표 선수가 훈련을 멈추지 않고 2028년 LA올림픽에 도전하려면 서울시의 안정적인 지원 기반이 필요하다고 덧붙였다.\n영등포고 3학년인 강준이 선수는 올해 아이치·나고야 아시안게임 남자 스트리트에서 한국 스케이트보드 역사상 첫 아시안게임 금메달을 거머쥐었다. 세계선수권대회 남자 스트리트에서도 은메달을 추가하며 국제 경 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       },
+       {
+        "field_path": "/end",
+        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 노성철 서울시의원, 예산 심의 마지막 날 서울시 스케이트보드팀 창단 요청 서울시의회 노성철 의원(더불어민주당·동작3)은 3일 점심시간 임만균 서울시의회 의장을 찾아 서울시 직장운동경기부 스케이트보드팀 창단안을 전달하고, 2027년도 서울시 예산에 창단 비용 3억원을 반영해 달라고 요청했다.\n노 의원은 이날 오전 8시쯤 서울시체육회 사무처로부터 창단 예산과 관련한 긴급 연락을 받았다. 마침 오전 10시 동작구청에서 류삼영 구청장이 강준이 선수에게 구청장 표창장을 수여한다는 소식을 듣고 현장을 찾았다. 노 의원은 표창식에서 강 선수의 어머니를 만나 졸업 이후 훈련 여건과 창단 예산의 필요성을 논의했다.\n 노 의원은 같은 날 점심 임 의장에게 예산 심사 막바지에도 창단 예산을 반드시 반영해 달라고 요청했다. 자치구 표창으로 이어진 성과를 서울시 차원의 체계적인 선수 육성으로 연결해야 한다는 뜻이다. 고교 졸업을 앞둔 국가대표 선수가 훈련을 멈추지 않고 2028년 LA올림픽에 도전하려면 서울시의 안정적인 지원 기반이 필요하다고 덧붙였다.\n영등포고 3학년인 강준이 선수는 올해 아이치·나고야 아시안게임 남자 스트리트에서 한국 스케이트보드 역사상 첫 아시안게임 금메달을 거머쥐었다. 세계선수권대회 남자 스트리트에서도 은메달을 추가하며 국제 경 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     }
+    }
+   ],
+   "events": {
+    "schema_version": "1.0",
+    "article_relevance": "related",
+    "processing_status": "partial",
+    "source": {
+     "source_id": "ed5354545f40f66a85c827b2",
+     "source_url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500043?wlog_tag3=naver",
+     "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+     "published_at": "2026-12-02T09:38:15+09:00",
+     "updated_at": "2026-12-02T09:38:15+09:00",
+     "collected_at": "2026-12-03T20:11:23.131711+09:00"
+    },
+    "events": [
+     {
+      "event_ref": "1",
+      "event_name": "도심 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "네이버블로",
+        "normalized_name": "네이버블로",
+        "region": null,
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       },
+       {
+        "raw": "증가로",
+        "normalized_name": "증가로",
+        "region": null,
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "13",
+      "event_name": "하는데 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "서울",
+        "normalized_name": "서울",
+        "region": "서울",
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "14",
+      "event_name": "마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": [
+       "EVENT_IDENTITY_REQUIRES_REVIEW"
+      ]
+     },
+     {
+      "event_ref": "15",
+      "event_name": "근교에 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "서울",
+        "normalized_name": "서울",
+        "region": "서울",
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "22",
+      "event_name": "한복판에서 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "전국적으로",
+        "normalized_name": "전국적으로",
+        "region": null,
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null,
+        "direction": null,
+        "section": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "23",
+      "event_name": "승인한 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "서울시로",
+        "normalized_name": "서울시로",
+        "region": null,
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       },
+       {
+        "raw": "117건으로",
+        "normalized_name": "117건으로",
+        "region": null,
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "26",
+      "event_name": "내년 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "27",
+      "event_name": "초 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "7개로",
+        "normalized_name": "7개로",
+        "region": "서울",
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null,
+        "direction": null,
+        "section": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     },
+     {
+      "event_ref": "28",
+      "event_name": "바로가기 마라톤",
+      "event_type": "MARATHON",
+      "event_status": "UNKNOWN",
+      "event_period": {
+       "start": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "end": {
+        "raw": null,
+        "date": null,
+        "time": null,
+        "timezone": "Asia/Seoul",
+        "basis": "unknown",
+        "assertion": "unknown",
+        "open_ended": null
+       },
+       "precision": "UNKNOWN",
+       "condition": null
+      },
+      "event_locations": [
+       {
+        "raw": "세계선",
+        "normalized_name": "세계선",
+        "region": "서울",
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       },
+       {
+        "raw": "바로",
+        "normalized_name": "바로",
+        "region": "서울",
+        "reference_id": null,
+        "derivation": "article_explicit",
+        "reference_source": null
+       }
+      ],
+      "impacts": [],
+      "evidence": [
+       {
+        "field_path": "/event",
+        "quote": "세계선수권대회 남자 스트리트에서도 은메달을 추가하며 국제 경 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "ed5354545f40f66a85c827b2",
+        "source_revision": "a7aba8a1f3ec5ecb31789ce1",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     }
+    ],
     "review_reasons": []
    }
   },
@@ -21888,7 +23028,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261127_0003885393",
       "published_at": "2026-11-30T18:56:23+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-03T01:57:32.545648+09:00",
+      "collected_at": "2026-12-03T20:11:25.878919+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22005,7 +23145,7 @@
      "source_revision": "a8e35435f11fd10b35bac525",
      "published_at": "2026-11-30T18:56:23+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-03T01:57:32.545648+09:00"
+     "collected_at": "2026-12-03T20:11:25.878919+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22075,7 +23215,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261127_0003886873",
       "published_at": "2026-11-29T08:34:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-03T01:57:34.294409+09:00",
+      "collected_at": "2026-12-03T20:11:27.758816+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22195,7 +23335,7 @@
      "source_revision": "3d6cddfe7b61c7cab40a77fc",
      "published_at": "2026-11-29T08:34:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-03T01:57:34.294409+09:00"
+     "collected_at": "2026-12-03T20:11:27.758816+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22236,10 +23376,10 @@
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.newsis.com/view/NISX20261202_0003892695",
-      "published_at": "2026-12-02T21:08:24+09:00",
+      "source_url": "https://www.newsis.com/view/NISX20261203_0003894239",
+      "published_at": "2026-12-03T19:46:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-03T01:57:36.555861+09:00",
+      "collected_at": "2026-12-03T20:11:30.843832+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22247,7 +23387,7 @@
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_id": "dec01b7eac3521fc22267f46",
         "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
@@ -22257,7 +23397,7 @@
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_id": "dec01b7eac3521fc22267f46",
         "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
@@ -22267,7 +23407,7 @@
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_id": "dec01b7eac3521fc22267f46",
         "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
@@ -22277,7 +23417,7 @@
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_id": "dec01b7eac3521fc22267f46",
         "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
@@ -22287,7 +23427,7 @@
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_id": "dec01b7eac3521fc22267f46",
         "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
@@ -22297,7 +23437,7 @@
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_id": "dec01b7eac3521fc22267f46",
         "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
@@ -22307,7 +23447,7 @@
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_id": "dec01b7eac3521fc22267f46",
         "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
@@ -22317,7 +23457,7 @@
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_id": "dec01b7eac3521fc22267f46",
         "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
@@ -22327,7 +23467,7 @@
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_id": "dec01b7eac3521fc22267f46",
         "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
@@ -22337,7 +23477,7 @@
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_id": "dec01b7eac3521fc22267f46",
         "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        }
@@ -22351,12 +23491,173 @@
     "article_relevance": "unrelated",
     "processing_status": "success",
     "source": {
-     "source_id": "60236d0f9d5d1378e2ee7f9a",
-     "source_url": "https://www.newsis.com/view/NISX20261202_0003892695",
+     "source_id": "dec01b7eac3521fc22267f46",
+     "source_url": "https://www.newsis.com/view/NISX20261203_0003894239",
      "source_revision": "96b2eacd9bcf918b7329dc0b",
-     "published_at": "2026-12-02T21:08:24+09:00",
+     "published_at": "2026-12-03T19:46:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-03T01:57:36.555861+09:00"
+     "collected_at": "2026-12-03T20:11:30.843832+09:00"
+    },
+    "events": [],
+    "review_reasons": []
+   }
+  },
+  {
+   "strikes": [
+    {
+     "article_relevance": "unrelated",
+     "transport_mode": "unknown",
+     "affected_regions": [],
+     "affected_routes": [],
+     "start": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "end": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "strike_status": {
+      "value": "unknown",
+      "conditions": [],
+      "scope_raw": null,
+      "effective_at": null
+     },
+     "service_status": [],
+     "normal_service_exceptions": [],
+     "alternative_services": [],
+     "evidence_and_timestamps": {
+      "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
+      "published_at": null,
+      "updated_at": null,
+      "collected_at": "2026-12-03T20:11:34.433440+09:00",
+      "field_evidence": [
+       {
+        "field_path": "/article_relevance",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/transport_mode",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_regions",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_routes",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/strike_status",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/service_status",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/normal_service_exceptions",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/alternative_services",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/start",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       },
+       {
+        "field_path": "/end",
+        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "1ed2d72d8320b796742279fa",
+        "source_revision": "57bde12436337e305cf6b1eb",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     }
+    }
+   ],
+   "events": {
+    "schema_version": "1.0",
+    "article_relevance": "unrelated",
+    "processing_status": "success",
+    "source": {
+     "source_id": "1ed2d72d8320b796742279fa",
+     "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
+     "source_revision": "57bde12436337e305cf6b1eb",
+     "published_at": null,
+     "updated_at": null,
+     "collected_at": "2026-12-03T20:11:34.433440+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22402,7 +23703,7 @@
       "source_url": "https://www.hankyung.com/article/2026112500296",
       "published_at": "2026-11-26T06:30:02+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-03T01:57:38.974252+09:00",
+      "collected_at": "2026-12-03T20:11:34.566823+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22519,647 +23820,9 @@
      "source_revision": "cea61335cc59b0fc95c3cb16",
      "published_at": "2026-11-26T06:30:02+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-03T01:57:38.974252+09:00"
+     "collected_at": "2026-12-03T20:11:34.566823+09:00"
     },
     "events": [],
-    "review_reasons": []
-   }
-  },
-  {
-   "strikes": [
-    {
-     "article_relevance": "unrelated",
-     "transport_mode": "unknown",
-     "affected_regions": [],
-     "affected_routes": [],
-     "start": {
-      "raw": null,
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": null
-     },
-     "end": {
-      "raw": null,
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": null
-     },
-     "strike_status": {
-      "value": "unknown",
-      "conditions": [
-       "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시"
-      ],
-      "scope_raw": null,
-      "effective_at": null
-     },
-     "service_status": [],
-     "normal_service_exceptions": [],
-     "alternative_services": [],
-     "evidence_and_timestamps": {
-      "source_url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500043?wlog_tag3=naver",
-      "published_at": "2026-12-02T09:38:15+09:00",
-      "updated_at": "2026-12-02T09:38:15+09:00",
-      "collected_at": "2026-12-03T01:57:40.786648+09:00",
-      "field_evidence": [
-       {
-        "field_path": "/article_relevance",
-        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       },
-       {
-        "field_path": "/transport_mode",
-        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_regions",
-        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_routes",
-        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       },
-       {
-        "field_path": "/strike_status",
-        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       },
-       {
-        "field_path": "/service_status",
-        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       },
-       {
-        "field_path": "/normal_service_exceptions",
-        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       },
-       {
-        "field_path": "/alternative_services",
-        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       },
-       {
-        "field_path": "/start",
-        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       },
-       {
-        "field_path": "/end",
-        "quote": "“주말마다 길 그만 막아” 마라톤 불만에…“새벽 2시에 뛰자” 션·황영조, 작심 발언 [이슈픽] 김민지 기자 입력 2026-12-02 09:38 수정 2026-12-02 09:38 기사 읽어주기 다시듣기 글씨 크기 조절 글자크기 설정 닫기 글자크기 설정 시 다른 기사의 본문도\r\n                      동일하게 적용 됩니다. 가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다. 황영조는 교통 통제가 잘못됐다며 새벽 2시에 뛰는 방식도 언급했고, 션은 시민과 공생하는 운영이 필요하다고 말했다. 도심 마라톤 증가에 시민 불편 확산 지적 황영조, 교통 통제 방식과 운영 개선 주장 션, 시민 참여와 공생 필요성 강조 이미지 확대 닫기 이미지 확대 보기 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. 1일 ‘션과 함께’ 유튜브 채널에는 “‘우리 같은 사람들이 말해야 해요!’ 도심 마라톤 대회 소신발언하는 황영조＆션”이라는 제목의 영상이 공개됐다. 영상에서 션은 1992년 바르셀로나 올림픽 마라톤 금메달리스트 황영조와 함께 다양한 이야기를 나눴다. 션이 “뛴 대회 중 어디가 가장 기억에 남느냐”고 묻자 황영조는 세계적인 대회 ‘미국 보스턴 마라톤’을 꼽았다. 그는 “보스턴 마라톤은 보스턴의 축제”라면서 “대회에 안 나가는 사람은 주로에 나와 응원을 한다. ‘나는 비록 뛰지 못하지만 마음만큼 함께 뛴다’는 의미다. 축제가 된 것”이라고 말했다. 보스턴 마라톤에 참가한 적이 있다는 션은 “뛰면서 느꼈는데 본인 집 앞에 주로가 있으면 나와서 응원을 하더라”며 “마지막 주자가 지나갈 때까지 응원한다. 바나나 같은 먹을거리도 준다”고 설명했다. 그러면서 션은 “시민들이 호응해 주고 참여하는 이유 중 하나가 경제 효과인 것 같다”며 “뉴욕, 시카고 마라톤은 9000억원에서 1조원의 경제 효과가 있다고 한다”고 말했다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션이 미국 보스턴 마라톤 대회에 참가한 모습. ‘션과 함께’ 유튜브 채널 션의 말에 황영조는 “도시가 러너들을 품어줘야 하는데 우리나라는 그 정도까진 안 된다”고 지적했다. 그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다. 제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다. 너무 자주 교통을 막는다”고 공감했다. 황영조도 “지금 서울에 있는 대회를 없애야 된다는데, 교통 통제는 잘못됐다고 본다”며 “동남아 대회처럼 새벽 2시에 뛰어야 한다. 사람들이 움직이기 전에, 새벽 6시 전에 대회와 통제를 끝내야 한다”고 의견을 냈다. 그러면서 “주말에도 일하러 가는 사람이 있는데 왜 불편을 주나. 잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다. 도로를 통제한다는 건 문제가 있다”고 쓴소리를 가했다. 션은 “결국은 시민들이 함께 참여해줘야 마라톤이 축제로 자리 잡을 수 있다. 그렇지 않으면 축제 분위기를 만들기 어렵다”며 “안 뛰시는 분들에게 불편을 안 드리는 방향으로 가야 한다. 러닝도 시민과 공생해야 마라톤이 축제가 될 수 있을 것 같다”고 덧붙였다. 이미지 확대 닫기 이미지 확대 보기 연예계 대표 러너 가수 션과 올림픽 마라톤 금메달리스트 황영조가 최근 도심 마라톤 대회로 인한 시민 불편이 늘고 있는 상황에 대해 일침을 가했다. ‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다. 국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다. 문제는 마라톤 대회 탓에 도로가 통제되면서 그 불편을 고스란히 시민들이 겪고 있다는 점이다. 대규모 도로 통제를 수반하는 마라톤 대회는 2024년 16건에서 2025년 31건, 올해 37건으로 증가했다. 이로 인해 서울 시내버스 노선을 우회한 사례는 2024년 666건에서 2025년 1446건으로 두 배 증가했으며, 올해도 6월까지 801건에 달했다. 논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다. 서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다. 출발 시간을 오전 7시 30분 이전으로 앞당기고 장소별 참가 인원 상한도 설정했다. 그러나 중앙정부가 후원하는 대회가 지난해 1개에서 올해 23개로 늘면서 올해 대규모 교통 통제 횟수가 30차례를 넘어섰다고 오시장은 설명했다. 이준형 서울시의회 기획경제위원장 “현장의 목소리 담아 서울 사회연대경제 정책 새롭게 정립 필요” 이준형 서울시의회 기획경제위원장(더불어민주당, 강동3)은 지난 1일 (사)한국마이크로크레디트 신나는조합, 칼폴라니사회경제연구소 협동조합 아시아지부와 공동 주관으로 ‘만나자, 서울 사회연대경제 – 기본법 시대, 서울의 정책 전환’ 토론회를 개최했다.\n지난 8월 사회연대경제기본법의 국회 통과를 계기로 지난 15년간 이어진 서울시 사회연대경제 정책의 명암을 짚어보고, 바뀐 제도 환경에 걸맞은 정책과 지원체계의 나아갈 길을 찾기 위해 이번 토론회가 열렸다.\n 사회는 이희동 서울시의원이 맡았으며 학교협동조합과 사회주택, 에너지협동조합 등 분야별 현장 사례 발표를 시작으로 정책 발전 방향 주제 발표와 조례 개정, 중간지원조직의 역할 등을 다룬 토론 순으로 이어졌다.\n현장 사례 발표에 나선 장이수 전국학교사회적협동조합협의회 상임이사는 학교협동조합이 학생들의 민주적 의사결정과 협력적 문제해결 역량을 키우는 교육 토대라고 짚으며, 서울시와 서울시교육청 간 협력을 통한 안정적 지원체계 구축과 생애주기별 사회연대경제 교육 확대를 주문했다.\n이어 이한솔 한국사회주택협회 이사장은 주거 안정을 넘어 돌봄과 환경 등 여러 사회적 가치를 구현하는 사회주택의 가치와 확장성을 강조했고, 서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다. 김민지 기자 Copyright ⓒ 서울신문 All rights reserved. 무단 전재-재배포, AI 학습 및 활용 금지 [ 내안의 AI 본성 분석 : UNMASK ] \"기사를 읽는 동안 깨어난 당신의 숨겨진 페르소나를 AI가 스캔합니다.\" 기사 반응 MBTI 확인 Q. 기사를 끝까지 읽으셨나요? 이제 AI 퀴즈로 기사의 핵심 내용을 점검해보세요. 황영조가 제안한 마라톤 대회 개최 시간은? 새벽 2시 오전 7시",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     }
-    }
-   ],
-   "events": {
-    "schema_version": "1.0",
-    "article_relevance": "related",
-    "processing_status": "partial",
-    "source": {
-     "source_id": "ed5354545f40f66a85c827b2",
-     "source_url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500043?wlog_tag3=naver",
-     "source_revision": "862172bfcbd6660b73d955b7",
-     "published_at": "2026-12-02T09:38:15+09:00",
-     "updated_at": "2026-12-02T09:38:15+09:00",
-     "collected_at": "2026-12-03T01:57:40.786648+09:00"
-    },
-    "events": [
-     {
-      "event_ref": "1",
-      "event_name": "도심 마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [
-       {
-        "raw": "네이버블로",
-        "normalized_name": "네이버블로",
-        "region": null,
-        "reference_id": null,
-        "derivation": "article_explicit",
-        "reference_source": null
-       },
-       {
-        "raw": "증가로",
-        "normalized_name": "증가로",
-        "region": null,
-        "reference_id": null,
-        "derivation": "article_explicit",
-        "reference_source": null
-       }
-      ],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "가 가 가 가 가 프린트 공유하기 공유 닫기 페이스북 네이버블로그 엑스 카카오톡 밴드 https://www.seoul.co.kr/news/society/2026/12/02/20261202500043 URL 복사 댓글 0 구글에서 서울신문 먼저 보기 세줄 요약 션과 황영조가 최근 도심 마라톤 대회 증가로 시민 불편이 커졌다고 지적했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     },
-     {
-      "event_ref": "13",
-      "event_name": "하는데 마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [
-       {
-        "raw": "서울",
-        "normalized_name": "서울",
-        "region": "서울",
-        "reference_id": null,
-        "derivation": "article_explicit",
-        "reference_source": null
-       }
-      ],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "그는 “(시민이) 차나 버스를 타고 이동해야 하는데 마라톤 때문에 길이 갑자기 막히는 일이 벌어진다”며 “(션이) 세계 10대 마라톤에 서울 국제마라톤이 들어갔으면 좋겠다고 했는데, 이런 문화에서는 10대는커녕 20대에도 못 들어간다”고 비판했다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     },
-     {
-      "event_ref": "14",
-      "event_name": "마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "제작진이 “(서울에) 마라톤이 잦다”고 언급하자 션은 “그렇다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": [
-       "EVENT_IDENTITY_REQUIRES_REVIEW"
-      ]
-     },
-     {
-      "event_ref": "15",
-      "event_name": "근교에 마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [
-       {
-        "raw": "서울",
-        "normalized_name": "서울",
-        "region": "서울",
-        "reference_id": null,
-        "derivation": "article_explicit",
-        "reference_source": null
-       }
-      ],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "잘못된 거다”라며 “서울 근교에 마라톤 코스를 만들어서 뛰든지, 불편을 준 만큼 시민들에게 보상을 하든지 해야 한다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     },
-     {
-      "event_ref": "22",
-      "event_name": "한복판에서 마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [
-       {
-        "raw": "전국적으로",
-        "normalized_name": "전국적으로",
-        "region": null,
-        "reference_id": null,
-        "derivation": "article_explicit",
-        "reference_source": null,
-        "direction": null,
-        "section": null
-       }
-      ],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "‘션과 함께’ 유튜브 채널 최근 전국적으로 러닝 열풍이 불면서 서울을 비롯한 도심 한복판에서 마라톤 대회가 우후죽순 열리고 있다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     },
-     {
-      "event_ref": "23",
-      "event_name": "승인한 마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [
-       {
-        "raw": "서울시로",
-        "normalized_name": "서울시로",
-        "region": null,
-        "reference_id": null,
-        "derivation": "article_explicit",
-        "reference_source": null
-       },
-       {
-        "raw": "117건으로",
-        "normalized_name": "117건으로",
-        "region": null,
-        "reference_id": null,
-        "derivation": "article_explicit",
-        "reference_source": null
-       }
-      ],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "국회 행정안전위원회 소속 이상식 더불어민주당 의원이 서울시로부터 제출받은 자료에 따르면 서울시가 출발·도착지 장소 사용을 승인한 마라톤 대회는 2024년 53건에서 2025년 94건, 2026년 117건으로 2년 사이 두 배 이상 늘었다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     },
-     {
-      "event_ref": "26",
-      "event_name": "내년 마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "논란이 이어지자 오세훈 서울시장은 지난달 2일 페이스북을 통해 내년 마라톤 대회의 코스와 일정을 원점에서 다시 협의하겠다고 밝혔다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     },
-     {
-      "event_ref": "27",
-      "event_name": "초 마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [
-       {
-        "raw": "7개로",
-        "normalized_name": "7개로",
-        "region": "서울",
-        "reference_id": null,
-        "derivation": "article_explicit",
-        "reference_source": null,
-        "direction": null,
-        "section": null
-       }
-      ],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "서울시는 올해 초 마라톤 가이드라인을 마련해 시 후원 대회를 지난해 15개에서 올해 7개로 절반 이상 줄였다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     },
-     {
-      "event_ref": "28",
-      "event_name": "바로가기 마라톤",
-      "event_type": "MARATHON",
-      "event_status": "UNKNOWN",
-      "event_period": {
-       "start": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "end": {
-        "raw": null,
-        "date": null,
-        "time": null,
-        "timezone": "Asia/Seoul",
-        "basis": "unknown",
-        "assertion": "unknown",
-        "open_ended": null
-       },
-       "precision": "UNKNOWN",
-       "condition": null
-      },
-      "event_locations": [
-       {
-        "raw": "바로",
-        "normalized_name": "바로",
-        "region": "서울",
-        "reference_id": null,
-        "derivation": "article_explicit",
-        "reference_source": null,
-        "direction": null,
-        "section": null
-       }
-      ],
-      "impacts": [],
-      "evidence": [
-       {
-        "field_path": "/event",
-        "quote": "서울시의회 바로가기 마라톤 대회가 시민들의 건강 증진과 여가 활동에 기여하는 만큼, 대회 운영 과정에서 시민의 안전과 이동권을 함께 고려해야 한다는 지적이 나온다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "ed5354545f40f66a85c827b2",
-        "source_revision": "862172bfcbd6660b73d955b7",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": []
-     }
-    ],
     "review_reasons": []
    }
   }
@@ -23171,16 +23834,12 @@
    "status": "validation_failed"
   },
   {
+   "source_url": "https://www.yna.co.kr/view/AKR20261201176000063?input=1195m",
+   "status": "validation_failed"
+  },
+  {
    "source_url": "https://www.nocutnews.co.kr/news/6615527?utm_source=naver&utm_medium=article&utm_campaign=20261201174028",
    "status": "policy_unavailable"
-  },
-  {
-   "source_url": "https://www.nocutnews.co.kr/news/6615942?utm_source=naver&utm_medium=article&utm_campaign=20261202142538",
-   "status": "policy_unavailable"
-  },
-  {
-   "source_url": "https://www.seoul.co.kr/news/publicnews/seoul_local/place_seoul/2026/12/01/20261201021004?wlog_tag3=naver",
-   "status": "domain_blocked"
   }
  ]
 }
