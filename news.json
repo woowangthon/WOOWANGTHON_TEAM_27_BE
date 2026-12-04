@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:45:45.135216+09:00",
+ "generatedAt": "2026-12-04T19:51:37.812094+09:00",
  "windowDays": 14,
  "queries": [
   "버스 파업",
@@ -17,8 +17,18 @@
    "url": "https://www.ncloud.com/product/applicationService/naverApiHub"
   }
  ],
- "articles": 252,
+ "articles": 253,
  "searchResults": [
+  {
+   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261204175428Y1L",
+   "title": "서울버스 통상임금 기준 209시간…\"1인당 2,776만원 추가\"",
+   "query": "버스 파업"
+  },
+  {
+   "url": "https://www.mk.co.kr/article/12226383",
+   "title": "서울 시내버스 통상임금 첫 판결 …\"산정기준 月209시간\"",
+   "query": "버스 파업"
+  },
   {
    "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94048",
    "title": "서울 버스기사 1인 평균 2776만원 추가 지급",
@@ -55,13 +65,13 @@
    "query": "버스 파업"
   },
   {
-   "url": "http://www.iminju.net/news/articleView.html?idxno=173604",
-   "title": "서울 버스 통상임금 첫 판결…法 \"월 209시간 적용·121억 지급\"",
+   "url": "https://www.ppss.kr/news/articleView.html?idxno=324876",
+   "title": "한화오션 하청노조 \"원청, 임금·복지 교섭마저 거부\"…제9차 단체교섭...",
    "query": "버스 파업"
   },
   {
-   "url": "https://www.ppss.kr/news/articleView.html?idxno=324876",
-   "title": "한화오션 하청노조 \"원청, 임금·복지 교섭마저 거부\"…제9차 단체교섭...",
+   "url": "http://www.iminju.net/news/articleView.html?idxno=173604",
+   "title": "서울 버스 통상임금 첫 판결…法 \"월 209시간 적용·121억 지급\"",
    "query": "버스 파업"
   },
   {
@@ -260,14 +270,14 @@
    "query": "버스 파업"
   },
   {
-   "url": "https://www.dailian.co.kr/news/view/1720511/?sc=Naver",
-   "title": "파업은 봉합했지만 적자는 그대로…서울지하철의 반복되는 위기 [기자수...",
-   "query": "버스 파업"
+   "url": "https://www.news1.kr/realestate/general/6376840",
+   "title": "준법투쟁 마지막 날 광역전철 206대 지연…협상 불발 땐 10일 총파업",
+   "query": "지하철 파업"
   },
   {
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453181",
-   "title": "[Who Is ?] 유정훈 한국도로공사 사장",
-   "query": "버스 파업"
+   "url": "https://www.segye.com/newsView/20261204506431?OutUrl=naver",
+   "title": "지도 앱에서도 뜨는 ‘열차 지연’…장기 파업 현실화할까 [교통이 통하...",
+   "query": "지하철 파업"
   },
   {
    "url": "https://www.kukinews.com/article/view/kuk202612040076",
@@ -390,6 +400,16 @@
    "query": "지하철 파업"
   },
   {
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453181",
+   "title": "[Who Is ?] 유정훈 한국도로공사 사장",
+   "query": "지하철 파업"
+  },
+  {
+   "url": "https://www.dailian.co.kr/news/view/1720511/?sc=Naver",
+   "title": "파업은 봉합했지만 적자는 그대로…서울지하철의 반복되는 위기 [기자수...",
+   "query": "지하철 파업"
+  },
+  {
    "url": "https://www.chosun.com/national/transport-environment/2026/11/30/CGPDU7UTYNBVLHG5VBIELVDTVQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
    "title": "본격 파업 전인데… 열차 곳곳 30분 넘게 지연",
    "query": "지하철 파업"
@@ -440,14 +460,39 @@
    "query": "지하철 파업"
   },
   {
-   "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=338780",
-   "title": "한겨레, \"최민희 중징계 '당내 내전'으로 이어져선 안돼\"",
-   "query": "지하철 파업"
+   "url": "https://imnews.imbc.com/news/2026/society/article/6871056_36918.html",
+   "title": "철도노조 준법투쟁 마무리‥협상 불발 시 10일부터 총파업",
+   "query": "철도 파업"
   },
   {
-   "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=41934",
-   "title": "[위클립] 11월 4주",
-   "query": "지하철 파업"
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450304.html",
+   "title": "철도노조 준법투쟁에 전철 206대 지연 … 10일 무기한 총파업 예고",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261204_0003895306",
+   "title": "철도노조 투쟁 마지막 날, 광역전철 206대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730464&ref=A",
+   "title": "철도노조 ‘준법투쟁’ 끝났지만…10일부터 ‘총파업’ 예고",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.joongang.co.kr/article/25484731",
+   "title": "수도권 전철 206대, 20분 이상 지연…“10일 무기한 총파업 돌입”",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261204151300063?input=1195m",
+   "title": "철도노조 '준법투쟁' 마지막날 광역전철 206대 20분 이상 지연",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.hani.co.kr/arti/society/labor/1290599.html",
+   "title": "철도노조 ‘준법투쟁’ 오늘까지…8일 교섭 결렬 땐 10일 총파업 예고",
+   "query": "철도 파업"
   },
   {
    "url": "https://biz.sbs.co.kr/article_hub/20000350904?division=NAVER",
@@ -580,49 +625,24 @@
    "query": "철도 파업"
   },
   {
-   "url": "https://www.yna.co.kr/view/AKR20261202171200063?input=1195m",
-   "title": "철도노조 '준법투쟁' 7일차…광역전철 246대 20분 이상 지연",
-   "query": "철도 파업"
-  },
-  {
    "url": "https://www.newsis.com/view/NISX20261202_0003892695",
    "title": "철도노조 투쟁 7일째, 수도권 전철 246대 20분 이상 지연",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "https://www.news2day.co.kr/article/20261202500267",
    "title": "[JOB談] 철도 준법투쟁에 민영화 찬반 격돌...출근길 지연 불만 확산",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500269?wlog_tag3=naver",
-   "title": "철도노조 쟁의 7일째, 광역전철 246대 20분 이상 지연",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "https://news.tf.co.kr/read/national/2396172.htm",
    "title": "철도노조 순천지구, 3일 순천역서 야간총회…10일 총파업 예고",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "https://www.fnnews.com/news/202612021313520866",
    "title": "\"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편...",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.newsis.com/view/NISX20261202_0003892380",
-   "title": "\"열차 두 대 보내도 못 타\"…철도노조 준법투쟁에 시민 불편[르포]",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://h21.hani.co.kr/arti/politics/politics_general/60224.html",
-   "title": "왜 미얀마 팬들은 엑소 수호 공연 취소를 요구하나",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://www.edaily.co.kr/News/Read?newsId=03165206645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "title": "3기 신도시 입주 지연되나…LH 총파업 예고에도 손놓은 정부",
-   "query": "철도 파업"
+   "query": "파업 예고 운행"
   },
   {
    "url": "https://www.munhwa.com/article/11635695?ref=naver",
@@ -692,21 +712,6 @@
   {
    "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308201",
    "title": "[구교훈의 팩트 폭격] 국민혈세 퍼붓는 서울시 버스 준공영제, 이대로 ...",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2317208",
-   "title": "철도노조 준법투쟁 계속…열차 이용객 불편 이어져",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.imaeil.com/page/view/2026112609475408606",
-   "title": "[고속철도 통합 3개월, 서비스 질 하락] 열차도 승객도 늘었지만…경부...",
-   "query": "파업 예고 운행"
-  },
-  {
-   "url": "https://www.kbmaeil.com/article/20261129500231",
-   "title": "철도 총파업 예고…TK 광역 출퇴근·연말 교통 차질 우려",
    "query": "파업 예고 운행"
   },
   {
@@ -823,6 +828,16 @@
    "url": "https://www.edaily.co.kr/News/Read?newsId=01200486645648016&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "title": "서울 아침 '영하 5도'…주말 마라톤·집회에 곳곳 교통통제[사회in]",
    "query": "집회 교통 통제"
+  },
+  {
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122785",
+   "title": "[라이브 인 서울] 서울 도심 마라톤 대회 내년에 확 줄인다...교통 불편...",
+   "query": "마라톤 도로 통제"
+  },
+  {
+   "url": "http://www.djtimes.co.kr/news/articleView.html?idxno=114524",
+   "title": "[기고] 힘없는 시민에게 엄격한 잣대, 권력 앞에서는 왜 관대한가",
+   "query": "마라톤 도로 통제"
   },
   {
    "url": "http://www.dailypop.kr/news/articleView.html?idxno=105391",
@@ -1050,28 +1065,18 @@
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.smartbizn.com/news/articleView.html?idxno=161438",
-   "title": "주말마다 서울 도심 막는 마라톤, 14개서 내년 8개로 줄인다···교통혼...",
-   "query": "마라톤 도로 통제"
-  },
-  {
    "url": "https://news.ifm.kr/news/articleView.html?idxno=486311",
    "title": "주말마다 멈춰선 서울 도심…서울시, 마라톤 대회 14개서 8개로 줄인다",
    "query": "마라톤 도로 통제"
   },
   {
+   "url": "https://www.smartbizn.com/news/articleView.html?idxno=161438",
+   "title": "주말마다 서울 도심 막는 마라톤, 14개서 내년 8개로 줄인다···교통혼...",
+   "query": "마라톤 도로 통제"
+  },
+  {
    "url": "https://www.insight.co.kr/news/584658",
    "title": "\"주말마다 도로 막혀 불편\"... 서울 도심 마라톤, 14개서 8개로 제한",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "https://www.nongmin.com/article/20261203500260",
-   "title": "결국 마라톤대회 줄인다…서울시 “도심 출발 연간 8개로 제한”",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "https://www.dt.co.kr/article/12098773?ref=naver",
-   "title": "주말 도심 ‘민폐 마라톤’ 대폭 규제… 서울시, 대회 14→8개 감축",
    "query": "마라톤 도로 통제"
   },
   {
@@ -1282,18 +1287,36 @@
  ],
  "strikes": [
   {
-   "id": "77b85bc5e7a61633",
+   "id": "6b958887c3d5fe81",
+   "mode": "rail",
+   "operator": "코레일",
+   "regions": [
+    "전국",
+    "수도권"
+   ],
+   "status": "conditional",
+   "quote": "추가 협상이 불발될 경우 오는 10일부터 총파업에 돌입할 방침",
+   "start": "2026-12-10",
+   "dateQuote": "오는 10일",
+   "articleTitle": "철도노조 준법투쟁 마무리‥협상 불발 시 10일부터 총파업",
+   "url": "https://imnews.imbc.com/news/2026/society/article/6871056_36918.html",
+   "publishedAt": "2026-12-04T18:28:00.000",
+   "sourceCount": 6,
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "id": "085214a43ea43bea",
    "mode": "bus",
    "operator": "서울 시내버스",
    "regions": [
     "서울"
    ],
    "status": "historical",
-   "quote": "올해 1월 파업 국면에서",
-   "articleTitle": "서울 버스기사 1인 평균 2776만원 추가 지급",
-   "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94048",
-   "publishedAt": "2026-12-04T15:54:00.000",
-   "sourceCount": 8,
+   "quote": "지난 9월 간신히 파업 위기를 넘겼던",
+   "articleTitle": "서울버스 통상임금 기준 209시간…\"1인당 2,776만원 추가\"",
+   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261204175428Y1L",
+   "publishedAt": "2026-12-04T17:55:00.000",
+   "sourceCount": 10,
    "model": "gemini-3.5-flash-lite"
   },
   {
@@ -1325,7 +1348,7 @@
    "articleTitle": "‘통합’ KTX, 지연 속출에 파업 예고까지",
    "url": "https://www.munhwa.com/article/11635695?ref=naver",
    "publishedAt": "2026-12-02T11:58:00.000",
-   "sourceCount": 5,
+   "sourceCount": 4,
    "model": "gemini-3.5-flash-lite"
   },
   {
@@ -1356,23 +1379,6 @@
    "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771202",
    "publishedAt": "2026-12-01T10:20:00.000",
    "sourceCount": 6,
-   "model": "gemini-3.5-flash-lite"
-  },
-  {
-   "id": "c8c3cda7f836b90d",
-   "mode": "rail",
-   "operator": "코레일",
-   "regions": [
-    "전국"
-   ],
-   "status": "conditional",
-   "quote": "요구가 받아들여지지 않으면 12월 10일 오전 9시부터 무기한 총파업에 들어가겠다고 예고했다",
-   "start": "2026-12-10",
-   "dateQuote": "오는 10일",
-   "articleTitle": "철도노조 안전운행 투쟁 12월 4일까지…10일 파업 예고",
-   "url": "https://www.vegannews.co.kr/news/article.html?no=414106",
-   "publishedAt": "2026-11-30T22:48:00.000",
-   "sourceCount": 4,
    "model": "gemini-3.5-flash-lite"
   },
   {
@@ -20836,199 +20842,6 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-12-02T15:43:24.077146+09:00",
-   "conflict": false,
-   "demo": false,
-   "disruption_confirmed": false,
-   "event_id": "87e0aada9f08a07cdf70f2ca",
-   "event_name": "철도노조",
-   "evidence": [
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/article_relevance",
-     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-     "reference_source": null,
-     "source_id": "6b41d8222e115e5bd0f94a49",
-     "source_part": "body",
-     "source_revision": "f2da134df8319c109693697f"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/transport_mode",
-     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-     "reference_source": null,
-     "source_id": "6b41d8222e115e5bd0f94a49",
-     "source_part": "body",
-     "source_revision": "f2da134df8319c109693697f"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/affected_regions",
-     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-     "reference_source": null,
-     "source_id": "6b41d8222e115e5bd0f94a49",
-     "source_part": "body",
-     "source_revision": "f2da134df8319c109693697f"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/affected_routes",
-     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-     "reference_source": null,
-     "source_id": "6b41d8222e115e5bd0f94a49",
-     "source_part": "body",
-     "source_revision": "f2da134df8319c109693697f"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/strike_status",
-     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-     "reference_source": null,
-     "source_id": "6b41d8222e115e5bd0f94a49",
-     "source_part": "body",
-     "source_revision": "f2da134df8319c109693697f"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/service_status",
-     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-     "reference_source": null,
-     "source_id": "6b41d8222e115e5bd0f94a49",
-     "source_part": "body",
-     "source_revision": "f2da134df8319c109693697f"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/normal_service_exceptions",
-     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-     "reference_source": null,
-     "source_id": "6b41d8222e115e5bd0f94a49",
-     "source_part": "body",
-     "source_revision": "f2da134df8319c109693697f"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/alternative_services",
-     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-     "reference_source": null,
-     "source_id": "6b41d8222e115e5bd0f94a49",
-     "source_part": "body",
-     "source_revision": "f2da134df8319c109693697f"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/start",
-     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-     "reference_source": null,
-     "source_id": "6b41d8222e115e5bd0f94a49",
-     "source_part": "body",
-     "source_revision": "f2da134df8319c109693697f"
-    },
-    {
-     "derivation": "explicit",
-     "effective_at": null,
-     "field_path": "/end",
-     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
-     "reference_source": null,
-     "source_id": "6b41d8222e115e5bd0f94a49",
-     "source_part": "body",
-     "source_revision": "f2da134df8319c109693697f"
-    }
-   ],
-   "exceptions": [],
-   "id": "9f41d0e416cb5b789981cfdc",
-   "modes": [
-    "rail"
-   ],
-   "period": {
-    "condition": null,
-    "end": {
-     "assertion": "planned",
-     "basis": "explicit",
-     "date": "2026-12-02",
-     "open_ended": true,
-     "raw": "무기한",
-     "time": "15:29",
-     "timezone": "Asia/Seoul"
-    },
-    "precision": "PARTIAL",
-    "start": {
-     "assertion": "planned",
-     "basis": "explicit",
-     "date": "2026-12-02",
-     "open_ended": null,
-     "raw": "2026.12.02 15:19",
-     "time": "15:19",
-     "timezone": "Asia/Seoul"
-    }
-   },
-   "published_at": "2026-12-02T15:19:11+09:00",
-   "review_reasons": [
-    "UNSUPPORTED_OR_AMBIGUOUS_STATUS"
-   ],
-   "scope": [
-    {
-     "derivation": "article_explicit",
-     "normalized_name": "2번",
-     "raw": "2번",
-     "reference_id": null,
-     "reference_source": null,
-     "region": null
-    },
-    {
-     "derivation": "article_explicit",
-     "normalized_name": "서울역",
-     "raw": "서울역",
-     "reference_id": null,
-     "reference_source": null,
-     "region": null
-    },
-    {
-     "derivation": "article_explicit",
-     "normalized_name": "4호선",
-     "raw": "4호선",
-     "reference_id": null,
-     "reference_source": null,
-     "region": null
-    },
-    {
-     "derivation": "article_explicit",
-     "normalized_name": "광역",
-     "raw": "광역",
-     "reference_id": null,
-     "reference_source": null,
-     "region": null
-    },
-    {
-     "derivation": "article_explicit",
-     "normalized_name": "개선",
-     "raw": "개선",
-     "reference_id": null,
-     "reference_source": null,
-     "region": null
-    }
-   ],
-   "service_status": [],
-   "source_url": "https://www.fnnews.com/news/202612021313520866",
-   "status": "UNKNOWN",
-   "status_effective_at": null,
-   "strike_status": "unknown",
-   "type": "STRIKE",
-   "updated_at": "2026-12-02T15:29:52+09:00",
-   "version": 1,
-   "body_verified": true
-  },
-  {
-   "assertion": "planned",
    "checked_at": "2026-12-04T06:12:57.288882+09:00",
    "conflict": false,
    "demo": false,
@@ -21361,7 +21174,171 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-12-04T16:45:39.090782+09:00",
+   "checked_at": "2026-12-04T16:45:40.525666+09:00",
+   "conflict": false,
+   "demo": false,
+   "disruption_confirmed": false,
+   "event_id": "fcaaf6b42c4e4bee2faf15ec",
+   "event_name": "철도노조",
+   "evidence": [
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/article_relevance",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/transport_mode",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/affected_regions",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/affected_routes",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/strike_status",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/service_status",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/normal_service_exceptions",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/alternative_services",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/start",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    },
+    {
+     "derivation": "explicit",
+     "effective_at": null,
+     "field_path": "/end",
+     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "reference_source": null,
+     "source_id": "cd25490148ac1d956eccf97f",
+     "source_part": "body",
+     "source_revision": "0de52f55994a77b76204ab04"
+    }
+   ],
+   "exceptions": [],
+   "id": "4a049cb798441b3ecd72659e",
+   "modes": [
+    "rail"
+   ],
+   "period": {
+    "condition": null,
+    "end": {
+     "assertion": "unknown",
+     "basis": "unknown",
+     "date": null,
+     "open_ended": true,
+     "raw": "무기한",
+     "time": null,
+     "timezone": "Asia/Seoul"
+    },
+    "precision": "PARTIAL",
+    "start": {
+     "assertion": "planned",
+     "basis": "explicit",
+     "date": null,
+     "open_ended": null,
+     "raw": "오전 9시",
+     "time": "09:00",
+     "timezone": "Asia/Seoul"
+    }
+   },
+   "published_at": "2026-12-03T18:45:28+09:00",
+   "review_reasons": [
+    "UNSUPPORTED_OR_AMBIGUOUS_STATUS",
+    "DATE_UNCONFIRMED"
+   ],
+   "scope": [
+    {
+     "derivation": "article_explicit",
+     "direction": null,
+     "normalized_name": "대전역",
+     "raw": "대전역",
+     "reference_id": null,
+     "reference_source": null,
+     "region": null,
+     "section": null
+    }
+   ],
+   "service_status": [],
+   "source_url": "https://www.yna.co.kr/view/AKR20261203186700063?input=1195m",
+   "status": "UNKNOWN",
+   "status_effective_at": null,
+   "strike_status": "unknown",
+   "type": "STRIKE",
+   "updated_at": "2026-12-03T18:45:28+09:00",
+   "version": 1,
+   "body_verified": true
+  },
+  {
+   "assertion": "planned",
+   "checked_at": "2026-12-04T19:51:30.730206+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
@@ -21530,165 +21507,194 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-12-04T16:45:40.525666+09:00",
+   "checked_at": "2026-12-04T19:51:34.962035+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
-   "event_id": "fcaaf6b42c4e4bee2faf15ec",
+   "event_id": "87e0aada9f08a07cdf70f2ca",
    "event_name": "철도노조",
    "evidence": [
     {
      "derivation": "explicit",
      "effective_at": null,
      "field_path": "/article_relevance",
-     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
      "reference_source": null,
-     "source_id": "cd25490148ac1d956eccf97f",
+     "source_id": "6b41d8222e115e5bd0f94a49",
      "source_part": "body",
-     "source_revision": "0de52f55994a77b76204ab04"
+     "source_revision": "f2da134df8319c109693697f"
     },
     {
      "derivation": "explicit",
      "effective_at": null,
      "field_path": "/transport_mode",
-     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
      "reference_source": null,
-     "source_id": "cd25490148ac1d956eccf97f",
+     "source_id": "6b41d8222e115e5bd0f94a49",
      "source_part": "body",
-     "source_revision": "0de52f55994a77b76204ab04"
+     "source_revision": "f2da134df8319c109693697f"
     },
     {
      "derivation": "explicit",
      "effective_at": null,
      "field_path": "/affected_regions",
-     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
      "reference_source": null,
-     "source_id": "cd25490148ac1d956eccf97f",
+     "source_id": "6b41d8222e115e5bd0f94a49",
      "source_part": "body",
-     "source_revision": "0de52f55994a77b76204ab04"
+     "source_revision": "f2da134df8319c109693697f"
     },
     {
      "derivation": "explicit",
      "effective_at": null,
      "field_path": "/affected_routes",
-     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
      "reference_source": null,
-     "source_id": "cd25490148ac1d956eccf97f",
+     "source_id": "6b41d8222e115e5bd0f94a49",
      "source_part": "body",
-     "source_revision": "0de52f55994a77b76204ab04"
+     "source_revision": "f2da134df8319c109693697f"
     },
     {
      "derivation": "explicit",
      "effective_at": null,
      "field_path": "/strike_status",
-     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
      "reference_source": null,
-     "source_id": "cd25490148ac1d956eccf97f",
+     "source_id": "6b41d8222e115e5bd0f94a49",
      "source_part": "body",
-     "source_revision": "0de52f55994a77b76204ab04"
+     "source_revision": "f2da134df8319c109693697f"
     },
     {
      "derivation": "explicit",
      "effective_at": null,
      "field_path": "/service_status",
-     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
      "reference_source": null,
-     "source_id": "cd25490148ac1d956eccf97f",
+     "source_id": "6b41d8222e115e5bd0f94a49",
      "source_part": "body",
-     "source_revision": "0de52f55994a77b76204ab04"
+     "source_revision": "f2da134df8319c109693697f"
     },
     {
      "derivation": "explicit",
      "effective_at": null,
      "field_path": "/normal_service_exceptions",
-     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
      "reference_source": null,
-     "source_id": "cd25490148ac1d956eccf97f",
+     "source_id": "6b41d8222e115e5bd0f94a49",
      "source_part": "body",
-     "source_revision": "0de52f55994a77b76204ab04"
+     "source_revision": "f2da134df8319c109693697f"
     },
     {
      "derivation": "explicit",
      "effective_at": null,
      "field_path": "/alternative_services",
-     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
      "reference_source": null,
-     "source_id": "cd25490148ac1d956eccf97f",
+     "source_id": "6b41d8222e115e5bd0f94a49",
      "source_part": "body",
-     "source_revision": "0de52f55994a77b76204ab04"
+     "source_revision": "f2da134df8319c109693697f"
     },
     {
      "derivation": "explicit",
      "effective_at": null,
      "field_path": "/start",
-     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
      "reference_source": null,
-     "source_id": "cd25490148ac1d956eccf97f",
+     "source_id": "6b41d8222e115e5bd0f94a49",
      "source_part": "body",
-     "source_revision": "0de52f55994a77b76204ab04"
+     "source_revision": "f2da134df8319c109693697f"
     },
     {
      "derivation": "explicit",
      "effective_at": null,
      "field_path": "/end",
-     "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
+     "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
      "reference_source": null,
-     "source_id": "cd25490148ac1d956eccf97f",
+     "source_id": "6b41d8222e115e5bd0f94a49",
      "source_part": "body",
-     "source_revision": "0de52f55994a77b76204ab04"
+     "source_revision": "f2da134df8319c109693697f"
     }
    ],
    "exceptions": [],
-   "id": "4a049cb798441b3ecd72659e",
+   "id": "9f41d0e416cb5b789981cfdc",
    "modes": [
     "rail"
    ],
    "period": {
     "condition": null,
     "end": {
-     "assertion": "unknown",
-     "basis": "unknown",
-     "date": null,
+     "assertion": "planned",
+     "basis": "explicit",
+     "date": "2026-12-02",
      "open_ended": true,
      "raw": "무기한",
-     "time": null,
+     "time": "15:29",
      "timezone": "Asia/Seoul"
     },
     "precision": "PARTIAL",
     "start": {
      "assertion": "planned",
      "basis": "explicit",
-     "date": null,
+     "date": "2026-12-02",
      "open_ended": null,
-     "raw": "오전 9시",
-     "time": "09:00",
+     "raw": "2026.12.02 15:19",
+     "time": "15:19",
      "timezone": "Asia/Seoul"
     }
    },
-   "published_at": "2026-12-03T18:45:28+09:00",
+   "published_at": "2026-12-02T15:19:11+09:00",
    "review_reasons": [
-    "UNSUPPORTED_OR_AMBIGUOUS_STATUS",
-    "DATE_UNCONFIRMED"
+    "UNSUPPORTED_OR_AMBIGUOUS_STATUS"
    ],
    "scope": [
     {
      "derivation": "article_explicit",
-     "direction": null,
-     "normalized_name": "대전역",
-     "raw": "대전역",
+     "normalized_name": "2번",
+     "raw": "2번",
      "reference_id": null,
      "reference_source": null,
-     "region": null,
-     "section": null
+     "region": null
+    },
+    {
+     "derivation": "article_explicit",
+     "normalized_name": "서울역",
+     "raw": "서울역",
+     "reference_id": null,
+     "reference_source": null,
+     "region": null
+    },
+    {
+     "derivation": "article_explicit",
+     "normalized_name": "4호선",
+     "raw": "4호선",
+     "reference_id": null,
+     "reference_source": null,
+     "region": null
+    },
+    {
+     "derivation": "article_explicit",
+     "normalized_name": "광역",
+     "raw": "광역",
+     "reference_id": null,
+     "reference_source": null,
+     "region": null
+    },
+    {
+     "derivation": "article_explicit",
+     "normalized_name": "개선",
+     "raw": "개선",
+     "reference_id": null,
+     "reference_source": null,
+     "region": null
     }
    ],
    "service_status": [],
-   "source_url": "https://www.yna.co.kr/view/AKR20261203186700063?input=1195m",
+   "source_url": "https://www.fnnews.com/news/202612021313520866",
    "status": "UNKNOWN",
    "status_effective_at": null,
    "strike_status": "unknown",
    "type": "STRIKE",
-   "updated_at": "2026-12-03T18:45:28+09:00",
+   "updated_at": "2026-12-02T15:29:52+09:00",
    "version": 1,
    "body_verified": true
   }
@@ -21730,9 +21736,9 @@
      "alternative_services": [],
      "evidence_and_timestamps": {
       "source_url": "https://www.newsis.com/view/NISX20261204_0003896177",
-      "published_at": "2026-12-04T14:50:37+09:00",
+      "published_at": "2026-12-04T18:27:04+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-04T16:45:16.594286+09:00",
+      "collected_at": "2026-12-04T19:51:14.503046+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21847,9 +21853,9 @@
      "source_id": "2f5230dfc09958ed5d8e8237",
      "source_url": "https://www.newsis.com/view/NISX20261204_0003896177",
      "source_revision": "1b45632d6df8a337bf6ecc03",
-     "published_at": "2026-12-04T14:50:37+09:00",
+     "published_at": "2026-12-04T18:27:04+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-04T16:45:16.594286+09:00"
+     "collected_at": "2026-12-04T19:51:14.503046+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21895,7 +21901,7 @@
       "source_url": "https://www.fnnews.com/news/202612021830163359",
       "published_at": "2026-12-02T18:29:36+09:00",
       "updated_at": "2026-12-02T18:38:08+09:00",
-      "collected_at": "2026-12-04T16:45:19.528000+09:00",
+      "collected_at": "2026-12-04T19:51:17.222458+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22012,7 +22018,7 @@
      "source_revision": "0c1c63305ccd8ed1fb6591d2",
      "published_at": "2026-12-02T18:29:36+09:00",
      "updated_at": "2026-12-02T18:38:08+09:00",
-     "collected_at": "2026-12-04T16:45:19.528000+09:00"
+     "collected_at": "2026-12-04T19:51:17.222458+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22053,109 +22059,109 @@
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.hankyung.com/article/202612040001H",
-      "published_at": "2026-12-04T14:59:26+09:00",
+      "source_url": "https://www.newsis.com/view/NISX20261204_0003895306",
+      "published_at": "2026-12-04T17:53:19+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-04T16:45:22.499752+09:00",
+      "collected_at": "2026-12-04T19:51:17.909524+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "'졸업'은 청년 세대의 불안과 이별을 담은 곡으로, 2013년 철도파업 집회에서 대학생들이 부르며 화제가 되기도 했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "bc0b08036021e59309d6e0aa",
-        "source_revision": "71d0efdfe3cbc1df05aa64df",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "'졸업'은 청년 세대의 불안과 이별을 담은 곡으로, 2013년 철도파업 집회에서 대학생들이 부르며 화제가 되기도 했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "bc0b08036021e59309d6e0aa",
-        "source_revision": "71d0efdfe3cbc1df05aa64df",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "'졸업'은 청년 세대의 불안과 이별을 담은 곡으로, 2013년 철도파업 집회에서 대학생들이 부르며 화제가 되기도 했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "bc0b08036021e59309d6e0aa",
-        "source_revision": "71d0efdfe3cbc1df05aa64df",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "'졸업'은 청년 세대의 불안과 이별을 담은 곡으로, 2013년 철도파업 집회에서 대학생들이 부르며 화제가 되기도 했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "bc0b08036021e59309d6e0aa",
-        "source_revision": "71d0efdfe3cbc1df05aa64df",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "'졸업'은 청년 세대의 불안과 이별을 담은 곡으로, 2013년 철도파업 집회에서 대학생들이 부르며 화제가 되기도 했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "bc0b08036021e59309d6e0aa",
-        "source_revision": "71d0efdfe3cbc1df05aa64df",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "'졸업'은 청년 세대의 불안과 이별을 담은 곡으로, 2013년 철도파업 집회에서 대학생들이 부르며 화제가 되기도 했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "bc0b08036021e59309d6e0aa",
-        "source_revision": "71d0efdfe3cbc1df05aa64df",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "'졸업'은 청년 세대의 불안과 이별을 담은 곡으로, 2013년 철도파업 집회에서 대학생들이 부르며 화제가 되기도 했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "bc0b08036021e59309d6e0aa",
-        "source_revision": "71d0efdfe3cbc1df05aa64df",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "'졸업'은 청년 세대의 불안과 이별을 담은 곡으로, 2013년 철도파업 집회에서 대학생들이 부르며 화제가 되기도 했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "bc0b08036021e59309d6e0aa",
-        "source_revision": "71d0efdfe3cbc1df05aa64df",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "'졸업'은 청년 세대의 불안과 이별을 담은 곡으로, 2013년 철도파업 집회에서 대학생들이 부르며 화제가 되기도 했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "bc0b08036021e59309d6e0aa",
-        "source_revision": "71d0efdfe3cbc1df05aa64df",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "'졸업'은 청년 세대의 불안과 이별을 담은 곡으로, 2013년 철도파업 집회에서 대학생들이 부르며 화제가 되기도 했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "bc0b08036021e59309d6e0aa",
-        "source_revision": "71d0efdfe3cbc1df05aa64df",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        }
       ],
@@ -22165,20 +22171,179 @@
    ],
    "events": {
     "schema_version": "1.0",
-    "article_relevance": "unknown",
-    "processing_status": "needs_review",
+    "article_relevance": "unrelated",
+    "processing_status": "success",
     "source": {
-     "source_id": "bc0b08036021e59309d6e0aa",
-     "source_url": "https://www.hankyung.com/article/202612040001H",
-     "source_revision": "71d0efdfe3cbc1df05aa64df",
-     "published_at": "2026-12-04T14:59:26+09:00",
+     "source_id": "1c550dc1da9982fa53351bd2",
+     "source_url": "https://www.newsis.com/view/NISX20261204_0003895306",
+     "source_revision": "96b2eacd9bcf918b7329dc0b",
+     "published_at": "2026-12-04T17:53:19+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-04T16:45:22.499752+09:00"
+     "collected_at": "2026-12-04T19:51:17.909524+09:00"
     },
     "events": [],
-    "review_reasons": [
-     "UNSUPPORTED_EVENT_CONTEXT"
-    ]
+    "review_reasons": []
+   }
+  },
+  {
+   "strikes": [
+    {
+     "article_relevance": "unrelated",
+     "transport_mode": "unknown",
+     "affected_regions": [],
+     "affected_routes": [],
+     "start": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "end": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "strike_status": {
+      "value": "unknown",
+      "conditions": [],
+      "scope_raw": null,
+      "effective_at": null
+     },
+     "service_status": [],
+     "normal_service_exceptions": [],
+     "alternative_services": [],
+     "evidence_and_timestamps": {
+      "source_url": "https://www.newsis.com/view/NISX20261202_0003892695",
+      "published_at": "2026-12-02T21:08:24+09:00",
+      "updated_at": null,
+      "collected_at": "2026-12-04T19:51:19.890656+09:00",
+      "field_evidence": [
+       {
+        "field_path": "/article_relevance",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "reference_source": null
+       },
+       {
+        "field_path": "/transport_mode",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_regions",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_routes",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "reference_source": null
+       },
+       {
+        "field_path": "/strike_status",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "reference_source": null
+       },
+       {
+        "field_path": "/service_status",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "reference_source": null
+       },
+       {
+        "field_path": "/normal_service_exceptions",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "reference_source": null
+       },
+       {
+        "field_path": "/alternative_services",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "reference_source": null
+       },
+       {
+        "field_path": "/start",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "reference_source": null
+       },
+       {
+        "field_path": "/end",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "60236d0f9d5d1378e2ee7f9a",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     }
+    }
+   ],
+   "events": {
+    "schema_version": "1.0",
+    "article_relevance": "unrelated",
+    "processing_status": "success",
+    "source": {
+     "source_id": "60236d0f9d5d1378e2ee7f9a",
+     "source_url": "https://www.newsis.com/view/NISX20261202_0003892695",
+     "source_revision": "96b2eacd9bcf918b7329dc0b",
+     "published_at": "2026-12-02T21:08:24+09:00",
+     "updated_at": null,
+     "collected_at": "2026-12-04T19:51:19.890656+09:00"
+    },
+    "events": [],
+    "review_reasons": []
    }
   },
   {
@@ -22221,7 +22386,7 @@
       "source_url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500043?wlog_tag3=naver",
       "published_at": "2026-12-02T09:38:15+09:00",
       "updated_at": "2026-12-02T09:38:15+09:00",
-      "collected_at": "2026-12-04T16:45:36.244762+09:00",
+      "collected_at": "2026-12-04T19:51:28.154580+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22338,7 +22503,7 @@
      "source_revision": "9c6f105e7bbdf73f7a8c8ffb",
      "published_at": "2026-12-02T09:38:15+09:00",
      "updated_at": "2026-12-02T09:38:15+09:00",
-     "collected_at": "2026-12-04T16:45:36.244762+09:00"
+     "collected_at": "2026-12-04T19:51:28.154580+09:00"
     },
     "events": [
      {
@@ -22857,7 +23022,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261204_0003895654",
       "published_at": "2026-12-04T10:49:59+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-04T16:45:38.359687+09:00",
+      "collected_at": "2026-12-04T19:51:28.693903+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22974,7 +23139,7 @@
      "source_revision": "d7ed04ce9f593831f42ff21d",
      "published_at": "2026-12-04T10:49:59+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-04T16:45:38.359687+09:00"
+     "collected_at": "2026-12-04T19:51:28.693903+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23046,7 +23211,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261126_0003883588",
       "published_at": "2026-11-29T08:36:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-04T16:45:39.090782+09:00",
+      "collected_at": "2026-12-04T19:51:30.730206+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23190,7 +23355,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261126_0003883588",
       "published_at": "2026-11-29T08:36:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-04T16:45:39.090782+09:00",
+      "collected_at": "2026-12-04T19:51:30.730206+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23307,182 +23472,7 @@
      "source_revision": "9cd106f1fea7ef02a3efa615",
      "published_at": "2026-11-29T08:36:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-04T16:45:39.090782+09:00"
-    },
-    "events": [],
-    "review_reasons": []
-   }
-  },
-  {
-   "strikes": [
-    {
-     "article_relevance": "related",
-     "transport_mode": "rail",
-     "affected_regions": [],
-     "affected_routes": [
-      {
-       "raw": "대전역",
-       "normalized_name": "대전역",
-       "region": null,
-       "reference_id": null,
-       "derivation": "article_explicit",
-       "reference_source": null,
-       "direction": null,
-       "section": null
-      }
-     ],
-     "start": {
-      "raw": "오전 9시",
-      "date": null,
-      "time": "09:00",
-      "timezone": "Asia/Seoul",
-      "basis": "explicit",
-      "assertion": "planned",
-      "open_ended": null
-     },
-     "end": {
-      "raw": "무기한",
-      "date": null,
-      "time": null,
-      "timezone": "Asia/Seoul",
-      "basis": "unknown",
-      "assertion": "unknown",
-      "open_ended": true
-     },
-     "strike_status": {
-      "value": "unknown",
-      "conditions": [],
-      "scope_raw": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
-      "effective_at": null
-     },
-     "service_status": [],
-     "normal_service_exceptions": [],
-     "alternative_services": [],
-     "evidence_and_timestamps": {
-      "source_url": "https://www.yna.co.kr/view/AKR20261203186700063?input=1195m",
-      "published_at": "2026-12-03T18:45:28+09:00",
-      "updated_at": "2026-12-03T18:45:28+09:00",
-      "collected_at": "2026-12-04T16:45:40.525666+09:00",
-      "field_evidence": [
-       {
-        "field_path": "/article_relevance",
-        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "cd25490148ac1d956eccf97f",
-        "source_revision": "0de52f55994a77b76204ab04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/transport_mode",
-        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "cd25490148ac1d956eccf97f",
-        "source_revision": "0de52f55994a77b76204ab04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_regions",
-        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "cd25490148ac1d956eccf97f",
-        "source_revision": "0de52f55994a77b76204ab04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/affected_routes",
-        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "cd25490148ac1d956eccf97f",
-        "source_revision": "0de52f55994a77b76204ab04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/strike_status",
-        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "cd25490148ac1d956eccf97f",
-        "source_revision": "0de52f55994a77b76204ab04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/service_status",
-        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "cd25490148ac1d956eccf97f",
-        "source_revision": "0de52f55994a77b76204ab04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/normal_service_exceptions",
-        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "cd25490148ac1d956eccf97f",
-        "source_revision": "0de52f55994a77b76204ab04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/alternative_services",
-        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "cd25490148ac1d956eccf97f",
-        "source_revision": "0de52f55994a77b76204ab04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/start",
-        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "cd25490148ac1d956eccf97f",
-        "source_revision": "0de52f55994a77b76204ab04",
-        "reference_source": null
-       },
-       {
-        "field_path": "/end",
-        "quote": "철도노조 강철 중앙쟁의대책위원장은 2일 저녁 대전역에서 열린 노조 대전지방본부 야간총회에서 \"우리의 정당한 요구가 끝내 받아들여지지 않는다면 10일 오전 9시에 무기한 총파업에 돌입할 것\"이라고 밝혔다.",
-        "source_part": "body",
-        "effective_at": null,
-        "derivation": "explicit",
-        "source_id": "cd25490148ac1d956eccf97f",
-        "source_revision": "0de52f55994a77b76204ab04",
-        "reference_source": null
-       }
-      ],
-      "review_reasons": [
-       "UNSUPPORTED_OR_AMBIGUOUS_STATUS",
-       "DATE_UNCONFIRMED"
-      ]
-     }
-    }
-   ],
-   "events": {
-    "schema_version": "1.0",
-    "article_relevance": "unrelated",
-    "processing_status": "success",
-    "source": {
-     "source_id": "cd25490148ac1d956eccf97f",
-     "source_url": "https://www.yna.co.kr/view/AKR20261203186700063?input=1195m",
-     "source_revision": "0de52f55994a77b76204ab04",
-     "published_at": "2026-12-03T18:45:28+09:00",
-     "updated_at": "2026-12-03T18:45:28+09:00",
-     "collected_at": "2026-12-04T16:45:40.525666+09:00"
+     "collected_at": "2026-12-04T19:51:30.730206+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23523,109 +23513,109 @@
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
-      "published_at": null,
-      "updated_at": null,
-      "collected_at": "2026-12-04T16:45:44.574503+09:00",
+      "source_url": "https://www.yna.co.kr/view/AKR20261204151300063?input=1195m",
+      "published_at": "2026-12-04T17:24:34+09:00",
+      "updated_at": "2026-12-04T17:24:34+09:00",
+      "collected_at": "2026-12-04T19:51:34.380922+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "c2b6601e224c8a39b7df14a9",
+        "source_revision": "4c0e04fe5ccf5b272ec1412b",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "c2b6601e224c8a39b7df14a9",
+        "source_revision": "4c0e04fe5ccf5b272ec1412b",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "c2b6601e224c8a39b7df14a9",
+        "source_revision": "4c0e04fe5ccf5b272ec1412b",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "c2b6601e224c8a39b7df14a9",
+        "source_revision": "4c0e04fe5ccf5b272ec1412b",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "c2b6601e224c8a39b7df14a9",
+        "source_revision": "4c0e04fe5ccf5b272ec1412b",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "c2b6601e224c8a39b7df14a9",
+        "source_revision": "4c0e04fe5ccf5b272ec1412b",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "c2b6601e224c8a39b7df14a9",
+        "source_revision": "4c0e04fe5ccf5b272ec1412b",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "c2b6601e224c8a39b7df14a9",
+        "source_revision": "4c0e04fe5ccf5b272ec1412b",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "c2b6601e224c8a39b7df14a9",
+        "source_revision": "4c0e04fe5ccf5b272ec1412b",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "다음 달 10일에는 총파업을 예고한 상태다.",
+        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1ed2d72d8320b796742279fa",
-        "source_revision": "57bde12436337e305cf6b1eb",
+        "source_id": "c2b6601e224c8a39b7df14a9",
+        "source_revision": "4c0e04fe5ccf5b272ec1412b",
         "reference_source": null
        }
       ],
@@ -23638,12 +23628,360 @@
     "article_relevance": "unrelated",
     "processing_status": "success",
     "source": {
-     "source_id": "1ed2d72d8320b796742279fa",
-     "source_url": "https://www.imaeil.com/page/view/2026112609475408606",
-     "source_revision": "57bde12436337e305cf6b1eb",
-     "published_at": null,
-     "updated_at": null,
-     "collected_at": "2026-12-04T16:45:44.574503+09:00"
+     "source_id": "c2b6601e224c8a39b7df14a9",
+     "source_url": "https://www.yna.co.kr/view/AKR20261204151300063?input=1195m",
+     "source_revision": "4c0e04fe5ccf5b272ec1412b",
+     "published_at": "2026-12-04T17:24:34+09:00",
+     "updated_at": "2026-12-04T17:24:34+09:00",
+     "collected_at": "2026-12-04T19:51:34.380922+09:00"
+    },
+    "events": [],
+    "review_reasons": []
+   }
+  },
+  {
+   "strikes": [
+    {
+     "article_relevance": "related",
+     "transport_mode": "rail",
+     "affected_regions": [],
+     "affected_routes": [
+      {
+       "raw": "2번",
+       "normalized_name": "2번",
+       "region": null,
+       "reference_id": null,
+       "derivation": "article_explicit",
+       "reference_source": null
+      },
+      {
+       "raw": "서울역",
+       "normalized_name": "서울역",
+       "region": null,
+       "reference_id": null,
+       "derivation": "article_explicit",
+       "reference_source": null
+      },
+      {
+       "raw": "4호선",
+       "normalized_name": "4호선",
+       "region": null,
+       "reference_id": null,
+       "derivation": "article_explicit",
+       "reference_source": null
+      },
+      {
+       "raw": "광역",
+       "normalized_name": "광역",
+       "region": null,
+       "reference_id": null,
+       "derivation": "article_explicit",
+       "reference_source": null
+      },
+      {
+       "raw": "개선",
+       "normalized_name": "개선",
+       "region": null,
+       "reference_id": null,
+       "derivation": "article_explicit",
+       "reference_source": null
+      }
+     ],
+     "start": {
+      "raw": "2026.12.02 15:19",
+      "date": "2026-12-02",
+      "time": "15:19",
+      "timezone": "Asia/Seoul",
+      "basis": "explicit",
+      "assertion": "planned",
+      "open_ended": null
+     },
+     "end": {
+      "raw": "무기한",
+      "date": "2026-12-02",
+      "time": "15:29",
+      "timezone": "Asia/Seoul",
+      "basis": "explicit",
+      "assertion": "planned",
+      "open_ended": true
+     },
+     "strike_status": {
+      "value": "unknown",
+      "conditions": [],
+      "scope_raw": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
+      "effective_at": null
+     },
+     "service_status": [],
+     "normal_service_exceptions": [],
+     "alternative_services": [],
+     "evidence_and_timestamps": {
+      "source_url": "https://www.fnnews.com/news/202612021313520866",
+      "published_at": "2026-12-02T15:19:11+09:00",
+      "updated_at": "2026-12-02T15:29:52+09:00",
+      "collected_at": "2026-12-04T19:51:34.962035+09:00",
+      "field_evidence": [
+       {
+        "field_path": "/article_relevance",
+        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/transport_mode",
+        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_regions",
+        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_routes",
+        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/strike_status",
+        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/service_status",
+        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/normal_service_exceptions",
+        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/alternative_services",
+        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/start",
+        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/end",
+        "quote": "사회 사회일반 \"2번 지각해 밥 굶고 나왔다\"… 철도노조 준법투쟁 일주일째, 시민 불편 가중 박성현 기자 파이낸셜뉴스 입력 2026.12.02 15:19 수정 2026.12.02 15:29 기사 듣기 구글 검색 선호 매체 추가 서울역 1·4호선 혼잡…무리한 승차에 안전사고 우려 병원 면회·강의 출석 등 일상 일정에도 영향 광역전철 20분 이상 연착 엿새간 1504대 노조, 안전인력 충원·승진제도 개선 요구 합의 불발 시 10일 무기한 총파업 돌입 [파이낸셜뉴스] 전국철도노동조합(철도노조) 준법투쟁이 일주일째 이어지면서 시민 불편이 가중되고 있다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": [
+       "UNSUPPORTED_OR_AMBIGUOUS_STATUS"
+      ]
+     }
+    },
+    {
+     "article_relevance": "unrelated",
+     "transport_mode": "unknown",
+     "affected_regions": [],
+     "affected_routes": [],
+     "start": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "end": {
+      "raw": null,
+      "date": null,
+      "time": null,
+      "timezone": "Asia/Seoul",
+      "basis": "unknown",
+      "assertion": "unknown",
+      "open_ended": null
+     },
+     "strike_status": {
+      "value": "unknown",
+      "conditions": [
+       "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다."
+      ],
+      "scope_raw": null,
+      "effective_at": null
+     },
+     "service_status": [],
+     "normal_service_exceptions": [],
+     "alternative_services": [],
+     "evidence_and_timestamps": {
+      "source_url": "https://www.fnnews.com/news/202612021313520866",
+      "published_at": "2026-12-02T15:19:11+09:00",
+      "updated_at": "2026-12-02T15:29:52+09:00",
+      "collected_at": "2026-12-04T19:51:34.962035+09:00",
+      "field_evidence": [
+       {
+        "field_path": "/article_relevance",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/transport_mode",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_regions",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/affected_routes",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/strike_status",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/service_status",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/normal_service_exceptions",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/alternative_services",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/start",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       },
+       {
+        "field_path": "/end",
+        "quote": "노조는 이번 준법투쟁을 오는 4일까지 진행할 예정이며, 사측과 합의에 이르지 못할 경우 오는 10일부터 무기한 총파업에 돌입하겠다고 예고했다.",
+        "source_part": "body",
+        "effective_at": null,
+        "derivation": "explicit",
+        "source_id": "6b41d8222e115e5bd0f94a49",
+        "source_revision": "f2da134df8319c109693697f",
+        "reference_source": null
+       }
+      ],
+      "review_reasons": []
+     }
+    }
+   ],
+   "events": {
+    "schema_version": "1.0",
+    "article_relevance": "unrelated",
+    "processing_status": "success",
+    "source": {
+     "source_id": "6b41d8222e115e5bd0f94a49",
+     "source_url": "https://www.fnnews.com/news/202612021313520866",
+     "source_revision": "f2da134df8319c109693697f",
+     "published_at": "2026-12-02T15:19:11+09:00",
+     "updated_at": "2026-12-02T15:29:52+09:00",
+     "collected_at": "2026-12-04T19:51:34.962035+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23689,7 +24027,7 @@
       "source_url": "https://www.hankyung.com/article/2026112500296",
       "published_at": "2026-11-26T06:30:02+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-04T16:45:45.008335+09:00",
+      "collected_at": "2026-12-04T19:51:37.674687+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23806,7 +24144,7 @@
      "source_revision": "cea61335cc59b0fc95c3cb16",
      "published_at": "2026-11-26T06:30:02+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-04T16:45:45.008335+09:00"
+     "collected_at": "2026-12-04T19:51:37.674687+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23815,10 +24153,6 @@
  ],
  "transportReferences": [],
  "extractionFailures": [
-  {
-   "source_url": "https://www.yna.co.kr/view/AKR20261201176000063?input=1195m",
-   "status": "validation_failed"
-  },
   {
    "source_url": "https://www.nocutnews.co.kr/news/6615527?utm_source=naver&utm_medium=article&utm_campaign=20261201174028",
    "status": "policy_unavailable"
