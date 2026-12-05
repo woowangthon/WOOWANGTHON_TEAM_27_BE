@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T09:44:24.241066+09:00",
+ "generatedAt": "2026-12-05T12:07:54.864625+09:00",
  "windowDays": 14,
  "queries": [
   "버스 파업",
@@ -17,7 +17,7 @@
    "url": "https://www.ncloud.com/product/applicationService/naverApiHub"
   }
  ],
- "articles": 255,
+ "articles": 254,
  "searchResults": [
   {
    "url": "https://www.etoday.co.kr/news/view/2656948",
@@ -110,13 +110,13 @@
    "query": "버스 파업"
   },
   {
-   "url": "http://www.iminju.net/news/articleView.html?idxno=173604",
-   "title": "서울 버스 통상임금 첫 판결…法 \"월 209시간 적용·121억 지급\"",
+   "url": "https://www.ppss.kr/news/articleView.html?idxno=324876",
+   "title": "한화오션 하청노조 \"원청, 임금·복지 교섭마저 거부\"…제9차 단체교섭...",
    "query": "버스 파업"
   },
   {
-   "url": "https://www.ppss.kr/news/articleView.html?idxno=324876",
-   "title": "한화오션 하청노조 \"원청, 임금·복지 교섭마저 거부\"…제9차 단체교섭...",
+   "url": "http://www.iminju.net/news/articleView.html?idxno=173604",
+   "title": "서울 버스 통상임금 첫 판결…法 \"월 209시간 적용·121억 지급\"",
    "query": "버스 파업"
   },
   {
@@ -425,13 +425,13 @@
    "query": "지하철 파업"
   },
   {
-   "url": "https://www.dailian.co.kr/news/view/1720511/?sc=Naver",
-   "title": "파업은 봉합했지만 적자는 그대로…서울지하철의 반복되는 위기 [기자수...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453181",
+   "title": "[Who Is ?] 유정훈 한국도로공사 사장",
    "query": "지하철 파업"
   },
   {
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453181",
-   "title": "[Who Is ?] 유정훈 한국도로공사 사장",
+   "url": "https://www.dailian.co.kr/news/view/1720511/?sc=Naver",
+   "title": "파업은 봉합했지만 적자는 그대로…서울지하철의 반복되는 위기 [기자수...",
    "query": "지하철 파업"
   },
   {
@@ -630,13 +630,13 @@
    "query": "철도 파업"
   },
   {
-   "url": "https://biz.sbs.co.kr/article_hub/20000350422?division=NAVER",
-   "title": "철도노조 파업 1주일 기한 남기고 광역 전철 지연 운행 속출",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=786592",
+   "title": "철도노조 '준법투쟁' 7일차…광역전철 246대 20분 이상 지연 '시민 불편...",
    "query": "철도 파업"
   },
   {
-   "url": "https://www.slist.kr/news/articleView.html?idxno=786592",
-   "title": "철도노조 '준법투쟁' 7일차…광역전철 246대 20분 이상 지연 '시민 불편...",
+   "url": "https://biz.sbs.co.kr/article_hub/20000350422?division=NAVER",
+   "title": "철도노조 파업 1주일 기한 남기고 광역 전철 지연 운행 속출",
    "query": "철도 파업"
   },
   {
@@ -855,6 +855,11 @@
    "query": "집회 교통 통제"
   },
   {
+   "url": "https://www.tvreport.co.kr/entertainment/article/1096275/",
+   "title": "\"교통 너무 자주 막는다\"…션·황영조, 도심 마라톤 논란에 쓴소리 [RE:뷰...",
+   "query": "마라톤 도로 통제"
+  },
+  {
    "url": "http://www.yonhapnewstv.co.kr/news/AKR20261203180519ycB",
    "title": "구급차 막고 시민 다친 '민폐 마라톤'…칼 빼든 서울시, 내년 대책은",
    "query": "마라톤 도로 통제"
@@ -880,13 +885,13 @@
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://news.knn.co.kr/news/article/195396",
-   "title": "부산 3대 해상교량을 달린다...브릿지마라톤 관심",
+   "url": "https://www.thepowernews.co.kr/view.php?ud=2026120418051116361d72a7352_7",
+   "title": "부산 브릿지마라톤 6일 첫 개최…1만2000명 참가·도심 교통통제",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.thepowernews.co.kr/view.php?ud=2026120418051116361d72a7352_7",
-   "title": "부산 브릿지마라톤 6일 첫 개최…1만2000명 참가·도심 교통통제",
+   "url": "https://news.knn.co.kr/news/article/195396",
+   "title": "부산 3대 해상교량을 달린다...브릿지마라톤 관심",
    "query": "마라톤 도로 통제"
   },
   {
@@ -945,13 +950,13 @@
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://www.nocutnews.co.kr/news/6617025?utm_source=naver&utm_medium=article&utm_campaign=20261204095559",
-   "title": "'부산 바다를 달린다' 2026 부산브릿지마라톤대회",
+   "url": "https://zdnet.co.kr/view/?no=20261204093808",
+   "title": "서울 도심 마라톤 6개 폐지 논란…\"주말 보장\" vs \"달릴 권리\"",
    "query": "마라톤 도로 통제"
   },
   {
-   "url": "https://zdnet.co.kr/view/?no=20261204093808",
-   "title": "서울 도심 마라톤 6개 폐지 논란…\"주말 보장\" vs \"달릴 권리\"",
+   "url": "https://www.nocutnews.co.kr/news/6617025?utm_source=naver&utm_medium=article&utm_campaign=20261204095559",
+   "title": "'부산 바다를 달린다' 2026 부산브릿지마라톤대회",
    "query": "마라톤 도로 통제"
   },
   {
@@ -1092,11 +1097,6 @@
   {
    "url": "https://sports.donga.com/sports/article/all/20261203/135138688/1",
    "title": "서울 도심마라톤대회, 내년 8개로 준다…국내 유일 WA ‘플래티넘 라벨...",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876399&plink=ORI&cooper=NAVER",
-   "title": "[자막뉴스] 내년부터 '프로 불편' 마라톤 확 준다…약 40~50% 줄어들 전망",
    "query": "마라톤 도로 통제"
   },
   {
@@ -1287,11 +1287,6 @@
   {
    "url": "https://www.dkilbo.com/news/articleView.html?idxno=561800",
    "title": "20년 만에 대구 도심 가르는 사자군단 우승 퍼레이드",
-   "query": "축제 버스 우회"
-  },
-  {
-   "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003287543&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-   "title": "삼성라이온즈 V9에 20년 만의 '카퍼레이드'",
    "query": "축제 버스 우회"
   }
  ],
@@ -21517,7 +21512,7 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-12-05T09:44:21.613176+09:00",
+   "checked_at": "2026-12-05T12:07:52.326368+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
@@ -21748,7 +21743,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261204_0003896177",
       "published_at": "2026-12-04T18:27:04+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-05T09:43:59.922779+09:00",
+      "collected_at": "2026-12-05T12:07:31.785506+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21865,7 +21860,7 @@
      "source_revision": "1b45632d6df8a337bf6ecc03",
      "published_at": "2026-12-04T18:27:04+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-05T09:43:59.922779+09:00"
+     "collected_at": "2026-12-05T12:07:31.785506+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21911,7 +21906,7 @@
       "source_url": "https://www.fnnews.com/news/202612021830163359",
       "published_at": "2026-12-02T18:29:36+09:00",
       "updated_at": "2026-12-02T18:38:08+09:00",
-      "collected_at": "2026-12-05T09:44:02.691171+09:00",
+      "collected_at": "2026-12-05T12:07:34.602946+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22028,7 +22023,7 @@
      "source_revision": "0c1c63305ccd8ed1fb6591d2",
      "published_at": "2026-12-02T18:29:36+09:00",
      "updated_at": "2026-12-02T18:38:08+09:00",
-     "collected_at": "2026-12-05T09:44:02.691171+09:00"
+     "collected_at": "2026-12-05T12:07:34.602946+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22072,7 +22067,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261204_0003895306",
       "published_at": "2026-12-04T17:53:19+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-05T09:44:03.267432+09:00",
+      "collected_at": "2026-12-05T12:07:35.107282+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22189,7 +22184,7 @@
      "source_revision": "96b2eacd9bcf918b7329dc0b",
      "published_at": "2026-12-04T17:53:19+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-05T09:44:03.267432+09:00"
+     "collected_at": "2026-12-05T12:07:35.107282+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22233,7 +22228,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261202_0003892695",
       "published_at": "2026-12-02T21:08:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-05T09:44:05.258356+09:00",
+      "collected_at": "2026-12-05T12:07:37.163486+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22350,7 +22345,7 @@
      "source_revision": "96b2eacd9bcf918b7329dc0b",
      "published_at": "2026-12-02T21:08:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-05T09:44:05.258356+09:00"
+     "collected_at": "2026-12-05T12:07:37.163486+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22396,7 +22391,7 @@
       "source_url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500043?wlog_tag3=naver",
       "published_at": "2026-12-02T09:38:15+09:00",
       "updated_at": "2026-12-02T09:38:15+09:00",
-      "collected_at": "2026-12-05T09:44:14.439909+09:00",
+      "collected_at": "2026-12-05T12:07:45.314140+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22513,7 +22508,7 @@
      "source_revision": "9c6f105e7bbdf73f7a8c8ffb",
      "published_at": "2026-12-02T09:38:15+09:00",
      "updated_at": "2026-12-02T09:38:15+09:00",
-     "collected_at": "2026-12-05T09:44:14.439909+09:00"
+     "collected_at": "2026-12-05T12:07:45.314140+09:00"
     },
     "events": [
      {
@@ -23032,7 +23027,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261204_0003895654",
       "published_at": "2026-12-04T10:49:59+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-05T09:44:14.945813+09:00",
+      "collected_at": "2026-12-05T12:07:45.799906+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23149,7 +23144,7 @@
      "source_revision": "d7ed04ce9f593831f42ff21d",
      "published_at": "2026-12-04T10:49:59+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-05T09:44:14.945813+09:00"
+     "collected_at": "2026-12-05T12:07:45.799906+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23193,7 +23188,7 @@
       "source_url": "https://www.yna.co.kr/view/AKR20261130028800004?input=1195m",
       "published_at": "2026-11-30T09:08:29+09:00",
       "updated_at": "2026-11-30T09:08:29+09:00",
-      "collected_at": "2026-12-05T09:44:19.155695+09:00",
+      "collected_at": "2026-12-05T12:07:49.789226+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23337,7 +23332,7 @@
       "source_url": "https://www.yna.co.kr/view/AKR20261130028800004?input=1195m",
       "published_at": "2026-11-30T09:08:29+09:00",
       "updated_at": "2026-11-30T09:08:29+09:00",
-      "collected_at": "2026-12-05T09:44:19.155695+09:00",
+      "collected_at": "2026-12-05T12:07:49.789226+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23554,7 +23549,7 @@
      "source_revision": "44b1b0c61fcfe64a2d4245c3",
      "published_at": "2026-11-30T09:08:29+09:00",
      "updated_at": "2026-11-30T09:08:29+09:00",
-     "collected_at": "2026-12-05T09:44:19.155695+09:00"
+     "collected_at": "2026-12-05T12:07:49.789226+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23598,7 +23593,7 @@
       "source_url": "https://www.yna.co.kr/view/AKR20261204151300063?input=1195m",
       "published_at": "2026-12-04T17:24:34+09:00",
       "updated_at": "2026-12-04T17:24:34+09:00",
-      "collected_at": "2026-12-05T09:44:21.166635+09:00",
+      "collected_at": "2026-12-05T12:07:51.796938+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23715,7 +23710,7 @@
      "source_revision": "4c0e04fe5ccf5b272ec1412b",
      "published_at": "2026-12-04T17:24:34+09:00",
      "updated_at": "2026-12-04T17:24:34+09:00",
-     "collected_at": "2026-12-05T09:44:21.166635+09:00"
+     "collected_at": "2026-12-05T12:07:51.796938+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23800,7 +23795,7 @@
       "source_url": "https://www.fnnews.com/news/202612021313520866",
       "published_at": "2026-12-02T15:19:11+09:00",
       "updated_at": "2026-12-02T15:29:52+09:00",
-      "collected_at": "2026-12-05T09:44:21.613176+09:00",
+      "collected_at": "2026-12-05T12:07:52.326368+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23946,7 +23941,7 @@
       "source_url": "https://www.fnnews.com/news/202612021313520866",
       "published_at": "2026-12-02T15:19:11+09:00",
       "updated_at": "2026-12-02T15:29:52+09:00",
-      "collected_at": "2026-12-05T09:44:21.613176+09:00",
+      "collected_at": "2026-12-05T12:07:52.326368+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -24063,7 +24058,7 @@
      "source_revision": "f2da134df8319c109693697f",
      "published_at": "2026-12-02T15:19:11+09:00",
      "updated_at": "2026-12-02T15:29:52+09:00",
-     "collected_at": "2026-12-05T09:44:21.613176+09:00"
+     "collected_at": "2026-12-05T12:07:52.326368+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -24109,7 +24104,7 @@
       "source_url": "https://www.hankyung.com/article/2026112500296",
       "published_at": "2026-11-26T06:30:02+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-05T09:44:24.165110+09:00",
+      "collected_at": "2026-12-05T12:07:54.758783+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -24226,7 +24221,7 @@
      "source_revision": "cea61335cc59b0fc95c3cb16",
      "published_at": "2026-11-26T06:30:02+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-05T09:44:24.165110+09:00"
+     "collected_at": "2026-12-05T12:07:54.758783+09:00"
     },
     "events": [],
     "review_reasons": []
