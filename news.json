@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T05:02:00.741830+09:00",
+ "generatedAt": "2026-12-06T11:26:11.934208+09:00",
  "windowDays": 14,
  "queries": [
   "버스 파업",
@@ -17,7 +17,7 @@
    "url": "https://www.ncloud.com/product/applicationService/naverApiHub"
   }
  ],
- "articles": 255,
+ "articles": 256,
  "searchResults": [
   {
    "url": "https://www.etoday.co.kr/news/view/2656948",
@@ -480,6 +480,16 @@
    "query": "지하철 파업"
   },
   {
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102685",
+   "title": "철도노조 총파업 초읽기…8일 막판 협상, 교통대란 막을까",
+   "query": "철도 파업"
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261204_0003896393",
+   "title": "철도노조 총파업 초읽기, 교통대란 오나…막판 타결 여부 촉각",
+   "query": "철도 파업"
+  },
+  {
    "url": "https://www.newscj.com/news/articleView.html?idxno=3454929",
    "title": "[현장] 비바람 몰아친 주말 서울 도심 곳곳 집회… 각종 현안 놓고 목소...",
    "query": "철도 파업"
@@ -635,16 +645,6 @@
    "query": "철도 파업"
   },
   {
-   "url": "https://www.slist.kr/news/articleView.html?idxno=786592",
-   "title": "철도노조 '준법투쟁' 7일차…광역전철 246대 20분 이상 지연 '시민 불편...",
-   "query": "철도 파업"
-  },
-  {
-   "url": "https://biz.sbs.co.kr/article_hub/20000350422?division=NAVER",
-   "title": "철도노조 파업 1주일 기한 남기고 광역 전철 지연 운행 속출",
-   "query": "철도 파업"
-  },
-  {
    "url": "https://www.newsis.com/view/NISX20261202_0003892695",
    "title": "철도노조 투쟁 7일째, 수도권 전철 246대 20분 이상 지연",
    "query": "파업 예고 운행"
@@ -738,6 +738,11 @@
    "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308201",
    "title": "[구교훈의 팩트 폭격] 국민혈세 퍼붓는 서울시 버스 준공영제, 이대로 ...",
    "query": "파업 예고 운행"
+  },
+  {
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453437",
+   "title": "[Who Is ?] 최인호 청와대 정무수석비서관",
+   "query": "집회 교통 통제"
   },
   {
    "url": "https://www.edaily.co.kr/News/Read?newsId=01180806645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -853,6 +858,11 @@
    "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=41877",
    "title": "[위클립] 11월 3주",
    "query": "집회 교통 통제"
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10960186?ref=naver",
+   "title": "서울시, 내년 도심 개최 마라톤대회 8개로 줄인다…버스 우회도 제한",
+   "query": "마라톤 도로 통제"
   },
   {
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731047&ref=A",
@@ -1092,11 +1102,6 @@
   {
    "url": "https://www.sedaily.com/article/20122519?ref=naver",
    "title": "시민 불편에 제동…도심 마라톤 14회 → 8회로 줄인다",
-   "query": "마라톤 도로 통제"
-  },
-  {
-   "url": "https://www.mk.co.kr/article/12225392",
-   "title": "우후죽순 도심 마라톤, 年 8개로 제한",
    "query": "마라톤 도로 통제"
   },
   {
@@ -21532,7 +21537,7 @@
   },
   {
    "assertion": "planned",
-   "checked_at": "2026-12-06T05:01:58.191733+09:00",
+   "checked_at": "2026-12-06T11:26:09.287876+09:00",
    "conflict": false,
    "demo": false,
    "disruption_confirmed": false,
@@ -21763,7 +21768,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261204_0003896177",
       "published_at": "2026-12-04T18:27:04+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-06T05:01:34.893820+09:00",
+      "collected_at": "2026-12-06T11:25:48.870151+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -21880,7 +21885,7 @@
      "source_revision": "1b45632d6df8a337bf6ecc03",
      "published_at": "2026-12-04T18:27:04+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-06T05:01:34.893820+09:00"
+     "collected_at": "2026-12-06T11:25:48.870151+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -21926,7 +21931,7 @@
       "source_url": "https://www.fnnews.com/news/202612021830163359",
       "published_at": "2026-12-02T18:29:36+09:00",
       "updated_at": "2026-12-02T18:38:08+09:00",
-      "collected_at": "2026-12-06T05:01:37.868258+09:00",
+      "collected_at": "2026-12-06T11:25:51.872675+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22043,7 +22048,7 @@
      "source_revision": "0c1c63305ccd8ed1fb6591d2",
      "published_at": "2026-12-02T18:29:36+09:00",
      "updated_at": "2026-12-02T18:38:08+09:00",
-     "collected_at": "2026-12-06T05:01:37.868258+09:00"
+     "collected_at": "2026-12-06T11:25:51.872675+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22084,109 +22089,109 @@
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.newsis.com/view/NISX20261204_0003895306",
-      "published_at": "2026-12-04T17:53:19+09:00",
+      "source_url": "https://www.newsis.com/view/NISX20261204_0003896393",
+      "published_at": "2026-12-06T06:26:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-06T05:01:38.437227+09:00",
+      "collected_at": "2026-12-06T11:25:52.559281+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1c550dc1da9982fa53351bd2",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "08124d5b580a1290fa24c0cb",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1c550dc1da9982fa53351bd2",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "08124d5b580a1290fa24c0cb",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1c550dc1da9982fa53351bd2",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "08124d5b580a1290fa24c0cb",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1c550dc1da9982fa53351bd2",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "08124d5b580a1290fa24c0cb",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1c550dc1da9982fa53351bd2",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "08124d5b580a1290fa24c0cb",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1c550dc1da9982fa53351bd2",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "08124d5b580a1290fa24c0cb",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1c550dc1da9982fa53351bd2",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "08124d5b580a1290fa24c0cb",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1c550dc1da9982fa53351bd2",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "08124d5b580a1290fa24c0cb",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1c550dc1da9982fa53351bd2",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "08124d5b580a1290fa24c0cb",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에서 시민과 관광객 등이 열차를 기다리고 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "1c550dc1da9982fa53351bd2",
-        "source_revision": "96b2eacd9bcf918b7329dc0b",
+        "source_id": "08124d5b580a1290fa24c0cb",
+        "source_revision": "952708f8775d4e54172760c4",
         "reference_source": null
        }
       ],
@@ -22199,12 +22204,12 @@
     "article_relevance": "unrelated",
     "processing_status": "success",
     "source": {
-     "source_id": "1c550dc1da9982fa53351bd2",
-     "source_url": "https://www.newsis.com/view/NISX20261204_0003895306",
-     "source_revision": "96b2eacd9bcf918b7329dc0b",
-     "published_at": "2026-12-04T17:53:19+09:00",
+     "source_id": "08124d5b580a1290fa24c0cb",
+     "source_url": "https://www.newsis.com/view/NISX20261204_0003896393",
+     "source_revision": "952708f8775d4e54172760c4",
+     "published_at": "2026-12-06T06:26:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-06T05:01:38.437227+09:00"
+     "collected_at": "2026-12-06T11:25:52.559281+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22248,7 +22253,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261202_0003892695",
       "published_at": "2026-12-02T21:08:24+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-06T05:01:40.462255+09:00",
+      "collected_at": "2026-12-06T11:25:54.747748+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22365,7 +22370,7 @@
      "source_revision": "96b2eacd9bcf918b7329dc0b",
      "published_at": "2026-12-02T21:08:24+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-06T05:01:40.462255+09:00"
+     "collected_at": "2026-12-06T11:25:54.747748+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -22411,7 +22416,7 @@
       "source_url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500043?wlog_tag3=naver",
       "published_at": "2026-12-02T09:38:15+09:00",
       "updated_at": "2026-12-02T09:38:15+09:00",
-      "collected_at": "2026-12-06T05:01:49.659162+09:00",
+      "collected_at": "2026-12-06T11:26:02.862964+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -22528,7 +22533,7 @@
      "source_revision": "9c6f105e7bbdf73f7a8c8ffb",
      "published_at": "2026-12-02T09:38:15+09:00",
      "updated_at": "2026-12-02T09:38:15+09:00",
-     "collected_at": "2026-12-06T05:01:49.659162+09:00"
+     "collected_at": "2026-12-06T11:26:02.862964+09:00"
     },
     "events": [
      {
@@ -23047,7 +23052,7 @@
       "source_url": "https://www.newsis.com/view/NISX20261204_0003895654",
       "published_at": "2026-12-04T10:49:59+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-06T05:01:50.331688+09:00",
+      "collected_at": "2026-12-06T11:26:04.073572+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23164,7 +23169,7 @@
      "source_revision": "d7ed04ce9f593831f42ff21d",
      "published_at": "2026-12-04T10:49:59+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-06T05:01:50.331688+09:00"
+     "collected_at": "2026-12-06T11:26:04.073572+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23208,7 +23213,7 @@
       "source_url": "https://www.yna.co.kr/view/AKR20261130028800004?input=1195m",
       "published_at": "2026-11-30T09:08:29+09:00",
       "updated_at": "2026-11-30T09:08:29+09:00",
-      "collected_at": "2026-12-06T05:01:55.227730+09:00",
+      "collected_at": "2026-12-06T11:26:08.192954+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23352,7 +23357,7 @@
       "source_url": "https://www.yna.co.kr/view/AKR20261130028800004?input=1195m",
       "published_at": "2026-11-30T09:08:29+09:00",
       "updated_at": "2026-11-30T09:08:29+09:00",
-      "collected_at": "2026-12-06T05:01:55.227730+09:00",
+      "collected_at": "2026-12-06T11:26:08.192954+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23569,7 +23574,7 @@
      "source_revision": "44b1b0c61fcfe64a2d4245c3",
      "published_at": "2026-11-30T09:08:29+09:00",
      "updated_at": "2026-11-30T09:08:29+09:00",
-     "collected_at": "2026-12-06T05:01:55.227730+09:00"
+     "collected_at": "2026-12-06T11:26:08.192954+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23610,109 +23615,109 @@
      "normal_service_exceptions": [],
      "alternative_services": [],
      "evidence_and_timestamps": {
-      "source_url": "https://www.yna.co.kr/view/AKR20261204151300063?input=1195m",
-      "published_at": "2026-12-04T17:24:34+09:00",
-      "updated_at": "2026-12-04T17:24:34+09:00",
-      "collected_at": "2026-12-06T05:01:57.548575+09:00",
+      "source_url": "https://www.newsis.com/view/NISX20261204_0003895306",
+      "published_at": "2026-12-04T17:53:19+09:00",
+      "updated_at": null,
+      "collected_at": "2026-12-06T11:26:08.741806+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
-        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c2b6601e224c8a39b7df14a9",
-        "source_revision": "4c0e04fe5ccf5b272ec1412b",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/transport_mode",
-        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c2b6601e224c8a39b7df14a9",
-        "source_revision": "4c0e04fe5ccf5b272ec1412b",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/affected_regions",
-        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c2b6601e224c8a39b7df14a9",
-        "source_revision": "4c0e04fe5ccf5b272ec1412b",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/affected_routes",
-        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c2b6601e224c8a39b7df14a9",
-        "source_revision": "4c0e04fe5ccf5b272ec1412b",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/strike_status",
-        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c2b6601e224c8a39b7df14a9",
-        "source_revision": "4c0e04fe5ccf5b272ec1412b",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/service_status",
-        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c2b6601e224c8a39b7df14a9",
-        "source_revision": "4c0e04fe5ccf5b272ec1412b",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/normal_service_exceptions",
-        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c2b6601e224c8a39b7df14a9",
-        "source_revision": "4c0e04fe5ccf5b272ec1412b",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/alternative_services",
-        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c2b6601e224c8a39b7df14a9",
-        "source_revision": "4c0e04fe5ccf5b272ec1412b",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/start",
-        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c2b6601e224c8a39b7df14a9",
-        "source_revision": "4c0e04fe5ccf5b272ec1412b",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        },
        {
         "field_path": "/end",
-        "quote": "노조는 \"정부와 사측이 9일까지 우리의 요구에 대해 답을 내놓지 않는다면 10일 오전 9시 무기한 총파업에 돌입하겠다\"고 경고했다.",
+        "quote": "[서울=뉴시스] 고승민 기자 = 한국철도공사(코레일) 제1노조인 전국철도노동조합(철도노조)의 준법투쟁 후 첫 휴일인 29일 서울역에 준법투쟁으로 인한 열차운행 지연안내문이 게시돼 있다. 2026.11.29. [email protected]",
         "source_part": "body",
         "effective_at": null,
         "derivation": "explicit",
-        "source_id": "c2b6601e224c8a39b7df14a9",
-        "source_revision": "4c0e04fe5ccf5b272ec1412b",
+        "source_id": "1c550dc1da9982fa53351bd2",
+        "source_revision": "96b2eacd9bcf918b7329dc0b",
         "reference_source": null
        }
       ],
@@ -23725,12 +23730,12 @@
     "article_relevance": "unrelated",
     "processing_status": "success",
     "source": {
-     "source_id": "c2b6601e224c8a39b7df14a9",
-     "source_url": "https://www.yna.co.kr/view/AKR20261204151300063?input=1195m",
-     "source_revision": "4c0e04fe5ccf5b272ec1412b",
-     "published_at": "2026-12-04T17:24:34+09:00",
-     "updated_at": "2026-12-04T17:24:34+09:00",
-     "collected_at": "2026-12-06T05:01:57.548575+09:00"
+     "source_id": "1c550dc1da9982fa53351bd2",
+     "source_url": "https://www.newsis.com/view/NISX20261204_0003895306",
+     "source_revision": "96b2eacd9bcf918b7329dc0b",
+     "published_at": "2026-12-04T17:53:19+09:00",
+     "updated_at": null,
+     "collected_at": "2026-12-06T11:26:08.741806+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -23815,7 +23820,7 @@
       "source_url": "https://www.fnnews.com/news/202612021313520866",
       "published_at": "2026-12-02T15:19:11+09:00",
       "updated_at": "2026-12-02T15:29:52+09:00",
-      "collected_at": "2026-12-06T05:01:58.191733+09:00",
+      "collected_at": "2026-12-06T11:26:09.287876+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -23961,7 +23966,7 @@
       "source_url": "https://www.fnnews.com/news/202612021313520866",
       "published_at": "2026-12-02T15:19:11+09:00",
       "updated_at": "2026-12-02T15:29:52+09:00",
-      "collected_at": "2026-12-06T05:01:58.191733+09:00",
+      "collected_at": "2026-12-06T11:26:09.287876+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -24078,7 +24083,7 @@
      "source_revision": "f2da134df8319c109693697f",
      "published_at": "2026-12-02T15:19:11+09:00",
      "updated_at": "2026-12-02T15:29:52+09:00",
-     "collected_at": "2026-12-06T05:01:58.191733+09:00"
+     "collected_at": "2026-12-06T11:26:09.287876+09:00"
     },
     "events": [],
     "review_reasons": []
@@ -24124,7 +24129,7 @@
       "source_url": "https://www.hankyung.com/article/2026112500296",
       "published_at": "2026-11-26T06:30:02+09:00",
       "updated_at": null,
-      "collected_at": "2026-12-06T05:02:00.603096+09:00",
+      "collected_at": "2026-12-06T11:26:11.806512+09:00",
       "field_evidence": [
        {
         "field_path": "/article_relevance",
@@ -24241,7 +24246,7 @@
      "source_revision": "cea61335cc59b0fc95c3cb16",
      "published_at": "2026-11-26T06:30:02+09:00",
      "updated_at": null,
-     "collected_at": "2026-12-06T05:02:00.603096+09:00"
+     "collected_at": "2026-12-06T11:26:11.806512+09:00"
     },
     "events": [],
     "review_reasons": []
